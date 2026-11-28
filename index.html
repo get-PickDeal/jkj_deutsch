@@ -866,6 +866,7 @@ function defaultDB() {
     v: 1, gateV: 1, active: "p0",
     profiles: [
       newProfile("p0", "아빠", "👨"),
+      newProfile("p4", "엄마", "👩"),
       newProfile("p1", "첫째", "👧"),
       newProfile("p2", "둘째", "🧒"),
       newProfile("p3", "셋째", "👶")
@@ -919,6 +920,14 @@ function normalizeDB() {
   if (u.subHide == null) u.subHide = true;
   if (!u.drillSec) u.drillSec = 3;
   if (!DB.active) DB.active = DB.profiles[0].id;
+  var hasMom = false;
+  for (var m = 0; m < DB.profiles.length; m++) {
+    if (DB.profiles[m].id === "p4" || DB.profiles[m].name === "엄마") { hasMom = true; break; }
+  }
+  if (!hasMom) {
+    DB.profiles.splice(1, 0, newProfile("p4", "엄마", "👩"));
+    saveDB();
+  }
   for (var i = 0; i < DB.profiles.length; i++) normalizeProfile(DB.profiles[i]);
   /* 기존 버전에서 이미 단원을 마친 기록은 승급 완료로 인정 (진도 잠김 방지) */
   if (DB.gateV !== 1) {
