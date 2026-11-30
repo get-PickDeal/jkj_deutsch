@@ -858,6 +858,24 @@ footer.foot{text-align:center;color:var(--muted);font-size:11px;padding:24px 0 8
 .voicelist{flex:1;min-width:0;padding:10px 11px;border-radius:13px;border:1.5px solid var(--line);
   background:var(--cream);font-size:11.5px;font-weight:800}
 @media (prefers-color-scheme: dark){ .voicelist{background:#2A2432} }
+/* 음성 품질 등급 한눈에 */
+.vrank{margin-top:8px;font-size:11px;font-weight:700;color:var(--muted);line-height:1.8}
+.vrank b{font-weight:900;color:var(--ink)}
+.vrank i{font-style:normal;font-weight:900;padding:1px 6px;border-radius:99px;margin-right:6px;font-size:10px}
+.vrank i.hq{background:var(--mint-soft);color:var(--mint-ink)}
+.vrank i.bs{background:var(--sun-soft);color:var(--sun-ink)}
+.vrank i.no{background:var(--bad-soft);color:var(--bad-ink)}
+/* 기기별 고음질 음성 안내 카드 */
+.vtip{background:var(--paper);border:1.5px solid var(--line);border-radius:14px;padding:10px 12px;margin-top:9px}
+.vtip b{display:block;font-size:12px;font-weight:900;margin-bottom:3px}
+.vtip p{font-size:11.5px;color:var(--muted);font-weight:700;line-height:1.65;margin:0;word-break:keep-all}
+.vtip-more{margin-top:6px;font-size:11.5px;color:var(--muted);font-weight:700;line-height:1.6}
+.vtip-more summary{cursor:pointer;font-weight:800;color:var(--ink);padding:3px 0;list-style:none}
+.vtip-more summary::-webkit-details-marker{display:none}
+.vtip-more summary::before{content:"▸ ";color:var(--muted)}
+.vtip-more[open] summary::before{content:"▾ "}
+.vtip-all{padding:4px 0 0 2px;display:grid;gap:5px}
+.vtip-all b{display:inline;font-size:11.5px;color:var(--ink)}
 
 /* 피드백: '정답: 네' 를 한 줄로 */
 .fb .said{display:inline}
@@ -1636,60 +1654,172 @@ function wordsOf(s) {
   return String(s || "").replace(/[.,!?;:„“"‚‘’()\[\]]/g, " ").replace(/\s+/g, " ").trim().split(" ").filter(Boolean);
 }
 
-/* ---------------- 소리 (TTS) ---------------- */
+/* ---------------- 소리 (TTS) ----------------
+   SODA VokaTTS 방식 이식:
+   · 기기 독일어 음성을 품질 점수로 랭킹해 1위를 자동 선택 (NOVELTY 음성은 배제)
+   · 기본 0.9x · cancel() 직후 끊김 방어 · GC 방지(__vokaUtt) · 8초 워치독
+   · 온라인 음성이 실패하면 로컬 음성으로 한 번 폴백 */
 var VOICES = [];
+var VOICE_NOVELTY = /eddy|\bflo\b|grandma|grandpa|\breed\b|rocko|\bsandy\b|shelley|eloquence|bahh|bells|boing|bubbles|cellos|\borgan\b|trinoids|whisper|zarvox|jester|good news|bad news|wobble|superstar|albert|\bfred\b|junior|kathy|ralph/i;
+var VOICE_HQ = /natural|enhanced|premium|siri|network|google|neural|erweitert/i;
+
+function isDEVoice(v) { return /^de([-_]|$)/i.test((v && v.lang) || ""); }
+function voiceKey(v) { return ((v && (v.voiceURI || v.name)) || ""); }
+function voiceName(v) { return (((v && v.name) || "") + " " + ((v && v.voiceURI) || "")).toLowerCase(); }
+/* 고음질 음성일수록 높은 점수. 기기마다 이름이 달라 이름·URI를 함께 본다. */
+function voiceScore(v) {
+  var n = voiceName(v), lang = ((v && v.lang) || "").toLowerCase(), s = 0;
+  if (VOICE_NOVELTY.test(n)) s -= 1000;
+  if (/natural|neural/.test(n)) s += 500;             /* Edge Online (Natural) */
+  if (/enhanced|premium|erweitert/.test(n)) s += 450; /* Apple 고품질/프리미엄 */
+  if (/siri/.test(n)) s += 450;
+  if (/google/.test(n)) s += 300;                     /* Chrome Google Deutsch */
+  if (/network/.test(n)) s += 250;                    /* Android 네트워크 음성 */
+  if (/\banna\b/.test(n)) s += 120;
+  if (/katja/.test(n)) s += 115;
+  if (/conrad|seraphina/.test(n)) s += 110;
+  if (/florian|vicki|hannah|louisa|maja|amala|killian|christoph|klaus|ralf|tanja|bernd|kasper|gisela|klarissa|leonie|elke|conradine/.test(n)) s += 90;
+  if (/helena|martin|petra|viktor|markus/.test(n)) s += 60;
+  if (/hedda|stefan|michael|karsten|marlene/.test(n)) s += 40;
+  if (/compact/.test(n)) s -= 30;
+  if (/^de[-_]de/.test(lang)) s += 30; else if (/^de[-_]at/.test(lang)) s += 10;
+  if (v && v.default) s += 5;
+  if (navigator.onLine === false && v && v.localService === false) s -= 800;   /* 오프라인엔 네트워크 음성 쓸 수 없음 */
+  return s;
+}
+function voiceQuality(v) {
+  if (!v) return "기본";
+  var n = voiceName(v);
+  if (VOICE_NOVELTY.test(n)) return "권장 안 함";
+  if (VOICE_HQ.test(n)) return "고품질";
+  return "기본";
+}
+/* 'Microsoft Katja Online (Natural) - German (Germany)' → 'Katja Online (Natural)' */
+function voiceShortName(v) {
+  return String((v && v.name) || "")
+    .replace(/^Microsoft\s+/i, "")
+    .replace(/\s*-\s*German\s*\(.*?\)\s*$/i, "")
+    .replace(/\s*\(German\s*\(.*?\)\)\s*$/i, "");
+}
+/* 드롭다운 라벨: 이름 (de-DE) · 고품질/기본/권장 안 함 · 온라인 */
+function voiceLabel(v) {
+  if (!v) return "";
+  var name = voiceShortName(v);
+  var lang = String(v.lang || "").replace("_", "-");
+  return name + (lang ? " (" + lang + ")" : "") + " · " + voiceQuality(v) +
+    (v.localService === false ? " · 온라인" : "");
+}
+var _voiceRefreshing = false;
 function refreshVoices() {
+  if (_voiceRefreshing) return;          /* 목록이 비었을 때 재진입(무한 루프) 방지 */
+  _voiceRefreshing = true;
   try {
-    if (typeof speechSynthesis === "undefined") return;
-    VOICES = speechSynthesis.getVoices() || [];
+    if (typeof speechSynthesis === "undefined" || !speechSynthesis) { VOICES = []; }
+    else VOICES = (speechSynthesis.getVoices() || []).slice();
+    if (typeof refreshVoiceSelect === "function") { try { refreshVoiceSelect(); } catch (e) {} }
   } catch (e) { VOICES = []; }
+  _voiceRefreshing = false;
 }
-if (typeof speechSynthesis !== "undefined" && speechSynthesis.addEventListener) {
-  speechSynthesis.addEventListener("voiceschanged", function () {
-    refreshVoices();
-    if (typeof refreshVoiceSelect === "function") refreshVoiceSelect();
-  });
-  refreshVoices();
-}
-/* ---- 발음 속도 · 기기 음성 ----
-   기본 1.0x, 느리게는 0.75x. 기기에 설치된 de-DE 음성을 골라 쓸 수 있다. */
-var SPEED_SLOW = 0.75, SPEED_NORMAL = 1;
+/* 독일어 음성만, 품질 점수 내림차순 */
 function deVoices() {
   if (!VOICES.length) refreshVoices();
   var out = [];
-  for (var i = 0; i < VOICES.length; i++) {
-    var l = (VOICES[i].lang || "").toLowerCase();
-    if (l.indexOf("de") === 0) out.push(VOICES[i]);
-  }
+  for (var i = 0; i < VOICES.length; i++) if (isDEVoice(VOICES[i])) out.push(VOICES[i]);
+  out.sort(function (a, b) { return voiceScore(b) - voiceScore(a); });
   return out;
 }
 function pickVoice() {
   var list = deVoices();
   if (!list.length) return null;
   var want = (DB && DB.ui && DB.ui.voice) || "";
-  if (want) {
+  if (want && want !== "auto") {            /* 사용자가 직접 고른 음성은 그대로 존중 */
     for (var i = 0; i < list.length; i++) {
-      if ((list[i].voiceURI || list[i].name) === want) return list[i];
+      if (voiceKey(list[i]) === want || list[i].name === want) return list[i];
     }
   }
-  return list[0];
+  return list[0];                           /* 자동 = 품질 랭킹 1위 */
 }
+function localVoice() {
+  var list = deVoices();
+  for (var i = 0; i < list.length; i++) {
+    if (list[i].localService !== false && !VOICE_NOVELTY.test(voiceName(list[i]))) return list[i];
+  }
+  return null;
+}
+function initVoices() {
+  try {
+    if (typeof speechSynthesis === "undefined" || !speechSynthesis) return;
+    if (speechSynthesis.addEventListener) speechSynthesis.addEventListener("voiceschanged", refreshVoices);
+    else speechSynthesis.onvoiceschanged = refreshVoices;
+    refreshVoices();
+    /* 일부 기기는 voiceschanged를 늦게 보내거나 아예 보내지 않는다 */
+    setTimeout(refreshVoices, 300); setTimeout(refreshVoices, 1500); setTimeout(refreshVoices, 4000);
+    window.addEventListener("online", refreshVoices);
+    window.addEventListener("offline", refreshVoices);
+  } catch (e) {}
+}
+initVoices();
+
+/* ---- 발음 속도 ----
+   0.75x 천천히 · 0.9x 보통(기본) · 1.0x 빠르게. 예전 '1.0=보통' 기록도 받아 준다. */
+var SPEED_SLOW = 0.75, SPEED_NORMAL = 0.9, SPEED_FAST = 1;
+var SPEAK_WATCH_MS = 8000;
+var _speakWatch = null;
+function clearSpeakWatch() { if (_speakWatch) { clearTimeout(_speakWatch); _speakWatch = null; } }
+
+/* 사전 표기의 복수 어미(', -en' · ', ⸚er' · ', -' · ', Pl.')만 걷어낸다.
+   문장 속 쉼표('Ja, das stimmt.')는 건드리지 않는다. */
+function speechText(t) {
+  var s = String(t == null ? "" : t).replace(/\s+/g, " ").trim();
+  if (!s) return "";
+  s = s.replace(/,\s*(?:[-\u2013\u2e1a\u0308][^\s,\/]*|Pl\.?)\s*$/i, "");
+  s = s.replace(/,\s*[-\u2013\u2e1a\u0308][^\s,\/]*(?=\s*\/)/g, "");
+  return s.replace(/\s+/g, " ").trim();
+}
+
+var _speakSeq = 0;
 function speak(text, rate) {
-  if (!text) return;
+  var s = speechText(text);
+  if (!s) return;
+  var mySeq = ++_speakSeq;              /* 뒤이은 speak가 있으면 앞의 50ms 예약은 버린다 */
   if (typeof speechSynthesis === "undefined" || typeof SpeechSynthesisUtterance === "undefined") {
     toast("이 브라우저는 소리를 지원하지 않아요");
     return;
   }
-  try {
-    speechSynthesis.cancel();
-    var u = new SpeechSynthesisUtterance(String(text));
-    u.lang = "de-DE";
-    u.rate = Number(rate) || (DB && DB.ui && DB.ui.rate) || SPEED_NORMAL;
-    u.pitch = 1;
-    var v = pickVoice();
-    if (v) u.voice = v;
-    speechSynthesis.speak(u);
-  } catch (e) { toast("소리를 재생할 수 없어요"); }
+  var synth = speechSynthesis;
+  var r = Number(rate) || (DB && DB.ui && DB.ui.rate) || SPEED_NORMAL;
+  var busy = false;
+  try { busy = !!(synth.speaking || synth.pending); } catch (e) {}
+  try { synth.cancel(); } catch (e) {}
+  var go = function (useLocal) {
+    if (mySeq !== _speakSeq) return;
+    try {
+      var u = new SpeechSynthesisUtterance(s);
+      u.lang = "de-DE";
+      u.rate = r; u.pitch = 1; u.volume = 1;
+      var v = useLocal ? localVoice() : pickVoice();
+      if (v) { u.voice = v; if (v.lang) u.lang = v.lang; }
+      u.onend = function () { if (window.__vokaUtt === u) clearSpeakWatch(); };
+      u.onerror = function (e) {
+        var err = e && e.error;
+        if (err === "interrupted" || err === "canceled") return;
+        if (window.__vokaUtt === u) clearSpeakWatch();
+        /* 온라인 음성 실패(오프라인 등) → 로컬 음성으로 한 번만 다시 */
+        if (v && v.localService === false && !useLocal) { go(true); return; }
+      };
+      window.__vokaUtt = u;                 /* Chrome이 문장 중간에 GC로 끊는 것 방지 */
+      clearSpeakWatch();
+      _speakWatch = setTimeout(function () {
+        _speakWatch = null;
+        try { if (!synth.speaking) synth.cancel(); } catch (e) {}   /* 멈춘 발화 풀어 주기 */
+      }, SPEAK_WATCH_MS);
+      synth.resume();
+      synth.speak(u);
+    } catch (e) { toast("소리를 재생할 수 없어요"); }
+  };
+  /* 앞 발화가 남아 있으면 50ms 뒤에, 아니면 지금 바로(모바일 제스처 컨텍스트 유지) */
+  if (busy) setTimeout(function () { if (mySeq === _speakSeq) go(false); }, 50);
+  else go(false);
 }
 function sayAttrs(text) { return ' data-act="say" data-v="' + esc(text) + '"'; }
 /* 느리게(0.75x) 듣기 */
@@ -1745,7 +1875,7 @@ function defaultDB() {
   return {
     v: 1, gateV: 1, active: "p0",
     profiles: FAMILY.map(function (f) { return newProfile(f.id, f.name, f.emoji); }),
-    ui: { tab: "learn", level: "A1", speak: "all", gram: "A1", rate: 1, voice: "",
+    ui: { tab: "learn", level: "A1", speak: "all", gram: "A1", rate: 0.9, rateV: 1, voice: "",
       coach: true, subHide: true, drillSec: 3, dikRate: 1, trainTab: "art" }
   };
 }
@@ -1776,7 +1906,7 @@ function normalizeProfile(p) {
   p.acc = p.acc || {}; p.cp = p.cp || {}; p.weak = p.weak || {};
   p.sp = p.sp || {}; p.stk = p.stk || {}; p.art = p.art || {};
   p.cause = p.cause || {}; p.causeEx = p.causeEx || {}; p.dk = p.dk || {};
-  if (p.rate != null && p.rate !== SPEED_SLOW && p.rate !== SPEED_NORMAL) p.rate = null;
+  if (p.rate != null && p.rate !== SPEED_SLOW && p.rate !== SPEED_NORMAL && p.rate !== SPEED_FAST) p.rate = null;
   p.xp = p.xp || 0; p.hearts = (p.hearts == null ? 5 : p.hearts);
   p.streak = p.streak || 0; p.lastDay = p.lastDay || "";
   return p;
@@ -1795,8 +1925,16 @@ function normalizeDB() {
   if (!u.gram) u.gram = "A1";
   if (!u.speak) u.speak = "all";
   if (!u.rate) u.rate = SPEED_NORMAL;
-  /* 예전 0.7/0.85 같은 값은 새 두 단계(0.75/1.0)로 맞춘다 */
-  if (u.rate !== SPEED_SLOW && u.rate !== SPEED_NORMAL) u.rate = SPEED_NORMAL;
+  /* 예전 0.7/0.85 같은 값은 새 단계(0.75/0.9/1.0)로 맞춘다 */
+  if (u.rateV !== 1) {
+    /* 예전에는 1.0x가 유일한 '보통'(사실상 기본값)이었다 → 새 기본 0.9x로 한 번만 옮긴다 */
+    if (u.rate === SPEED_FAST) u.rate = SPEED_NORMAL;
+    for (var pr = 0; pr < DB.profiles.length; pr++) {
+      if (DB.profiles[pr] && DB.profiles[pr].rate === SPEED_FAST) DB.profiles[pr].rate = null;
+    }
+    u.rateV = 1;
+  }
+  if (u.rate !== SPEED_SLOW && u.rate !== SPEED_NORMAL && u.rate !== SPEED_FAST) u.rate = SPEED_NORMAL;
   if (!u.tab) u.tab = "learn";
   if (!u.exam) u.exam = "A1";
   if (u.voice == null) u.voice = "";
@@ -2781,7 +2919,7 @@ function renderLesson() {
     body += '<div class="qprompt">소리만 듣고 답하세요<small>글자를 가렸어요 · 귀가 먼저예요</small></div>' +
       '<div class="blindcard">' +
       '<div class="blindmask">' + (LS.hint ? "" : "🙈") + "</div>" +
-      '<div class="blindsound"><button class="audio bigaudio" ' + sayAttrs(q.text) + ' aria-label="다시 듣기 (1.0x)"><span>🔊</span><small>1.0x</small></button>' +
+      '<div class="blindsound"><button class="audio bigaudio" ' + sayAttrs(q.text) + ' aria-label="다시 듣기 (0.9x)"><span>🔊</span><small>0.9x</small></button>' +
       '<button class="turtle" ' + saySlowAttrs(q.text) + '>🐢 0.75x</button>' +
       '<button class="weakbtn dark" data-act="weakMark">🤔 약점</button></div>' +
       '<button class="hintbtn' + (LS.hint ? " on" : "") + '" data-act="blindHint">' +
@@ -5812,19 +5950,27 @@ function renameProfile(id, name) {
   saveDB(); renderHeader();
 }
 
+function rateLabel(r) {
+  r = Number(r);
+  if (r === SPEED_SLOW) return "0.75x 천천히";
+  if (r === SPEED_FAST) return "1.0x 빠르게";
+  return "0.9x 보통";
+}
 function showSettings() {
   var p = prof();
-  var rates = [[SPEED_SLOW, "🐢 0.75x 천천히"], [SPEED_NORMAL, "🔊 1.0x 보통"]];
+  var rates = [[SPEED_SLOW, "🐢 0.75x 천천히"], [SPEED_NORMAL, "🔊 0.9x 보통"], [SPEED_FAST, "⚡ 1.0x 빠르게"]];
   var rateHtml = rates.map(function (r) {
     return '<button class="btn ' + (Number(p.rate || DB.ui.rate) === r[0] ? "" : "soft") +
-      '" style="flex:1;padding:10px;font-size:12.5px" data-act="setRate" data-v="' + r[0] + '">' + r[1] + "</button>";
+      '" style="flex:1;padding:10px;font-size:12px" data-act="setRate" data-v="' + r[0] + '">' + r[1] + "</button>";
   }).join("");
   var vs = deVoices();
   var vopts = voiceOptionsHtml();
   var voiceField = '<div class="field" style="display:block"><div class="lbl" style="margin-bottom:8px">🗣️ 독일어 음성<small>' +
-    (vs.length ? vs.length + "개 발견" : "기기에 독일어 음성이 없어요") + "</small></div>" +
-    '<div style="display:flex;gap:6px;align-items:center"><select id="voiceSel" class="voicelist" aria-label="독일어 음성 선택">' +
-    vopts + '</select><button class="btn soft" style="flex:0 0 auto;padding:10px 12px;font-size:12px" data-act="testVoice">▶ 미리듣기</button></div></div>';
+    (vs.length ? vs.length + "개 발견 · 자동이면 품질 1위를 씀" : "기기에 독일어 음성이 없어요") + "</small></div>" +
+    '<div style="display:flex;flex-direction:column;gap:6px"><select id="voiceSel" class="voicelist" style="width:100%" aria-label="독일어 음성 선택">' +
+    vopts + '</select><button class="btn soft" style="align-self:flex-end;padding:8px 12px;font-size:12px" data-act="testVoice">▶ 미리듣기</button></div>' +
+    voiceRankHtml() +
+    voiceTipHtml() + "</div>";
   showModal('<div class="mhead"><h3>⚙️ 설정</h3><button class="close" data-act="closeModal">✕</button></div>' +
     '<div class="field"><div class="lbl">🙋 내 이름<small>' + esc(p.emoji) + " 프로필</small></div>" +
     '<input type="text" value="' + esc(p.name) + '" data-act="rename" data-v="' + p.id + '"></div>' +
@@ -5840,7 +5986,7 @@ function showSettings() {
     }).join("") + '</div></div>' +
     '<div class="field"><div class="lbl">🔓 자유 열기<small>승급 관문을 건너뛰고 바로 체험 (보조)</small></div>' +
     '<button class="switch' + (p.free ? " on" : "") + '" data-act="toggleFree"><i></i></button></div>' +
-    '<div class="field" style="display:block"><div class="lbl" style="margin-bottom:8px">🔊 발음 속도<small>speak() 기본 속도</small></div>' +
+    '<div class="field" style="display:block"><div class="lbl" style="margin-bottom:8px">🔊 발음 속도<small>단어·문장 기본 재생 속도</small></div>' +
     '<div style="display:flex;gap:6px">' + rateHtml + "</div></div>" +
     voiceField +
     '<div class="sec-title"><h2 style="font-size:14px">💾 백업</h2></div>' +
@@ -5854,16 +6000,63 @@ function showSettings() {
     '<div class="note">기록은 이 기기 브라우저에만 저장돼요 🔒<br>내보낸 JSON 파일로 다른 기기에서 이어서 배울 수 있어요.</div>');
 }
 
-/* 기기 독일어 음성 목록 (설정 모달의 select) */
+/* 기기 독일어 음성 목록 (설정 모달의 select) — 품질 점수 순서 + 품질/온라인 라벨 */
 function voiceOptionsHtml() {
   var vs = deVoices();
-  var h = '<option value="">자동 (기기 기본 독일어)</option>';
+  var top = vs[0];
+  var auto = "자동" + (top ? " — " + voiceShortName(top) + " · " + voiceQuality(top) : " (기기 기본 독일어)");
+  var h = '<option value="">' + esc(auto) + "</option>";
   for (var vi = 0; vi < vs.length; vi++) {
     var vid = vs[vi].voiceURI || vs[vi].name;
-    h += '<option value="' + esc(vid) + '"' + (DB.ui.voice === vid ? " selected" : "") + ">" +
-      esc(vs[vi].name + " · " + (vs[vi].lang || "")) + "</option>";
+    h += '<option value="' + esc(vid) + '"' + ((DB.ui.voice || "") === vid ? " selected" : "") + ">" +
+      esc(voiceLabel(vs[vi])) + "</option>";
   }
   return h;
+}
+/* 품질 등급별 음성 이름을 한눈에 (드롭다운을 열지 않아도 보이게) */
+function voiceRankHtml() {
+  var vs = deVoices();
+  if (!vs.length) return "";
+  var groups = [
+    { q: "고품질", cls: "hq", max: 3 },
+    { q: "기본", cls: "bs", max: 2 },
+    { q: "권장 안 함", cls: "no", max: 3 }
+  ];
+  var rows = "";
+  for (var g = 0; g < groups.length; g++) {
+    var gr = groups[g], names = [];
+    for (var i = 0; i < vs.length && names.length < gr.max; i++) {
+      if (voiceQuality(vs[i]) === gr.q) names.push("<b>" + esc(voiceShortName(vs[i])) + "</b>");
+    }
+    if (!names.length) continue;
+    rows += '<div><i class="' + gr.cls + '">' + gr.q + "</i>" + names.join(" · ") + "</div>";
+  }
+  return rows ? '<div class="vrank">' + rows + "</div>" : "";
+}
+/* ---- 기기별 고음질 음성 안내 ---- */
+function deviceKind() {
+  var ua = navigator.userAgent || "";
+  if (/iPad|iPhone|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1)) return "ios";
+  if (/Android/.test(ua)) return "android";
+  if (/Windows/.test(ua)) return "windows";
+  if (/Macintosh|Mac OS/.test(ua)) return "mac";
+  return "other";
+}
+var VOICE_TIPS = {
+  android: { t: "Android", d: "설정 → 일반(시스템) → 언어 및 입력 → 텍스트 음성 변환(TTS) → 기본 엔진을 ‘Google 음성 서비스(Speech Services by Google)’로 선택하고, 음성 데이터 설치에서 독일어(Deutsch)를 받으세요. Chrome으로 열면 자동으로 그 음성을 씁니다." },
+  ios: { t: "iPhone · iPad", d: "설정 → 손쉬운 사용 → 음성 콘텐츠 → 음성 → 독일어에서 Anna(고품질/프리미엄)를 내려받으면 자동으로 그 음성을 씁니다. Safari를 권장해요." },
+  windows: { t: "Windows", d: "Edge로 열면 Katja · Conrad · Seraphina Online (Natural) 음성으로 가장 자연스럽게 들려요(인터넷 필요). Chrome에서는 설정 → 시간 및 언어 → 음성 → 음성 추가에서 독일어(Katja · Hedda)를 설치하세요." },
+  mac: { t: "Mac", d: "시스템 설정 → 손쉬운 사용 → 음성 콘텐츠 → 시스템 음성 관리 → 독일어 → Anna(프리미엄)를 내려받으세요. Safari · Chrome 모두 됩니다." },
+  other: { t: "이 브라우저", d: "Chrome · Edge · Safari 최신 버전에서 독일어 음성을 자동으로 고릅니다. 음성이 없으면 운영체제의 텍스트 음성 변환 설정에서 독일어를 설치하세요." }
+};
+function voiceTipHtml() {
+  var k = deviceKind(), cur = VOICE_TIPS[k] || VOICE_TIPS.other;
+  var order = ["android", "ios", "windows", "mac"];
+  var rest = order.filter(function (x) { return x !== k; }).map(function (x) {
+    return '<div><b>' + VOICE_TIPS[x].t + '</b> ' + VOICE_TIPS[x].d + '</div>';
+  }).join("");
+  return '<div class="vtip"><b>📱 ' + cur.t + '에서 가장 자연스러운 음성</b><p>' + cur.d + '</p></div>' +
+    '<details class="vtip-more"><summary>다른 기기 안내 보기</summary><div class="vtip-all">' + rest + '</div></details>';
 }
 /* 음성 목록이 늦게 로드되면 열려 있는 설정의 목록만 갱신한다 */
 function refreshVoiceSelect() {
@@ -5975,7 +6168,7 @@ var ACTIONS = {
   tab: function (v) { goTab(v); },
   say: function (v, el) {
     var r = el.getAttribute("data-r");
-    speak(v, r ? Number(r) : (DB.ui.rate || 1));
+    speak(v, r ? Number(r) : (DB.ui.rate || SPEED_NORMAL));
   },
   setLevel: function (v) { DB.ui.level = v; saveDB(); renderView(); renderHeader(); },
   setGram: function (v) { DB.ui.gram = v; saveDB(); renderView(); },
@@ -6127,9 +6320,9 @@ var ACTIONS = {
   closeModal: closeModal,
   modalBg: function (v, el, e) { if (e.target === el) closeModal(); },
   switchProfile: function (v) { setProfile(v); showProfiles(); },
-  setRate: function (v) { DB.ui.rate = Number(v); prof().rate = Number(v); saveDB(); showSettings(); toast("발음 속도를 바꿨어요"); },
+  setRate: function (v) { DB.ui.rate = Number(v); prof().rate = Number(v); saveDB(); showSettings(); toast("발음 속도 " + rateLabel(v)); },
   setVoice: function (v) { DB.ui.voice = v || ""; saveDB(); speak("Guten Morgen! Wie geht es dir?", SPEED_NORMAL); },
-  testVoice: function () { speak("Guten Morgen! Ich bin dein Deutschlehrer.", Number(DB.ui.rate) || 1); },
+  testVoice: function () { speak("Guten Morgen! Ich bin dein Deutschlehrer.", Number(DB.ui.rate) || SPEED_NORMAL); },
 
   /* ---- 관사·복수형 ---- */
   artStart: function (v) { startArtikel(v || "blitz"); },
