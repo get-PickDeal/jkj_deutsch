@@ -3,50 +3,48 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#FFF8F1">
+<meta name="theme-color" content="#F4F5F7">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
-<meta name="description" content="가족이 함께 배우는 독일어 학습 앱 · A1·A2·B1 3,375단어 + SODA Kinder 112단어 · 회화 57주제 · 문법 85단원 510문제 · 관사 스피드 · 받아쓰기 · 현지 생활 특별 단원">
+<meta name="description" content="가족이 함께 배우는 독일어 학습 앱 · A1·A2·B1 3,375단어 · 회화 57주제 2단계 · 핵심 패턴 130 · 미니 스토리 38 · 문법 85단원 510문제 · 관사 스피드 · 받아쓰기 · 발음 규칙">
 <title>독일어 패밀리 · 가족 독일어 학습</title>
 <style>
 :root{
-  --cream:#FFF8F1; --paper:#FFFFFF; --ink:#3B3949; --muted:#8D8799; --line:#F2E7DC;
-  --mint:#63C6A0; --mint-soft:#E4F7EE; --mint-ink:#1C7557;
-  --sky:#78B9E8; --sky-soft:#E7F3FD; --sky-ink:#1B5C8A;
-  --lilac:#A992E0; --lilac-soft:#F0EAFB; --lilac-ink:#574399;
-  --peach:#FFB98A; --peach-soft:#FFF0E5; --peach-ink:#B15520;
-  --sun:#FFD36E; --sun-soft:#FFF6DC; --sun-ink:#8A6100;
-  --bad:#F08A8A; --bad-soft:#FDECEC; --bad-ink:#A33A3A;
-  --mid:#F0B93F; --mid-soft:#FFF6DE; --mid-ink:#8A6100;
-  --ok:#4EBE86; --ok-soft:#E3F7EC; --ok-ink:#1C7557;
-  --r:24px; --r-sm:16px; --r-xs:12px;
-  --shadow:0 2px 6px rgba(120,95,70,.06),0 10px 26px rgba(120,95,70,.07);
-  --shadow-up:0 -6px 24px rgba(120,95,70,.10);
-  --tab-bg:rgba(255,250,244,.94);
+  --cream:#F5F6F8; --paper:#FFFFFF; --ink:#171A21; --muted:#6B7280; --line:#E4E7EE;
+  --accent:#3A57D6; --accent-soft:#EDF0FD; --accent-ink:#26399E;
+  --mint:#1F8F6C; --mint-soft:#E7F5EF; --mint-ink:#12654C;
+  --sky:#3D7BD0; --sky-soft:#EAF2FC; --sky-ink:#1B4E8C;
+  --lilac:#5D52C0; --lilac-soft:#EFEDFB; --lilac-ink:#3E3189;
+  --peach:#CC6B2E; --peach-soft:#FBEEE4; --peach-ink:#8F4618;
+  --sun:#C8951F; --sun-soft:#FBF4E2; --sun-ink:#755407;
+  --bad:#C94646; --bad-soft:#FBECEC; --bad-ink:#962B2B;
+  --mid:#C08C1C; --mid-soft:#FAF2DA; --mid-ink:#755407;
+  --ok:#249067; --ok-soft:#E5F5ED; --ok-ink:#146247;
+  --r:18px; --r-sm:14px; --r-xs:10px;
+  --shadow:0 1px 2px rgba(23,26,33,.04),0 6px 16px rgba(23,26,33,.05);
+  --shadow-up:0 -4px 16px rgba(23,26,33,.07);
+  --tab-bg:rgba(255,255,255,.92);
 }
 @media (prefers-color-scheme: dark){
   :root{
-    --cream:#171419; --paper:#211D26; --ink:#F2EEF7; --muted:#A39BB0; --line:#332C3C;
-    --mint-soft:#153026; --mint-ink:#8FE3BE; --sky-soft:#152A38; --sky-ink:#9AD2F5;
-    --lilac-soft:#261E36; --lilac-ink:#C9B6F5; --peach-soft:#33231A; --peach-ink:#FFC39B;
-    --sun-soft:#332A14; --sun-ink:#FFD98F; --bad-soft:#3A2021; --bad-ink:#FFAFAF;
-    --mid-soft:#3A2E13; --mid-ink:#FFDF9B; --ok-soft:#14301F; --ok-ink:#8FE3BE;
-    --shadow:0 2px 6px rgba(0,0,0,.4),0 10px 26px rgba(0,0,0,.32);
-    --shadow-up:0 -6px 24px rgba(0,0,0,.4);
-    --tab-bg:rgba(24,21,29,.94);
+    --cream:#0F1116; --paper:#171A21; --ink:#E9EBF1; --muted:#98A0AE; --line:#282D37;
+    --accent:#8FA6FF; --accent-soft:#1A2038; --accent-ink:#BCC8FF;
+    --mint-soft:#132A24; --mint-ink:#7FD9B8; --sky-soft:#152539; --sky-ink:#9CC6F5;
+    --lilac-soft:#221E38; --lilac-ink:#BEB4F5; --peach-soft:#2E2118; --peach-ink:#F5BE97;
+    --sun-soft:#2E2612; --sun-ink:#F0CE8A; --bad-soft:#331D1E; --bad-ink:#F5A7A7;
+    --mid-soft:#312912; --mid-ink:#F0D79A; --ok-soft:#12291D; --ok-ink:#7FD9B8;
+    --shadow:0 1px 2px rgba(0,0,0,.45),0 8px 20px rgba(0,0,0,.35);
+    --shadow-up:0 -4px 16px rgba(0,0,0,.4);
+    --tab-bg:rgba(15,17,22,.94);
   }
 }
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html,body{margin:0;padding:0}
 body{
-  background:
-    radial-gradient(120% 60% at 12% -10%, #FFF1E2 0%, rgba(255,241,226,0) 60%),
-    radial-gradient(100% 50% at 92% 0%, #E9F6FF 0%, rgba(233,246,255,0) 55%),
-    var(--cream);
-  background-attachment:fixed;
+  background:var(--cream);
   color:var(--ink);
-  font-family:ui-rounded,"SF Pro Rounded","Apple SD Gothic Neo","Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans KR","Malgun Gothic",system-ui,-apple-system,sans-serif;
+  font-family:"Liberation Sans",system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;
   font-size:16px;line-height:1.5;letter-spacing:-.01em;
   padding-bottom:calc(92px + env(safe-area-inset-bottom));
   min-height:100vh;
@@ -891,6 +889,360 @@ footer.foot{text-align:center;color:var(--muted);font-size:11px;padding:24px 0 8
 .dlgrow .dtx b{display:block;font-size:13px;font-weight:900;line-height:1.35}
 .dlgrow .dtx small{display:block;font-size:10.5px;font-weight:700;color:var(--muted);line-height:1.4}
 
+/* ============================================================
+   2026-12 · 앱 형식 정돈 (깔끔 · 직관 · 일관된 포인트)
+   · 유아풍 그라디언트/그림자 줄이고, 카드·구분선·타이포 리듬 통일
+   · 5탭 + 내부 세그먼트 구조, 새 기능(대화·패턴·스토리·발음·MY)
+   ============================================================ */
+header.top{background:var(--cream);border-bottom:1px solid var(--line);box-shadow:none;padding:11px 0 9px}
+.toprow{gap:8px}
+.profilechip{border-radius:12px;border:1px solid var(--line);box-shadow:none;background:var(--paper);padding:5px 10px 5px 6px;gap:8px}
+.profilechip .av{width:32px;height:32px;font-size:17px;border-radius:9px;background:var(--accent-soft)}
+.profilechip .nm b{font-size:13.5px}
+.profilechip .nm small{font-size:10px}
+.iconbtn{width:36px;height:36px;border-radius:11px;border:1px solid var(--line);box-shadow:none;font-size:15px;background:var(--paper)}
+.statrow{gap:6px;margin-top:8px}
+.stat{padding:4px 10px;border-radius:99px;border:1px solid var(--line);box-shadow:none;font-size:11.5px;background:var(--paper)}
+.stat .ic{font-size:12px}
+.heartdot{font-size:12.5px}
+.inftoggle{font-size:9.5px}
+
+/* ---- 세그먼트 ---- */
+.seg{background:#ECEEF2;border:1px solid var(--line);box-shadow:none;border-radius:12px;padding:3px;gap:3px;margin:10px 0 12px}
+@media (prefers-color-scheme: dark){ .seg{background:#1D212A} }
+.seg button{border-radius:9px;font-size:12.5px;padding:8px 4px;font-weight:800;letter-spacing:-.01em;gap:4px}
+.seg button.on{background:var(--ink);color:var(--paper);box-shadow:none}
+@media (prefers-color-scheme: dark){ .seg button.on{background:#E9EBF1;color:#0F1116} }
+.seg.lv button.on{color:#fff;background:var(--ink)}
+.seg.lv button.on.lv-a1{background:var(--mint);color:#fff}
+.seg.lv button.on.lv-a2{background:var(--peach);color:#fff}
+.seg.lv button.on.lv-b1{background:var(--lilac);color:#fff}
+.seg.sub{margin:2px 0 12px;background:transparent;border:0;padding:0;gap:6px}
+.seg.sub button{background:var(--paper);border:1px solid var(--line);border-radius:10px;font-size:12px;padding:9px 6px}
+.seg.sub button.on{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+@media (prefers-color-scheme: dark){ .seg.sub button.on{background:#E9EBF1;color:#0F1116;border-color:#E9EBF1} }
+
+/* ---- 공통 ---- */
+.card{border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow)}
+.btn{border-radius:12px;padding:12px 16px;font-size:13.5px;box-shadow:none}
+.btn.soft{border:1px solid var(--line);box-shadow:none}
+.btn.coachgo{background:var(--ink)}
+.chip{padding:7px 12px;border:1px solid var(--line);border-radius:99px;font-size:11.5px;background:var(--paper);color:var(--muted)}
+.chip.on{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+@media (prefers-color-scheme: dark){ .chip.on{background:#E9EBF1;color:#0F1116;border-color:#E9EBF1} }
+.sec-title{margin:16px 2px 9px}
+.sec-title h2{font-size:14.5px}
+.sec-title small{font-size:11px}
+
+/* ---- 하단 탭 ---- */
+.tabs .in{grid-template-columns:repeat(5,1fr);gap:2px;padding:7px 8px 5px}
+.tab{padding:6px 2px 6px;border-radius:10px;font-size:10px;gap:3px;color:var(--muted)}
+.tab .ic{font-size:19px;filter:none;opacity:.9}
+.tab.on{background:transparent;color:var(--accent)}
+.tab.on .ic{opacity:1}
+.tab.on:after{content:"";position:absolute;top:1px;left:50%;width:18px;height:3px;margin-left:-9px;border-radius:99px;background:var(--accent)}
+.tab .badge{top:0}
+
+/* ---- 코스 경로 ---- */
+.coach{background:var(--paper);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:14px}
+.coach:before,.coach:after{display:none}
+.owl{border-radius:11px;border:1px solid var(--line);background:var(--accent-soft);box-shadow:none;font-size:22px;width:42px;height:42px}
+.owl .dot{background:var(--mint)}
+.coachid b{font-size:13.5px}
+.coachbubble{background:var(--cream);border:1px solid var(--line);border-radius:4px 12px 12px 12px;font-size:12.5px;padding:10px 12px 10px 22px}
+.coachbubble .q{color:var(--muted)}
+.modechip{background:var(--cream);border:1px solid var(--line);color:var(--muted)}
+.modechip.on{background:var(--mint-soft);border-color:var(--mint);color:var(--mint-ink)}
+.gates{gap:7px}
+.gate{background:var(--cream);border:1px solid var(--line);border-radius:11px}
+.gtrack{background:#E7E9EF}
+@media (prefers-color-scheme: dark){ .gtrack{background:#262B35} }
+.cpdots i{background:#E1E4EB}
+@media (prefers-color-scheme: dark){ .cpdots i{background:#262B35} }
+.weakgo{background:var(--paper);border:1px solid var(--line);box-shadow:none}
+.coachmini button{background:var(--cream);border:1px solid var(--line)}
+.unitbanner{border-radius:14px;border:1px solid var(--line);border-left:4px solid var(--uc,#1F8F6C);box-shadow:none;padding:12px 14px;margin:8px 0 8px}
+.unitbanner .emoji{font-size:22px}
+.unitbanner h3{font-size:14.5px}
+.unitbanner .cnt{background:var(--cream)}
+.node{width:62px;height:62px;border:3px solid var(--line);font-size:22px;box-shadow:none}
+.node.done{background:var(--mint-soft);border-color:#B7E3D2}
+.node.current{background:var(--sun-soft);border-color:#E9CF92;animation:none}
+@media (prefers-color-scheme: dark){ .node.done{border-color:#2E4A3E} .node.current{border-color:#5A4726} }
+.node.cp{width:66px;height:66px;background:var(--sun-soft);border-color:#E9CF92}
+.node.cp span:first-child{font-size:25px}
+.node.cp.done{background:var(--mint-soft);border-color:#B7E3D2}
+.node .accbadge{background:var(--paper);border:1px solid var(--line);color:var(--muted)}
+.nodelabel{font-size:11px;margin-top:8px}
+.nodelabel b{font-size:12px}
+.unitbanner.locked{opacity:.6}
+.lockednote{font-size:10.5px}
+
+/* ---- 학습 시트 ---- */
+.sheet .shead .close{background:var(--paper);border:1px solid var(--line)}
+.pbar{height:8px;background:#E7E9EF}
+@media (prefers-color-scheme: dark){ .pbar{background:#262B35} }
+.pbar i{background:var(--accent)}
+.qcard{border-radius:16px;border:1px solid var(--line);padding:16px 15px}
+.qkind{border-radius:99px;font-size:10.5px;padding:3px 9px}
+.qkind.t-dialog{background:var(--accent-soft);color:var(--accent-ink)}
+.qprompt{font-size:17px}
+.qprompt small{font-size:11.5px}
+.qword{font-size:26px}
+.opt{border:1.5px solid var(--line);border-radius:12px;padding:13px 14px;font-size:14.5px;box-shadow:none}
+.opt .k{border-radius:6px;width:20px;height:20px}
+.opt.ok{border-color:var(--ok);background:var(--ok-soft)}
+.opt.bad{border-color:var(--bad);background:var(--bad-soft)}
+.audio{border-radius:9px;border:1px solid var(--line)}
+.turtle{border:1px solid var(--line);border-radius:99px}
+.answerstrip{border-radius:12px;border:1.5px dashed var(--line);background:var(--cream)}
+.answerstrip.filled{border-style:solid;border-color:var(--accent)}
+.stripempty{color:var(--muted);font-size:11.5px;font-weight:800;padding:6px}
+.wchip{border-radius:9px;border:1px solid var(--line);box-shadow:none;font-size:14px}
+.wchip.instrip{background:var(--accent-soft);border-color:#C7D0F8}
+@media (prefers-color-scheme: dark){ .wchip.instrip{border-color:#33406E} }
+.fb{border-radius:12px;padding:11px 13px}
+.fb.ok{background:var(--ok-soft);border-color:#BFE3D2}
+.fb.bad{background:var(--bad-soft);border-color:#F0C9C9}
+.combo{border-radius:99px}
+.done-card{padding:22px 16px}
+.done-card .big{font-size:44px;animation:none}
+.done-card h2{font-size:19px}
+.reward{border-radius:12px;border:1px solid var(--line);box-shadow:none}
+.gatehint{border-radius:10px}
+.blindcard{border-radius:16px;background:linear-gradient(160deg,#272B36,#343A4A)}
+.missionbox{border-radius:12px}
+.micbtn{border-radius:12px;background:var(--accent);border:1px solid var(--accent);color:#fff;box-shadow:none}
+@media (prefers-color-scheme: dark){ .micbtn{background:#8FA6FF;border-color:#8FA6FF;color:#11141B} }
+.micbtn.rec{background:var(--bad);border-color:var(--bad);color:#fff}
+.modelans{border-radius:12px}
+
+/* ---- 회화 ---- */
+.speakbanner{border-radius:13px;background:var(--paper);border:1px solid var(--line);box-shadow:none}
+.topicgrid{gap:9px}
+.topic{border-radius:13px;border:1px solid var(--line);border-top:3px solid var(--line);box-shadow:var(--shadow);padding:11px 11px 24px;min-height:96px}
+.topic.a1{border-top-color:var(--mint)}
+.topic.b1{border-top-color:var(--lilac)}
+.topic b{font-size:12.5px}
+.topic .cnt{background:var(--cream)}
+.shadowbox{border-radius:16px;border:1px solid var(--line)}
+.itemrow{border-radius:12px;border:1px solid var(--line)}
+.bub{border-radius:14px}
+.bub.me{background:var(--mint-soft);border:1px solid #BFE3D2}
+.chatopts .opt{border-radius:11px}
+.drillcard{border-radius:16px;border:1px solid var(--line)}
+.drillcard:before{display:none}
+.ring{background:conic-gradient(var(--accent) var(--p,100%),#E7E9EF 0)}
+@media (prefers-color-scheme: dark){ .ring{background:conic-gradient(#8FA6FF var(--p,100%),#262B35 0)} }
+.drillgood{background:var(--mint-soft);color:var(--mint-ink);border:1px solid #BFE3D2}
+.drillsay{background:var(--accent-soft);color:var(--accent-ink);border:1px solid #C7D0F8}
+.drillsee{background:var(--paper);border:1px solid var(--line);color:var(--muted)}
+.subchip{border:1px solid var(--line);background:var(--paper)}
+.subchip.on{background:var(--accent-soft);border-color:#C7D0F8;color:var(--accent-ink)}
+
+/* ---- 단어장 · 특훈 · 문법 ---- */
+.rows{border:1px solid var(--line);border-radius:13px;box-shadow:none}
+.row .pos{background:var(--cream)}
+.mini{border:1px solid var(--line);border-radius:8px}
+.loadmore{border:1.5px dashed var(--line);border-radius:12px}
+.gcard{border-radius:14px;border:1px solid var(--line);box-shadow:var(--shadow)}
+.gno{border-radius:9px}
+.trainhero{background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);padding:13px 14px}
+.trainhero small{color:var(--muted);opacity:1}
+.trcard{border-radius:14px}
+.trstats>div{background:var(--cream);border-radius:10px}
+.artbtn{border-radius:13px;font-size:18px;padding:15px 4px;box-shadow:none}
+.dikcard{border-radius:14px}
+.dikin{border-radius:11px;border:1.5px solid var(--line);background:var(--cream)}
+.dkey{border-radius:9px;background:var(--cream)}
+.rxcard{border-radius:14px}
+.rxmini{border-radius:12px}
+.spcard{border-radius:14px}
+.stkcell{border-radius:11px}
+.urkunde{border-radius:14px}
+
+/* ---- 모달 ---- */
+.msheet{border-radius:16px 16px 0 0}
+.msheet h3{font-size:16px}
+.field input[type=text]{border-radius:10px}
+.profrow{border-radius:12px;border:1px solid var(--line)}
+.statbox{border-radius:12px;border:1px solid var(--line)}
+.switch{background:#DFE2E9}
+@media (prefers-color-scheme: dark){ .switch{background:#2E333D} }
+.voicelist{border-radius:10px;background:var(--cream)}
+
+/* ============ 새 기능 ============ */
+/* 회화 단계 스위치 */
+.regbar{display:flex;align-items:center;gap:8px;padding:6px 16px 0;max-width:720px;margin:0 auto;width:100%}
+.regbar .rglbl{font-size:10px;font-weight:900;color:var(--muted);flex:none;letter-spacing:.02em}
+.seg.reg{flex:1;margin:0;padding:3px;border-radius:10px}
+.seg.reg button{font-size:11px;padding:7px 2px}
+.regnote{font-size:11px;color:var(--muted);font-weight:700;padding:6px 16px 0;max-width:720px;margin:0 auto;line-height:1.5}
+.regnote.small{padding:7px 16px 10px}
+.altline{margin-top:7px;font-size:11.5px;font-weight:700;color:var(--muted);border-top:1px dashed var(--line);padding-top:6px;line-height:1.45}
+.altag{display:inline-block;font-size:9px;font-weight:900;color:var(--accent-ink);background:var(--accent-soft);border-radius:99px;padding:2px 6px;margin-right:6px;vertical-align:1px}
+
+/* 대화 빈칸 채우기 */
+.dialogbox{display:grid;gap:7px;margin:10px 0 4px;padding:12px;border-radius:13px;background:var(--cream);border:1px solid var(--line)}
+.dialogbox .bub{max-width:100%}
+.dialogbox .bub.blank{min-height:40px;border:1.5px dashed var(--line);background:var(--paper);color:var(--muted);text-align:center;padding:10px;border-radius:11px;font-weight:900}
+.dialogbox .bub.blank.filled{border-style:solid;border-color:var(--mint);color:var(--mint-ink);background:var(--mint-soft)}
+.dlgcue{font-size:11px;font-weight:800;color:var(--peach-ink);background:var(--peach-soft);border-radius:9px;padding:7px 10px}
+
+/* 단원 도구 */
+.unittools{display:flex;gap:6px;margin:-2px 0 12px}
+.toolbtn{flex:1;display:flex;align-items:center;gap:8px;padding:9px 11px;border-radius:11px;background:var(--paper);border:1px solid var(--line);text-align:left}
+.toolbtn .ti{font-size:15px}
+.toolbtn .tb{flex:1;min-width:0;line-height:1.2}
+.toolbtn .tb b{display:block;font-size:11.5px;font-weight:900}
+.toolbtn .tb small{display:block;font-size:9.5px;color:var(--muted);font-weight:700;margin-top:2px}
+.toolbtn .tgo{color:var(--muted);font-weight:900}
+
+/* 패턴·스토리·발음 공통 헤더 카드 */
+.pathero,.storyhero,.pronhero{padding:14px 15px;margin-bottom:10px}
+.phl{display:flex;align-items:center;gap:10px}
+.phic{font-size:21px;width:38px;height:38px;border-radius:11px;background:var(--accent-soft);display:flex;align-items:center;justify-content:center;flex:none}
+.phl b{display:block;font-size:14px;font-weight:900}
+.phl small{display:block;font-size:10.5px;font-weight:700;color:var(--muted);line-height:1.45;margin-top:2px}
+.phstats{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:12px 0 10px}
+.phstats>div{background:var(--cream);border-radius:10px;padding:8px 4px;text-align:center}
+.phstats b{display:block;font-size:15px;font-weight:900}
+.phstats small{font-size:9.5px;color:var(--muted);font-weight:800}
+.phbar{height:6px;border-radius:99px;background:var(--line);overflow:hidden;margin-bottom:12px}
+.phbar i{display:block;height:100%;background:var(--accent)}
+
+/* 패턴 트레이너 */
+.patlist{display:grid;gap:9px}
+.patcard{background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:13px 14px;box-shadow:var(--shadow)}
+.patcard.got{border-color:#BFE3D2}
+.ptop{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}
+.ptag{font-size:9px;font-weight:900;color:var(--accent-ink);background:var(--accent-soft);border-radius:99px;padding:3px 8px}
+.pgot{font-size:9.5px;font-weight:900;color:var(--mint-ink)}
+.ptpl{font-size:15.5px;font-weight:900;letter-spacing:-.01em;line-height:1.35}
+.pko{font-size:12.5px;font-weight:800;color:var(--sky-ink);margin-top:2px}
+.ptip{font-size:11px;color:var(--muted);font-weight:700;margin-top:5px;line-height:1.45}
+.pex{display:grid;gap:5px;margin-top:9px;padding-top:9px;border-top:1px solid var(--line)}
+.exrow{display:flex;gap:8px;align-items:flex-start}
+.exrow b{display:block;font-size:12.5px;font-weight:800}
+.exrow small{display:block;font-size:10.5px;color:var(--muted);font-weight:700}
+.pdrill{margin-top:10px;font-size:12px;padding:9px}
+.patbig{font-size:19px;font-weight:900;margin:8px 0 2px;line-height:1.35}
+.patsummary{font-size:12px;font-weight:800;color:var(--muted);background:var(--cream);border-radius:11px;padding:10px 12px;margin-bottom:10px;line-height:1.7}
+
+/* 미니 스토리 */
+.storyctl{display:flex;gap:8px;margin:2px 0 10px}
+.storyctl .btn{flex:1}
+.storymeta{font-size:10.5px;color:var(--muted);font-weight:700;margin-bottom:9px}
+.storylines{display:grid;gap:8px}
+.sline{display:flex;gap:9px;align-items:flex-start;padding:11px 12px;border-radius:12px;background:var(--paper);border:1px solid var(--line);border-left:3px solid var(--accent);transition:border-color .15s,background .15s}
+.sline.b{border-left-color:var(--mint)}
+.sline.on{border-color:var(--ink)}
+.sline .who{flex:none;width:20px;height:20px;border-radius:50%;font-size:10px;font-weight:900;display:flex;align-items:center;justify-content:center;background:var(--accent-soft);color:var(--accent-ink)}
+.sline.b .who{background:var(--mint-soft);color:var(--mint-ink)}
+.sline .stx{flex:1;min-width:0}
+.sline .stx b{display:block;font-size:13.5px;font-weight:800;line-height:1.4}
+.sline .stx small{display:block;font-size:11px;color:var(--muted);font-weight:700;margin-top:2px}
+.sht{font-size:14px;font-weight:900;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.shs{font-size:10.5px;color:var(--muted);font-weight:800;margin-top:1px}
+.storylist{display:grid;gap:8px}
+.storycard{display:flex;gap:10px;align-items:center;text-align:left;padding:12px 13px;border-radius:12px;background:var(--paper);border:1px solid var(--line)}
+.storycard .sci{font-size:19px;flex:none}
+.storycard .scb{flex:1;min-width:0}
+.storycard .scb b{display:block;font-size:13px;font-weight:900}
+.storycard .scb small{display:block;font-size:10.5px;color:var(--muted);font-weight:700;margin-top:1px}
+.storycard .scm{display:inline-block;margin-top:4px;font-size:9px;font-weight:900;color:var(--muted);background:var(--cream);border-radius:99px;padding:2px 7px}
+.storycard .scgo{color:var(--accent);font-weight:900;font-size:11px}
+.storycard .scok{color:var(--mint-ink);font-weight:900}
+
+/* 발음 가이드 */
+.pronlist{display:grid;gap:9px}
+.proncard{background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:13px 14px}
+.prtop{display:flex;align-items:center;gap:8px}
+.prtag{font-size:9px;font-weight:900;color:var(--muted);background:var(--cream);border-radius:99px;padding:2px 7px}
+.prtop b{font-size:14px;font-weight:900}
+.prdesc{font-size:12px;font-weight:700;color:var(--muted);line-height:1.6;margin-top:6px}
+.prex{display:flex;flex-wrap:wrap;gap:6px;margin-top:9px}
+.pchip{display:flex;flex-direction:column;gap:1px;align-items:flex-start;padding:7px 10px;border-radius:9px;background:var(--cream);border:1px solid var(--line);text-align:left}
+.pchip b{font-size:12.5px;font-weight:900}
+.pchip small{font-size:10px;color:var(--muted);font-weight:700}
+
+/* MY */
+.mycard{padding:14px 15px;margin-bottom:6px}
+.myhead{display:flex;align-items:center;gap:10px}
+.myav{width:42px;height:42px;border-radius:12px;background:var(--accent-soft);display:flex;align-items:center;justify-content:center;font-size:21px}
+.mynm{flex:1;min-width:0}
+.mynm b{display:block;font-size:16px;font-weight:900}
+.mynm small{display:block;font-size:11px;color:var(--muted);font-weight:800}
+.myedit{font-size:11.5px;padding:8px 11px}
+.mygrid{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:12px 0 10px}
+.mygrid>div{background:var(--cream);border-radius:10px;padding:8px 4px;text-align:center}
+.mygrid b{display:block;font-size:14px;font-weight:900}
+.mygrid small{font-size:9.5px;color:var(--muted);font-weight:800}
+.mylevel{font-size:11px;font-weight:800;color:var(--muted);margin-top:8px}
+.mygrid6{grid-template-columns:repeat(3,1fr)}
+.famrow{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-bottom:8px}
+.famav{display:flex;flex-direction:column;align-items:center;gap:3px;padding:9px 2px;border-radius:11px;background:var(--paper);border:1px solid var(--line)}
+.famav span{font-size:20px}
+.famav small{font-size:9.5px;font-weight:800;color:var(--muted)}
+.famav.on{border-color:var(--accent);background:var(--accent-soft)}
+.famav.on small{color:var(--accent-ink)}
+.myrows{display:grid;gap:6px;margin-bottom:8px}
+.myrow{display:flex;align-items:center;gap:10px;padding:11px 12px;border-radius:11px;background:var(--paper);border:1px solid var(--line);text-align:left}
+.myrow .mric{font-size:17px}
+.myrow .mrb{flex:1;min-width:0}
+.myrow .mrb b{display:block;font-size:12.5px;font-weight:900}
+.myrow .mrb small{display:block;font-size:10.5px;color:var(--muted);font-weight:700}
+.myrow .mrgo{color:var(--muted);font-weight:900}
+.myswitches{padding:4px 14px;margin-top:8px}
+.swrow{display:flex;align-items:center;gap:10px;padding:11px 0;border-bottom:1px solid var(--line)}
+.swrow:last-child{border-bottom:0}
+.swrow>div:first-child{flex:1}
+.swrow b{display:block;font-size:12.5px;font-weight:900}
+.swrow small{display:block;font-size:10.5px;color:var(--muted);font-weight:700}
+.mynote{font-size:10.5px;color:var(--muted);font-weight:700;text-align:center;line-height:1.6;margin:14px 0 0}
+
+/* 약점 노트 */
+.weaklist{display:grid;gap:6px;max-height:52vh;overflow-y:auto}
+.weakrow{display:flex;align-items:center;gap:8px;padding:9px 10px;border-radius:10px;background:var(--paper);border:1px solid var(--line)}
+.wtag{flex:none;font-size:9px;font-weight:900;color:var(--accent-ink);background:var(--accent-soft);border-radius:99px;padding:2px 6px}
+.weakrow .wb{flex:1;min-width:0}
+.weakrow .wb b{display:block;font-size:12.5px;font-weight:800}
+.weakrow .wb small{display:block;font-size:10px;color:var(--muted);font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wdel{flex:none;width:26px;height:26px;border-radius:8px;background:var(--mint-soft);color:var(--mint-ink);font-weight:900;font-size:12px}
+
+/* 다듬기 2: 코치 카드 높이를 줄여 경로가 첫 화면에 보이게 */
+.coach{padding:13px 13px 12px}
+.coachbubble{margin:9px 0 10px;font-size:12px;line-height:1.5}
+.gates{grid-template-columns:1fr 1fr 1.15fr;gap:6px;margin-bottom:10px}
+.gate{padding:7px 8px}
+.gtop{font-size:9.5px;letter-spacing:-.01em}
+.gtop b{font-size:12px}
+.gtrack{height:5px;margin-top:5px}
+.gsub{display:none}
+.gate.cp .gsub{display:block;font-size:9px;margin-top:3px}
+.cpdots{margin-top:5px;gap:3px}
+.cpdots i{height:4px}
+.coachacts{gap:6px}
+.btn.coachgo{padding:11px 16px;font-size:13.5px}
+.weakgo{padding:10px 12px;font-size:12px}
+.coachmini{margin-top:8px}
+.tab.on{background:var(--accent-soft);color:var(--accent-ink)}
+.tab.on:after{display:none}
+.tab .ic{font-size:18px}
+.blankhint{font-size:12px;font-weight:800;color:var(--muted)}
+.gate.avg .gsub{display:block;font-size:9px;margin-top:3px}
+/* 발음 요약표 */
+.prontable{padding:4px 12px;margin-bottom:10px}
+.pthead{display:grid;grid-template-columns:1fr auto;gap:8px;padding:9px 0 7px;border-bottom:1px solid var(--line);font-size:9.5px;font-weight:900;color:var(--muted);letter-spacing:.02em}
+.ptrow{display:grid;grid-template-columns:1fr auto;gap:8px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}
+.ptrow:last-child{border-bottom:0}
+.ptr-rule b{display:block;font-size:12px;font-weight:900;line-height:1.3}
+.ptr-rule small{display:block;font-size:9px;color:var(--muted);font-weight:800;margin-top:1px}
+.ptr-ex{display:flex;flex-wrap:wrap;gap:4px;justify-content:flex-end;max-width:190px}
+.ptchip{font-size:11px;font-weight:800;padding:4px 7px;border-radius:7px;background:var(--cream);border:1px solid var(--line)}
+.unittools.end{margin:2px 0 14px}
+.unittools.end .toolbtn{background:linear-gradient(180deg,var(--paper),var(--cream))}
+
 </style>
 </head>
 <body>
@@ -902,7 +1254,7 @@ footer.foot{text-align:center;color:var(--muted);font-size:11px;padding:24px 0 8
         <span class="nm"><b id="hd-name">아빠</b><small id="hd-sub">A1 입문 · 0 XP</small></span>
         <span class="caret">▾</span>
       </button>
-      <button class="iconbtn" data-act="settings" aria-label="설정">⚙️</button>
+      <button class="iconbtn" data-act="settings" aria-label="설정">⚙</button>
     </div>
     <div class="statrow" id="hd-stats"></div>
   </div>
@@ -912,8 +1264,9 @@ footer.foot{text-align:center;color:var(--muted);font-size:11px;padding:24px 0 8
   <main id="view"></main>
 
   <footer class="foot">
-    🦉 독일어 패밀리 · A1·A2·B1 3,375단어 · Kinder 112단어 · 회화 57주제 · 문법 510문제<br>관사 스피드 · 받아쓰기 · 현지 생활 특별 단원 · 스티커 수료증<br>
-    학습 기록은 이 기기에만 저장돼요 🔒
+    독일어 패밀리 · A1·A2·B1 3,375단어 · 회화 57주제 2단계 · 패턴 130<br>
+    미니 스토리 38편 · 문법 85단원 510문제 · 관사 스피드 · 받아쓰기 · 발음 규칙<br>
+    학습 기록은 이 기기에만 저장돼요
   </footer>
 </div>
 
@@ -1554,6 +1907,10 @@ footer.foot{text-align:center;color:var(--muted);font-size:11px;padding:24px 0 8
   ]
  }
 ]</script>
+<script id="pair-data" type="application/json">{"c01":["Morgen! / Tag! / 'n Abend!","Hallo! / Na! / Moin moin!","Wie läuft's bei Ihnen? / Alles gut bei dir?","Danke, mir geht's bestens. Und Ihnen?","Geht so. / Kann nicht klagen.","Es freut mich sehr, Sie kennenzulernen.","Ursprünglich komme ich aus Südkorea, aber ich lebe jetzt seit zwei Jahren hier.","Machen Sie's gut! / Bis dann! / Man sieht sich!","Ich wünsche Ihnen ein schönes Wochenende! / Einen schönen Feierabend noch!"],"c02":["Das freut mich wirklich für dich! / Wie schön für dich!","Das ist ja klasse! / Nicht zu fassen!","Das tut mir ehrlich leid für dich. / Wirklich schade!","Da stimme ich dir voll und ganz zu. / Ganz genau, das sehe ich auch so.","Da bin ich allerdings anderer Meinung.","Da bin ich ehrlich gesagt überfragt. / Ich bin mir nicht ganz sicher.","Überhaupt kein Problem! / Das macht doch nichts.","Das ergibt Sinn. / Das ist mir ehrlich gesagt egal.","Im Ernst? / Das kann ich kaum glauben."],"c03":["Können Sie mir sagen, wie spät es ist?","Es ist kurz nach halb vier.","Es geht auf Viertel vor fünf zu.","Können Sie mir sagen, welches Datum heute ist?","Hast du am Freitagabend schon Pläne?","Hast du Lust, zusammen essen zu gehen?","Wann würde es dir am besten passen?","Wäre es möglich, den Termin zu verschieben?","Ich muss den Termin leider absagen, das tut mir leid."],"c04":["Hätten Sie noch einen Tisch für zwei Personen frei?","Ich habe auf den Namen Jung reserviert.","Könnten wir bitte die Speisekarte haben?","Was würden Sie mir empfehlen?","Ich hätte gern einen Cappuccino und dazu ein Stück Kuchen.","Ich ernähre mich vegetarisch. / Ich bin allergisch gegen Nüsse.","Möchten Sie hier essen oder mitnehmen?","Könnten wir bitte zahlen? — Möchten Sie zusammen oder getrennt zahlen?","Machen Sie 25 Euro daraus. / Der Rest ist für Sie!"],"c05":["Danke, ich schaue mich nur ein bisschen um.","Gibt es das auch in Größe M beziehungsweise in Schwarz?","Könnten Sie mir sagen, wo die Umkleidekabinen sind?","Das passt perfekt. / Das ist mir eine Nummer zu groß.","Ich hätte gern zwei Brötchen und ein halbes Brot, bitte.","Kann ich auch mit Karte zahlen?","Möchten Sie eine Tüte? / Könnte ich bitte den Kassenbon haben?","Wäre es möglich, das umzutauschen oder zurückzugeben?"],"c06":["Entschuldigen Sie, könnten Sie mir sagen, wie ich am besten zum Hauptbahnhof komme?","Gehen Sie einfach immer geradeaus und dann nach links beziehungsweise rechts.","Ich hätte gern eine Hin-und-Rückfahrkarte nach Frankfurt.","Können Sie mir sagen, von welchem Gleis der Zug nach Berlin abfährt?","Muss ich unterwegs umsteigen?","Der Zug hat leider etwa 15 Minuten Verspätung.","Ist der Platz hier noch frei?","Entschuldigung, dürfte ich hier bitte aussteigen?"],"c07":["Wissen Sie, wo der Check-in-Schalter beziehungsweise die Gepäckausgabe ist?","Ich bin als Tourist hier und bleibe insgesamt zwei Wochen.","Mein Koffer ist leider nicht angekommen.","Ich würde gern einchecken beziehungsweise auschecken.","Könnten Sie mir sagen, wann und wo das Frühstück serviert wird?","Wie lautet das WLAN-Passwort?","Die Heizung beziehungsweise die Klimaanlage funktioniert leider nicht.","Könnte ich mein Gepäck bis heute Abend hier lassen?"],"c08":["Ich bräuchte einen Termin beim Arzt, bitte.","Ich leide seit gestern unter Kopfschmerzen, Bauchschmerzen und Fieber.","Mir ist schwindelig und ein bisschen übel.","Mein Hals schmerzt und ich habe seit drei Tagen Husten.","Ich bräuchte eine Krankschreibung für meinen Arbeitgeber.","Ich habe hier ein Rezept von meiner Ärztin.","Hätten Sie etwas gegen eine Erkältung beziehungsweise gegen Schmerzen?","Rufen Sie bitte sofort einen Krankenwagen beziehungsweise die Polizei!"],"c09":["Ist die Wohnung noch verfügbar? Wann könnte ich sie besichtigen?","Wie hoch sind die Warmmiete und die Kaltmiete?","Sind die Nebenkosten und die Heizung im Mietpreis enthalten?","Der Wasserhahn tropft, und die Waschmaschine ist leider defekt.","Hallo, ich bin der neue Nachbar von nebenan.","Wären Sie so freundlich, ein Paket für mich anzunehmen?","Können Sie mir sagen, wo der Biomüll, das Papier und der Restmüll hinkommen?"],"c10":["Ich möchte meinen Wohnsitz hier anmelden.","Ich habe meinen Reisepass und die Wohnungsgeberbestätigung dabei.","Ich möchte meinen Aufenthaltstitel verlängern lassen.","Ich würde gern ein Girokonto eröffnen.","Ich möchte dieses Paket nach Südkorea verschicken.","Ich habe eine Benachrichtigungskarte bekommen und möchte mein Paket abholen.","Ich möchte ein Paket nach Korea aufgeben.","Wie lange dauert es, bis die Überweisung ankommt?","Hier ist meine Anmeldebestätigung."],"c11":["Guten Tag, Jung mein Name.","Könnte ich bitte mit Frau Müller sprechen?","Einen kleinen Moment bitte, ich verbinde Sie weiter.","Die Verbindung ist leider schlecht, könnten Sie das bitte wiederholen?","Könnte ich Ihnen eine Nachricht hinterlassen?","Sehr geehrte Frau …, / Sehr geehrter Herr …,","Vielen Dank schon jetzt für Ihre Hilfe.","Mit freundlichen Grüßen / Beste Grüße"],"c12":["Wie wird das Wetter heute? — Es soll regnen, schneien und später sonnig werden.","Heute ist es ziemlich frisch und windig.","Was machst du in deiner Freizeit am liebsten?","Ich treibe gern Sport und gehe oft im Park spazieren.","Am liebsten koche ich, lese Bücher und schaue Serien.","Am Wochenende mache ich einen Ausflug in die Umgebung.","Heute ist es wirklich sehr windig.","Mein größtes Hobby ist das Schwimmen."],"c13":["Könnten Sie das bitte etwas langsamer und deutlicher sagen?","Wie sagt man das auf Deutsch? / Was bedeutet dieses Wort genau?","Ich hätte eine kurze Frage zur Hausaufgabe.","Ich bin als Ingenieur beziehungsweise im Marketing bei ... tätig.","Ich muss mich heute leider krankmelden, ich habe Fieber.","Ich würde gern nächste Woche Urlaub nehmen.","Hast du Lust, mit mir in die Kantine zu gehen?"],"c14":["Ich gratuliere dir herzlich zum Geburtstag!","Ich würde dich gern zu meiner Party einladen.","Vielen Dank für die Einladung! Soll ich vielleicht etwas mitbringen?","Fühl dich ganz wie zu Hause!","Prost! Auf dich! / Zum Wohl!","Lass es dir schmecken! — Danke, ebenfalls!","Es war wirklich ein schöner Abend. Komm gut nach Hause!"],"c15":["Guck mal! / Komm mal kurz her!","Das weißt du doch selbst!","Das ist ja wirklich super!","Das ist nun mal so, da kann man nichts machen.","Was machst du eigentlich beruflich?","Alles klar! / Das passt schon!","Na ja, also ... / Also, um ehrlich zu sein, ...","Ich drücke dir fest die Daumen!","Gute Besserung, werde schnell wieder gesund!"],"b01":["Ich finde, das ist eine gute Idee.",["Ich denke, dass ...","저는 …라고 생각합니다."],["Es ist gut, aber es dauert lange.","좋긴 한데 시간이 오래 걸립니다."],["Ein guter Punkt ist, dass ... / Ein Problem ist, dass ...","좋은 점은 …라는 것 / 문제는 …라는 것"],["Ja, stimmt. / Ich denke auch so.","응, 맞아. / 나도 그렇게 생각해."],["Ich verstehe dich, aber ich denke anders.","네 말은 알겠는데, 나는 다르게 생각해."],["Das ist verschieden. Es kommt darauf an.","그건 경우에 따라 달라요."],["Früher war vieles anders.","예전에는 많은 게 달랐어요."]],"b02":[["Als ich klein war, habe ich oft ... gemacht.","어렸을 때 나는 자주 …했어."],["Wir sind zuerst gekommen. Dann haben wir gegessen.","우리가 먼저 도착했어. 그리고 밥을 먹었어."],["Dann hat es plötzlich geregnet.","그런데 갑자기 비가 왔어."],["Ich habe auf den Bus gewartet. Da habe ich einen alten Freund getroffen.","버스를 기다렸는데 옛 친구를 만났어."],["Das war ein schöner Tag für mich.","나에게는 좋은 날이었어."],["Am Ende war alles gut. Das war Glück.","결국 다 잘 됐어. 운이 좋았지."],["Zu der Zeit habe ich in Seoul gearbeitet.","그때 나는 서울에서 일했어."]],"b03":[["Nächstes Jahr will ich in Deutschland arbeiten.","내년에 독일에서 일하고 싶어요."],["Mein großes Ziel: Ich will gut Deutsch sprechen.","제 큰 목표는 독일어를 잘하는 거예요."],["Ich habe wenig Zeit. Sonst würde ich mehr reisen.","시간이 없어서 여행을 많이 못 해요."],["Nimm das Angebot! Das ist gut.","그 제안을 받아! 좋아."],["Ich hoffe: In Zukunft wird alles besser.","앞으로 다 좋아지길 바라요."],["Ich will dich bald wieder sehen. Das wäre schön.","곧 다시 만나고 싶어. 그러면 좋겠다."],["Ich habe keine Zeit. Ich lese wenig.","시간이 없어서 책을 잘 못 읽어요."]],"b04":[["Ich habe ein Problem mit ...","…에 문제가 있어요."],["Das Gerät ist kaputt. Es geht nicht.","기계가 고장 났어요. 작동하지 않아요."],["Ich habe es online gekauft. Ein Teil fehlt.","온라인으로 샀는데 부품이 하나 없어요."],["Bitte reparieren Sie das oder geben Sie mir das Geld zurück.","수리해 주시거나 돈을 돌려주세요."],["Das tut mir sehr leid. Das war mein Fehler.","정말 죄송해요. 제 실수였어요."],["Das wollte ich nicht.","그럴 생각은 아니었어요."],["Wir finden zusammen eine Lösung.","우리 같이 방법을 찾아요."]],"b05":[["Mach mehr Pausen! Das ist wichtig.","휴식을 더 자주 해! 그게 중요해."],["Sprich zuerst mit ihm. Das ist besser.","먼저 그와 이야기해. 그게 나아."],["Willst du das nicht mal probieren?","그거 한번 해 볼래?"],["Können Sie mir bitte kurz helfen?","잠깐 좀 도와주실 수 있어요?"],["Darf ich das Fenster öffnen?","창문 열어도 돼요?"],["Danke für den Tipp! Er hat mir geholfen.","조언 고마워! 도움이 됐어."],["Mach einen Termin!","예약을 잡아!"]],"b06":[["Ich möchte als ... arbeiten.","저는 …로 일하고 싶습니다."],["Ich arbeite gut im Team und bin zuverlässig.","저는 팀에서 잘 일하고 믿을 만합니다."],["Ich arbeite schon drei Jahre in diesem Bereich.","이 분야에서 3년 일했어요."],["Arbeit und Freizeit müssen zusammenpassen. Das ist mir wichtig.","일과 휴식이 맞아야 해요. 그게 중요해요."],["Kann ich auch zu Hause arbeiten?","집에서도 일할 수 있나요?"],["Diese Woche muss ich leider lange arbeiten.","이번 주에는 아쉽게도 오래 일해야 해요."],["Ich arbeite gern mit anderen zusammen.","다른 사람들과 함께 일하는 걸 좋아해요."]],"b07":[["Ohne Handy können sich viele das Leben nicht mehr vorstellen.","요즘 사람들은 핸드폰 없이 못 살아요."],["Ich lese die Nachrichten meistens im Internet.","나는 보통 인터넷에서 뉴스를 읽어요."],["Mit Social Media bleibe ich in Kontakt.","SNS로 연락을 해요."],["Viele sitzen zu lange vor dem Handy oder Computer.","많은 사람이 핸드폰이나 컴퓨터를 오래 봐요."],["Sicherheit im Internet ist wichtig.","인터넷에서 안전한 게 중요해요."],["Ich habe kein Internet.","인터넷이 안 돼요."],["Die App geht nicht.","앱이 안 돼요."],["Ich stelle das Foto online.","사진을 인터넷에 올려요."]],"b08":[["Wir müssen mehr für die Umwelt machen.","우리는 환경을 위해 더 해야 해요."],["Ich kaufe wenig Plastik und trenne den Müll.","플라스틱을 적게 사고 쓰레기를 나눠요."],["Ich fahre nicht mit dem Auto. Ich fahre lieber mit dem Bus.","차를 안 타요. 버스를 타는 게 좋아요."],["Ich mache das Licht aus. So spare ich Strom.","불을 꺼요. 그래서 전기를 아껴요."],["Das Klima wird wärmer. Das ist ein Problem für alle.","날씨가 더워져요. 모두에게 문제예요."],["Zu Hause trennen wir den Müll: Papier, Glas und Rest.","집에서 쓰레기를 나눠요: 종이, 유리, 나머지."],["Der Strom ist jetzt sehr teuer.","전기가 지금 아주 비싸요."],["Ich dusche kurz. So spare ich Wasser.","짧게 씻어요. 그래서 물을 아껴요."]],"b09":[["Ich esse gesund: viel Gemüse und wenig Süßes.","나는 건강하게 먹어요: 채소 많이, 단것 적게."],["Sport ist gut für den Körper und für den Kopf.","운동은 몸과 머리에 좋아요."],["Bei Stress gehe ich spazieren oder höre Musik.","스트레스 받으면 산책하거나 음악을 들어요."],["Ich esse wenig Fast Food und viel Gemüse.","패스트푸드는 적게, 채소는 많이 먹어요."],["Schlaf ist wichtig für die Gesundheit.","잠은 건강에 중요해요."],["Ich schlafe nur fünf Stunden.","나는 다섯 시간밖에 안 자요."],["Mein Kopf tut oft weh.","머리가 자주 아파요."],["Ich esse wenig Zucker.","설탕을 적게 먹어요."]],"b10":[["Mit Sprachen hat man viele neue Chancen.","언어를 알면 새로운 기회가 많아요."],["Man lernt eine Sprache gut, wenn man jeden Tag spricht.","매일 말하면 언어를 잘 배워요."],["Ich vergleiche die Preise, bevor ich etwas Teures kaufe.","비싼 것을 사기 전에 가격을 비교해요."],["Online kaufen ist einfach. Aber ich kaufe auch im kleinen Laden.","온라인으로 사는 건 쉬워요. 그래도 작은 가게에서도 사요."],["Ich spare jeden Monat ein bisschen Geld.","매달 돈을 조금 모아요."],["Ich spare jeden Monat Geld für später.","나중을 위해 매달 돈을 모아요."],["Für den Kurs zahle ich 200 Euro.","그 수업에 200유로를 내요."],["Ich schaue die Preise im Internet.","인터넷에서 가격을 봐요."]],"b11":[["Wenn man reist, lernt man neue Länder und Menschen kennen.","여행하면 새로운 나라와 사람을 만나요."],["In Deutschland muss man pünktlich sein.","독일에서는 시간을 지켜야 해요."],["Am Anfang war ich überrascht: Am Sonntag ist alles zu.","처음에는 놀랐어요. 일요일에는 가게가 다 닫아요."],["Wer andere Kulturen kennt, versteht die Menschen besser.","다른 문화를 알면 사람들을 더 잘 이해해요."],["Ich möchte einen Urlaub buchen.","휴가를 예약하고 싶어요."],["Was war am besten?","뭐가 제일 좋았어?"],["Bei uns ist das anders.","우리나라에서는 달라요."],["Die Regeln gelten für alle.","규칙은 모두에게 적용돼요."]],"b12":[["Heute spreche ich über das Thema ...","오늘은 … 주제로 말하겠습니다."],["Zuerst erzähle ich von mir. Danach sage ich die guten und schlechten Seiten.","먼저 제 이야기를 하고, 그다음 좋은 점과 나쁜 점을 말할게요."],["Jetzt der nächste Punkt: Wie ist das in meinem Land?","이제 다음 부분: 우리나라에서는 어떨까요?"],["Zum Schluss: ...","마지막으로 …"],["Danke für das Zuhören! Fragen?","들어주셔서 감사합니다! 질문 있나요?"],["Wie sagt man das? Ich weiß das Wort nicht.","이걸 뭐라고 해요? 단어를 몰라요."],["Ich verstehe: Du sagst, dass ...? Richtig?","네 말은 …라는 거지? 맞아?"]],"b13":[["Ich habe / Ich mache / Ich gehe","나는 …을 가지고 있다 / 한다 / 간다"],["Wie geht es dir? / Gibt es das?","어떻게 지내? / 그것 있어?"],["Ich habe eine Frage.","질문이 있어요."],["Kein Problem! / Alles ist in Ordnung.","문제없어! / 다 괜찮아."],["Ich habe keine Lust darauf.","그거 하기 싫어."],["Ich bin genervt.","짜증이 나요."],["Informiere mich bitte.","나에게 알려 줘."],["Lass es sein! / Vergiss das!","그만둬! / 잊어버려!"]],"d01":["Guten Tag, wir haben um zehn Uhr einen Termin.","Meine Tochter hat seit gestern Abend Fieber.","Sie ist acht.","Sie hustet stark und hat Halsschmerzen.","Soll sie lieber zu Hause bleiben?","Muss sie Medikamente nehmen?","Wann wäre die nächste Impfung fällig?","Ich habe ihre Versichertenkarte dabei.","Vielen Dank für Ihre Hilfe, auf Wiedersehen!"],"d02":["Ich habe hier ein Rezept von meiner Ärztin.","Ich bräuchte etwas gegen Husten.","Hätten Sie etwas gegen Kopfschmerzen?","Wie oft am Tag soll ich die Tabletten einnehmen?","Morgens und abends jeweils eine Tablette.","Soll ich die Tropfen vor oder nach dem Essen nehmen?","Kann man das auch Kindern geben?","Ich hätte gern die kleinere Packung.","Was macht das zusammen?","Ich wünsche Ihnen gute Besserung!"],"d03":["Ich würde gern ein Konto eröffnen.","Welche Unterlagen benötigen Sie von mir?","Meine Bankkarte ist verloren gegangen.","Könnten Sie die Karte bitte sofort sperren?","Mit welcher Gebühr muss ich rechnen?","Kann ich hier am Automaten Geld abheben?","Ich möchte Geld auf ein anderes Konto überweisen.","Wie lange dauert es, bis das Geld ankommt?","Könnte ich einen Termin vereinbaren?","Vielen Dank für Ihre Hilfe."],"d04":["Ich möchte meinen Aufenthaltstitel verlängern lassen.","Ich habe um neun Uhr einen Termin.","Welche Dokumente soll ich mitbringen?","Alle Unterlagen habe ich schon eingereicht.","Mein Antrag ist leider noch nicht bearbeitet.","Wie lange dauert die Bearbeitung in der Regel?","Wäre es möglich, die Frist zu verlängern?","Ich bräuchte eine Bescheinigung für meinen Arbeitgeber.","Soll ich die Gebühr sofort bezahlen?","Vielen Dank für die Auskunft."],"d05":["Ich würde gern einen Termin für ein Elterngespräch vereinbaren.","Wie kommt unsere Tochter in der Klasse zurecht?","In Mathematik ist sie besonders stark.","In Deutsch braucht sie noch etwas mehr Übung.","Hat sie schon Freunde in der Klasse gefunden?","Sie ist manchmal ziemlich still.","Wie können wir sie zu Hause unterstützen?","Lesen Sie bitte jeden Tag zehn Minuten mit ihr.","Wie können wir Sie am besten erreichen?","Vielen Dank für das Gespräch."],"d06":["Ich bin übrigens der Vater von Mina, darf ich mich kurz vorstellen?","Worum geht es heute Abend genau?","Für wann ist der Ausflug geplant?","Wer begleitet die Klasse beim Ausflug?","Ich könnte beim Ausflug mithelfen.","Wie hoch sind die Kosten für die Klassenfahrt?","Bis wann soll das Geld überwiesen werden?","Haben Sie noch Fragen?","Das nächste Treffen ist im Januar.","Ich wünsche Ihnen noch einen schönen Abend!"],"d07":["Wann fährt der nächste Zug nach Frankfurt ab?","Können Sie mir sagen, von welchem Gleis der Zug abfährt?","Der Zug hat leider zwanzig Minuten Verspätung.","Muss ich in Mainz umsteigen oder fährt der Zug durch?","Ich würde gern einen Sitzplatz reservieren.","Handelt es sich um einen ICE oder einen Regionalzug?","Ich möchte mein Ticket auf einen anderen Zug umbuchen.","Könnte ich auch einen späteren Zug nehmen?","Wo finde ich den Bahnsteig?","Vielen Dank, ich wünsche Ihnen eine gute Reise!"],"d08":["Guten Tag, ich wohne bei Ihnen im zweiten Stock.","Ein Paket für Sie wurde bei mir abgegeben.","Der Bote hat geklingelt, aber Sie waren nicht zu Hause.","Ich habe es für Sie angenommen.","Hier ist Ihr Paket, es ist ziemlich schwer.","Vielen Dank, das war sehr nett von Ihnen.","Ich gebe Ihnen gern meine Handynummer.","Sagen Sie einfach Bescheid, wenn Sie etwas brauchen.","Ich wünsche Ihnen noch einen schönen Tag!","Bis bald!"],"d09":["Guten Tag, hier ist Familie Jeong aus der Wohnung 12.","Unter der Küchenspüle tropft es, das Rohr ist undicht.","Die Heizung funktioniert seit gestern nicht mehr.","Der Abfluss ist seit gestern verstopft.","Könnten Sie einen Handwerker vorbeischicken?","Wann könnte jemand vorbeikommen?","Der Handwerker kommt morgen zwischen acht und zehn Uhr.","Ich bin am Vormittag zu Hause.","Bitte rufen Sie mich vorher kurz an.","Vielen Dank für die schnelle Hilfe."],"d10":["Wir sind letzte Woche in die neue Wohnung gezogen.","Die neue Wohnung ist deutlich größer als die alte.","Wir würden euch gern zu einer kleinen Feier einladen.","Kommst du am Samstag so gegen sechs?","Würdest du bitte etwas zu trinken mitbringen?","Wir bräuchten noch ein paar Stühle.","Die Nachbarn haben uns beim Umzug schon geholfen.","Beim Umzug haben wir eine Menge gelernt.","Ich wünsche euch alles Gute im neuen Zuhause.","Vielen Dank, dass ihr gekommen seid!"],"s01":["Mein Name ist …, ich bin neu im Kurs.","Woher kommst du ursprünglich?","Ursprünglich komme ich aus …","Und wo wohnst du jetzt?","Was machst du beruflich?","Ich arbeite als Ingenieur.","Ich arbeite bei einer Firma in der Nähe.","Ich spreche ... und etwas ...","Es ist schön, dich kennenzulernen!","Mich auch, freut mich!"],"s02":["Guck mal, das ist ein Foto von meiner Familie.","Das hier ist mein Vater.","Und das ist meine Mutter.","Er ist 52.","Sie arbeitet als Lehrerin an einer Schule.","Hast du Geschwister oder bist du Einzelkind?","Ich bin Einzelkind.","Meine Eltern leben in Hamburg."],"s03":["Ich bräuchte einen Termin, bitte.","Hätten Sie morgen früh noch etwas frei?","Da kann ich leider nicht, das passt mir nicht.","Seit drei Tagen habe ich Husten und Fieber.","Wie ist bitte Ihr Name?","Soll ich etwas mitbringen?","Auf Wiederhören!","Ich wünsche Ihnen gute Besserung!"],"s04":["Gehört auch ein Balkon zur Wohnung?","Wie hoch ist die Miete insgesamt?","Die Kaltmiete liegt bei ... Euro.","Hinzu kommen ... Euro Nebenkosten.","Sind Heizung und Wasser in den Nebenkosten enthalten?","Wie hoch wäre die Kaution?","Ab wann könnte ich einziehen?","Die Wohnung ist ab dem ersten November frei.","Die Wohnung gefällt mir, ich würde sie gern nehmen.","Was muss ich jetzt tun?"],"s05":["Ich habe ... gekauft, aber sie ist leider zu klein.","Könnte ich sie umtauschen?","Hätten Sie den Kassenbon dabei?","Bei uns können Sie die Ware innerhalb von 14 Tagen umtauschen.","Hätten Sie die Jacke auch in Größe M?","Könnte ich sie anprobieren?","Größe M passt deutlich besser!","Sie sitzt auch bequemer.","Dann nehme ich sie mit."],"s06":["Na, wie war dein Wochenende?","Und du, was hast du so gemacht?","Wir sind am Samstag zum See gefahren.","Ich habe endlich ein Buch gelesen.","Am Samstag war es sonnig, am Sonntag hat es dann geregnet.","Das klingt wirklich super.","Im Ernst? Hast du das ganz allein gemacht?"],"s07":["Hast du Lust, am Samstag zu kommen?","Es geht um 18 Uhr bei mir zu Hause los.","Danke für die Einladung! Ich komme sehr gern.","Soll ich vielleicht etwas mitbringen?","Darf ich meine Schwester mitbringen?","Ich könnte etwas später kommen, wäre das okay?","Kein Problem, Hauptsache du kommst!","Ich freue mich schon darauf."],"s08":["Haben Sie einen Termin vereinbart?","Ich habe um 14 Uhr einen Termin.","Ich möchte sie gern kürzer, aber bitte nicht zu kurz.","Hinten bitte etwas kürzer als vorne.","Soll ich Ihnen die Haare auch waschen?","Wie lange dauert das ungefähr?","Möchten Sie vielleicht einen Kaffee?","Ja, gern, aber ohne Milch, bitte.","Und, gefällt Ihnen der Schnitt?","Was macht das?"],"s09":["Ich würde mich gern anmelden.","Welche Verträge bieten Sie an?","Der Jahresvertrag ist unterm Strich günstiger.","Worin liegt der Unterschied?","Könnte ich zuerst ein Probetraining machen?","Das erste Training ist bei uns kostenlos.","Hätten Sie morgen Zeit?","Dann vereinbaren wir einen Termin um halb sieben.","Bitte bringen Sie ein Handtuch mit."],"s10":["Meine Tasche ist im Zug geblieben.","Das war gestern Abend gegen acht.","Es ist eine schwarze Tasche aus Leder.","Vorne hat sie zwei kleine Taschen.","Können Sie die Tasche genauer beschreiben?","Was befand sich in der Tasche?","Bei uns wurde gestern eine schwarze Tasche abgegeben.","Könnte ich sie jetzt abholen?","Dafür brauche ich Ihren Ausweis.","Prüfen Sie bitte, ob alles vollständig ist."],"s11":["Hätten Sie einen Moment Zeit?","Ich würde gern kurz mit Ihnen über ... sprechen.","Das stört mich ehrlich gesagt sehr, weil ...","Das tut mir leid, das war mir nicht bewusst.","Könnten Sie das bitte in Zukunft ...?","Das wäre wirklich gut.","Falls das weiter passiert, müssten wir ...","Dann sind wir uns einig, oder?","Ja, abgemacht."],"s12":["Ich habe das Gerät vor drei Wochen gekauft, aber es funktioniert nicht.","Das kann doch nicht normal sein, oder?","Ich möchte entweder ein neues Gerät oder mein Geld zurück.","Zwei Wochen sind mir ehrlich gesagt zu lang.","Und was passiert, wenn die Reparatur länger dauert?","Könnte ich das schriftlich bekommen?","Wir müssen das Gerät zuerst prüfen lassen.","Ich werde schauen, ob sich die Prüfung beschleunigen lässt.","Ich melde mich, sobald es Neuigkeiten gibt.","Danke, das ist fair."],"s13":["Was hältst du von dem Vorschlag?","Ehrlich gesagt finde ich das etwas übertrieben.","Ich denke, viele Leute würden ..., wenn ...","Da hast du recht, das sehe ich ein.","Das ist wirklich ein guter Punkt.","Das stimmt zwar, andererseits ...","Trotzdem darf man das nicht einfach ...","Ich habe neulich gelesen, dass ...","Mein Vorschlag wäre, einen Kompromiss zu finden.","Das wäre ein guter Kompromiss."],"s14":["Wir könnten ja mal ... besuchen.","Was hältst du davon, nach ... zu fahren?","Ehrlich gesagt würde ich lieber ans Meer fahren.","Das gefällt mir schon deutlich besser.","Wir könnten fliegen, allerdings ist das teurer.","Oder wir nehmen das Auto.","Wir sollten bald buchen, sonst wird es zu teuer.","Dann entscheiden wir das gemeinsam."],"s15":["Ich würde gern kurz mit Ihnen über ... sprechen.","Ich möchte im ... Urlaub nehmen, weil ...","Ich weiß, dass das gerade eine anstrengende Zeit ist.","Deshalb würde ich das gern vorher abschließen.","Ich könnte das bis zum 12. Dezember fertigstellen.","Er wäre bereit, die Aufgabe zu übernehmen.","Ich wäre bereit, dafür ... zu übernehmen, damit ...","Dann genehmige ich den Urlaub unter einer Bedingung.","Vielen Dank für Ihr Verständnis."],"s16":["Ich weiß nicht, wie ich mich am besten vorbereiten soll.","Sobald ich vor den Prüfern sitze, habe ich einen Blackout.","An deiner Stelle würde ich vor allem das Sprechen üben.","Du solltest dir einen Lernplan machen.","Du könntest dich beim Sprechen auch aufnehmen.","Lerne keine ganzen Texte auswendig, sonst klingt es unnatürlich.","Hättest du Lust, zusammen zu üben?","Wie wäre es mit Dienstag nach dem Kurs?"],"s17":["Komm doch rein!","Danke, dass ich hereinschauen darf.","Wie viel Miete müsste ich zahlen?","Das Zimmer kostet 420 Euro warm.","Wer wohnt sonst noch hier?","Wie teilt ihr die Hausarbeit unter euch auf?","Wir haben einen Putzplan, an den sich alle halten.","Wären Haustiere ein Problem?","Wir geben dir bis Freitag Bescheid.","Danke für das nette Gespräch!"],"s18":["Ich würde gern meinen Handyvertrag wechseln.","Mein jetziger Tarif ist mir zu teuer.","So viel Datenvolumen brauche ich gar nicht.","Zu Hause bin ich ohnehin im WLAN.","Dann würde ich Ihnen unseren Tarif „Basic“ empfehlen.","Wie lange läuft die Mindestvertragslaufzeit?","Gibt es versteckte Kosten, mit denen ich rechnen muss?","Dann würde ich den Vertrag gern gleich abschließen.","Könnte ich meine alte Nummer behalten?"],"s19":["Hast du am Samstag Lust?","Klar, ich bin gern dabei!","Könntest du das Fleisch und die Getränke besorgen?","Das könnte Tom übernehmen.","Wenn Lukas mich mitnimmt, kaufe ich alles im Großmarkt.","Falls es doch regnet, gehen wir einfach in meine Wohnung.","Anna isst übrigens kein Fleisch.","Dann grillen wir eben Gemüse und Käse.","Hoffentlich spielt das Wetter mit.","Ich freue mich schon auf Samstag."]}</script>
+<script id="pat-data" type="application/json">[{"id":"b01","cat":"bitten","tpl":"Könnten Sie mir bitte ~?","ko":"~해 주시겠어요?","tip":"Sie 격식 부탁. 동사 원형은 문장 끝에 둡니다.","ex":[["Könnten Sie mir bitte helfen?","저를 좀 도와주시겠어요?"],["Könnten Sie mir bitte das Salz geben?","소금 좀 주시겠어요?"]],"catname":"부탁·정중"},{"id":"b02","cat":"bitten","tpl":"Würden Sie bitte ~?","ko":"~해 주시겠습니까?","tip":"Könnten보다 한 단계 더 정중한 부탁.","ex":[["Würden Sie bitte das Fenster schließen?","창문 좀 닫아 주시겠습니까?"],["Würden Sie bitte kurz warten?","잠시만 기다려 주시겠습니까?"]],"catname":"부탁·정중"},{"id":"b03","cat":"bitten","tpl":"Ich hätte gern ~.","ko":"~을 주세요 / ~하고 싶어요","tip":"가게·식당에서 가장 안전한 주문 표현.","ex":[["Ich hätte gern einen Kaffee.","커피 한 잔 주세요."],["Ich hätte gern zwei Fahrkarten.","표 두 장 주세요."]],"catname":"부탁·정중"},{"id":"b04","cat":"bitten","tpl":"Kannst du mir bitte ~?","ko":"~해 줄래? (반말 친구)","tip":"du 격식. 가족·친구 사이.","ex":[["Kannst du mir bitte helfen?","나 좀 도와줄래?"],["Kannst du mir bitte den Schlüssel geben?","열쇠 좀 줄래?"]],"catname":"부탁·정중"},{"id":"b05","cat":"bitten","tpl":"Wäre es möglich, ~ zu ~?","ko":"~하는 것이 가능할까요?","tip":"불가능할 수도 있는 부탁을 부드럽게 꺼낼 때.","ex":[["Wäre es möglich, den Termin zu verschieben?","약속을 미루는 게 가능할까요?"],["Wäre es möglich, früher zu kommen?","더 일찍 오는 게 가능할까요?"]],"catname":"부탁·정중"},{"id":"b06","cat":"bitten","tpl":"Darf ich ~?","ko":"~해도 될까요?","tip":"허락을 구하는 가장 기본 표현.","ex":[["Darf ich hier sitzen?","여기 앉아도 될까요?"],["Darf ich das Fenster öffnen?","창문 열어도 될까요?"]],"catname":"부탁·정중"},{"id":"b07","cat":"bitten","tpl":"Hätten Sie einen Moment Zeit?","ko":"잠깐 시간 괜찮으세요?","tip":"대화를 시작할 때 쓰는 정중한 도입.","ex":[["Hätten Sie einen Moment Zeit?","잠깐 시간 괜찮으세요?"],["Hätten Sie kurz Zeit für eine Frage?","질문 하나 할 시간 잠깐 있으세요?"]],"catname":"부탁·정중"},{"id":"b08","cat":"bitten","tpl":"Wären Sie so freundlich, ~ zu ~?","ko":"~해 주시겠습니까? (매우 정중)","tip":"편지·관공서처럼 격식이 필요한 상황.","ex":[["Wären Sie so freundlich, mir zu helfen?","저를 도와주시겠습니까?"],["Wären Sie so freundlich, das zu prüfen?","그것을 확인해 주시겠습니까?"]],"catname":"부탁·정중"},{"id":"b09","cat":"bitten","tpl":"Ich brauche bitte ~.","ko":"~이 필요해요","tip":"짧고 분명한 요청. 약국·안내 데스크.","ex":[["Ich brauche bitte eine Tüte.","봉투 하나 필요해요."],["Ich brauche bitte einen Termin.","예약이 필요해요."]],"catname":"부탁·정중"},{"id":"b10","cat":"bitten","tpl":"Gib mir bitte Bescheid, wenn ~.","ko":"~하면 알려 줘","tip":"결과·변경을 기다릴 때.","ex":[["Gib mir bitte Bescheid, wenn du fertig bist.","끝나면 알려 줘."],["Gib mir bitte Bescheid, wenn es Neuigkeiten gibt.","새 소식이 있으면 알려 줘."]],"catname":"부탁·정중"},{"id":"b11","cat":"bitten","tpl":"Könnten wir ~?","ko":"우리 ~할 수 있을까요?","tip":"함께 하는 일을 제안·요청.","ex":[["Könnten wir kurz sprechen?","잠깐 이야기할 수 있을까요?"],["Könnten wir das später machen?","그걸 나중에 할 수 있을까요?"]],"catname":"부탁·정중"},{"id":"b12","cat":"bitten","tpl":"Ich würde gern ~.","ko":"~하고 싶어요","tip":"wollen보다 부드러운 희망 표현.","ex":[["Ich würde gern ein Konto eröffnen.","계좌를 만들고 싶어요."],["Ich würde gern mit dem Chef sprechen.","사장님과 이야기하고 싶어요."]],"catname":"부탁·정중"},{"id":"b13","cat":"bitten","tpl":"Es wäre nett, wenn Sie ~.","ko":"~해 주시면 좋겠어요","tip":"강요 없이 바람을 전하는 표현.","ex":[["Es wäre nett, wenn Sie mir helfen könnten.","저를 도와주시면 좋겠어요."],["Es wäre nett, wenn Sie kurz anrufen.","잠깐 전화 주시면 좋겠어요."]],"catname":"부탁·정중"},{"id":"b14","cat":"bitten","tpl":"Bitte ~ Sie ~.","ko":"~해 주세요","tip":"가장 기본인 명령형 부탁. 짧고 분명하게.","ex":[["Bitte warten Sie einen Moment.","잠시만 기다려 주세요."],["Bitte unterschreiben Sie hier.","여기에 서명해 주세요."]],"catname":"부탁·정중"},{"id":"m01","cat":"meinung","tpl":"Meiner Meinung nach ~.","ko":"제 생각에는 ~","tip":"의견을 여는 가장 안전한 표현.","ex":[["Meiner Meinung nach ist das eine gute Idee.","제 생각에는 좋은 생각이에요."],["Meiner Meinung nach dauert das zu lange.","제 생각에는 너무 오래 걸려요."]],"catname":"의견·동의"},{"id":"m02","cat":"meinung","tpl":"Ich finde, dass ~.","ko":"저는 ~라고 생각해요","tip":"일상 대화에서 가장 많이 쓰는 의견.","ex":[["Ich finde, dass das gut passt.","그게 잘 맞는다고 생각해요."],["Ich finde, dass wir mehr üben müssen.","우리가 더 연습해야 한다고 생각해요."]],"catname":"의견·동의"},{"id":"m03","cat":"meinung","tpl":"Ich bin der Meinung, dass ~.","ko":"저는 ~라고 봅니다","tip":"조금 격식 있는 의견. 회의·발표.","ex":[["Ich bin der Meinung, dass wir warten sollten.","우리가 기다려야 한다고 봅니다."],["Ich bin der Meinung, dass das zu teuer ist.","그건 너무 비싸다고 봅니다."]],"catname":"의견·동의"},{"id":"m04","cat":"meinung","tpl":"Da stimme ich dir zu.","ko":"그 점은 네 말에 동의해","tip":"동의할 때 첫 문장.","ex":[["Da stimme ich dir zu.","그 점은 네 말에 동의해."],["Da stimme ich dir völlig zu.","그건 완전히 동의해."]],"catname":"의견·동의"},{"id":"m05","cat":"meinung","tpl":"Das sehe ich anders.","ko":"나는 다르게 봐","tip":"반대를 부드럽게 시작.","ex":[["Das sehe ich anders.","나는 다르게 봐."],["Das sehe ich ein bisschen anders.","나는 조금 다르게 봐."]],"catname":"의견·동의"},{"id":"m06","cat":"meinung","tpl":"Einerseits ~, andererseits ~.","ko":"한편으로는 ~, 다른 한편으로는 ~","tip":"양쪽을 비교하는 B1 필수 틀.","ex":[["Einerseits ist es praktisch, andererseits teuer.","한편으로는 실용적이고, 다른 한편으로는 비싸요."],["Einerseits stimmt das, andererseits fehlt die Zeit.","한편으로는 맞지만, 다른 한편으로는 시간이 없어요."]],"catname":"의견·동의"},{"id":"m07","cat":"meinung","tpl":"Das hängt davon ab, ob ~.","ko":"~인지에 따라 달라요","tip":"조건을 붙여 답할 때.","ex":[["Das hängt davon ab, ob es regnet.","비가 오는지에 따라 달라요."],["Das hängt davon ab, wie viel Zeit wir haben.","우리에게 시간이 얼마나 있는지에 달려 있어요."]],"catname":"의견·동의"},{"id":"m08","cat":"meinung","tpl":"Ich verstehe deinen Punkt, aber ~.","ko":"네 말은 이해하지만 ~","tip":"반대하면서 관계를 지키는 표현.","ex":[["Ich verstehe deinen Punkt, aber ich sehe das anders.","네 말은 이해하지만 나는 다르게 봐."],["Ich verstehe deinen Punkt, aber die Kosten sind zu hoch.","이해하지만 비용이 너무 높아."]],"catname":"의견·동의"},{"id":"m09","cat":"meinung","tpl":"Was hältst du von ~?","ko":"~에 대해 어떻게 생각해?","tip":"상대 의견을 물을 때.","ex":[["Was hältst du von dem Plan?","그 계획 어떻게 생각해?"],["Was hältst du von diesem Angebot?","이 제안 어떻게 생각해?"]],"catname":"의견·동의"},{"id":"m10","cat":"meinung","tpl":"Ich bin mir nicht sicher, ob ~.","ko":"~인지 잘 모르겠어요","tip":"확신이 없을 때 정직하게.","ex":[["Ich bin mir nicht sicher, ob das klappt.","그게 될지 잘 모르겠어요."],["Ich bin mir nicht sicher, ob ich Zeit habe.","시간이 될지 잘 모르겠어요."]],"catname":"의견·동의"},{"id":"m11","cat":"meinung","tpl":"Das ist ein guter Punkt.","ko":"좋은 지적이야","tip":"상대 의견을 인정할 때.","ex":[["Das ist ein guter Punkt.","좋은 지적이야."],["Das ist wirklich ein guter Punkt.","정말 좋은 지적이야."]],"catname":"의견·동의"},{"id":"m12","cat":"meinung","tpl":"Im Vergleich zu ~ ist ~.","ko":"~와 비교하면 ~이다","tip":"비교해 설명할 때.","ex":[["Im Vergleich zu früher ist es einfacher.","예전과 비교하면 더 쉬워요."],["Im Vergleich zu Berlin ist es hier ruhig.","베를린과 비교하면 여기는 조용해요."]],"catname":"의견·동의"},{"id":"s01","cat":"sorry","tpl":"Es tut mir leid, aber ~.","ko":"죄송하지만 ~","tip":"거절·사과를 함께 전할 때.","ex":[["Es tut mir leid, aber ich kann nicht kommen.","죄송하지만 갈 수 없어요."],["Es tut mir leid, aber das ist zu spät.","죄송하지만 너무 늦었어요."]],"catname":"사과·불만"},{"id":"s02","cat":"sorry","tpl":"Entschuldigen Sie bitte ~.","ko":"~ 좀 실례합니다","tip":"모르는 사람에게 말을 걸 때.","ex":[["Entschuldigen Sie bitte die Störung.","방해해서 죄송합니다."],["Entschuldigen Sie bitte, wo ist der Bahnhof?","실례합니다, 역이 어디예요?"]],"catname":"사과·불만"},{"id":"s03","cat":"sorry","tpl":"Das war mein Fehler.","ko":"제 실수였습니다","tip":"책임을 인정하는 짧은 문장.","ex":[["Das war mein Fehler.","제 실수였습니다."],["Das war mein Fehler, ich kümmere mich darum.","제 실수입니다, 제가 처리할게요."]],"catname":"사과·불만"},{"id":"s04","cat":"sorry","tpl":"Ich möchte mich über ~ beschweren.","ko":"~에 대해 항의하고 싶습니다","tip":"불만을 공식적으로 제기.","ex":[["Ich möchte mich über die Lieferung beschweren.","배송에 대해 항의하고 싶습니다."],["Ich möchte mich über den Lärm beschweren.","소음에 대해 항의하고 싶습니다."]],"catname":"사과·불만"},{"id":"s05","cat":"sorry","tpl":"Das ist nicht in Ordnung.","ko":"그건 문제가 있어요","tip":"불만을 담백하게 알리기.","ex":[["Das ist nicht in Ordnung.","그건 문제가 있어요."],["So ist das nicht in Ordnung.","그렇게 하면 문제가 있어요."]],"catname":"사과·불만"},{"id":"s06","cat":"sorry","tpl":"Könnten Sie das bitte reparieren?","ko":"이것을 수리해 주시겠어요?","tip":"고장·하자 신고.","ex":[["Könnten Sie das bitte reparieren?","이것을 수리해 주시겠어요?"],["Könnten Sie das bitte bis Freitag reparieren?","금요일까지 수리해 주시겠어요?"]],"catname":"사과·불만"},{"id":"s07","cat":"sorry","tpl":"Ich hätte gern mein Geld zurück.","ko":"환불받고 싶습니다","tip":"환불 요구.","ex":[["Ich hätte gern mein Geld zurück.","환불받고 싶습니다."],["Ich hätte gern mein Geld zurück, das Gerät ist defekt.","기계가 고장이라 환불받고 싶습니다."]],"catname":"사과·불만"},{"id":"s08","cat":"sorry","tpl":"Das kann doch nicht normal sein.","ko":"이건 정상이 아니잖아요","tip":"황당한 상황을 짚을 때.","ex":[["Das kann doch nicht normal sein.","이건 정상이 아니잖아요."],["Das kann doch nicht normal sein, oder?","이건 정상이 아니죠?"]],"catname":"사과·불만"},{"id":"s09","cat":"sorry","tpl":"Wir finden bestimmt eine Lösung.","ko":"우리 분명 방법을 찾을 수 있어요","tip":"갈등을 마무리하는 문장.","ex":[["Wir finden bestimmt eine Lösung.","우리 분명 방법을 찾을 수 있어요."],["Wir finden bestimmt eine Lösung, die für beide passt.","양쪽에 맞는 방법을 찾을 수 있어요."]],"catname":"사과·불만"},{"id":"s10","cat":"sorry","tpl":"Das kommt nicht wieder vor.","ko":"다시는 이런 일 없을 겁니다","tip":"사과를 확실히 마무리.","ex":[["Das kommt nicht wieder vor.","다시는 이런 일 없을 겁니다."],["Das kommt nicht wieder vor, versprochen.","다시는 없을 거예요, 약속합니다."]],"catname":"사과·불만"},{"id":"f01","cat":"food","tpl":"Haben Sie einen Tisch für ~?","ko":"~명 자리 있나요?","tip":"식당 입장 첫 문장.","ex":[["Haben Sie einen Tisch für zwei?","두 명 자리 있나요?"],["Haben Sie einen Tisch für vier Personen?","네 명 자리 있나요?"]],"catname":"식당·쇼핑"},{"id":"f02","cat":"food","tpl":"Ich habe einen Tisch auf den Namen ~ reserviert.","ko":"~ 이름으로 예약했습니다","tip":"예약 확인.","ex":[["Ich habe einen Tisch auf den Namen Jung reserviert.","정 이름으로 예약했어요."],["Ich habe einen Tisch auf den Namen Kim reserviert.","김 이름으로 예약했어요."]],"catname":"식당·쇼핑"},{"id":"f03","cat":"food","tpl":"Was können Sie empfehlen?","ko":"무엇을 추천해 주시겠어요?","tip":"메뉴를 고를 때.","ex":[["Was können Sie empfehlen?","뭐 추천해 주시겠어요?"],["Was können Sie mir empfehlen?","저에게 뭘 추천해 주시겠어요?"]],"catname":"식당·쇼핑"},{"id":"f04","cat":"food","tpl":"Ich bin allergisch gegen ~.","ko":"~에 알레르기가 있어요","tip":"주문 전에 꼭 알리는 정보.","ex":[["Ich bin allergisch gegen Nüsse.","견과류 알레르기가 있어요."],["Ich bin allergisch gegen Milch.","우유 알레르기가 있어요."]],"catname":"식당·쇼핑"},{"id":"f05","cat":"food","tpl":"Ich esse kein ~.","ko":"저는 ~을 먹지 않아요","tip":"채식·종교·취향을 알릴 때.","ex":[["Ich esse kein Fleisch.","저는 고기를 안 먹어요."],["Ich esse keine Eier.","저는 달걀을 안 먹어요."]],"catname":"식당·쇼핑"},{"id":"f06","cat":"food","tpl":"Zum Hieressen oder zum Mitnehmen?","ko":"여기서 드시나요, 포장인가요?","tip":"직원이 자주 하는 질문.","ex":[["Zum Hieressen oder zum Mitnehmen?","여기서 드세요, 포장하세요?"],["Das nehme ich mit.","이건 포장해 주세요."]],"catname":"식당·쇼핑"},{"id":"f07","cat":"food","tpl":"Wir möchten bitte zahlen.","ko":"계산해 주세요","tip":"식사 후 가장 자연스러운 표현.","ex":[["Wir möchten bitte zahlen.","계산해 주세요."],["Wir möchten bitte getrennt zahlen.","따로 계산해 주세요."]],"catname":"식당·쇼핑"},{"id":"f08","cat":"food","tpl":"Stimmt so!","ko":"거스름돈은 됐어요","tip":"팁을 포함할 때.","ex":[["Stimmt so!","거스름돈은 됐어요!"],["Machen Sie zwanzig Euro draus.","20유로로 해 주세요."]],"catname":"식당·쇼핑"},{"id":"f09","cat":"food","tpl":"Haben Sie das auch in ~?","ko":"이것 ~도 있나요?","tip":"색·사이즈를 물을 때.","ex":[["Haben Sie das auch in Schwarz?","이거 검은색도 있나요?"],["Haben Sie das auch in Größe M?","이거 M 사이즈도 있나요?"]],"catname":"식당·쇼핑"},{"id":"f10","cat":"food","tpl":"Das ist mir zu ~.","ko":"저한테 너무 ~해요","tip":"옷·사이즈가 맞지 않을 때.","ex":[["Das ist mir zu groß.","저한테 너무 커요."],["Das ist mir zu teuer.","저한테 너무 비싸요."]],"catname":"식당·쇼핑"},{"id":"f11","cat":"food","tpl":"Kann ich das umtauschen?","ko":"이것을 교환할 수 있나요?","tip":"구매 후 교환 문의.","ex":[["Kann ich das umtauschen?","이것 교환할 수 있나요?"],["Kann ich das ohne Kassenbon umtauschen?","영수증 없이 교환할 수 있나요?"]],"catname":"식당·쇼핑"},{"id":"f12","cat":"food","tpl":"Kann ich mit Karte zahlen?","ko":"카드로 결제할 수 있나요?","tip":"결제 전 확인.","ex":[["Kann ich mit Karte zahlen?","카드로 계산할 수 있나요?"],["Kann ich auch mit dem Handy zahlen?","핸드폰으로도 결제되나요?"]],"catname":"식당·쇼핑"},{"id":"f13","cat":"food","tpl":"Ich nehme ~.","ko":"~로 할게요","tip":"고른 물건·메뉴를 확정.","ex":[["Ich nehme das hier.","이걸로 할게요."],["Ich nehme die Jacke in Größe M.","M 사이즈 재킷으로 할게요."]],"catname":"식당·쇼핑"},{"id":"f14","cat":"food","tpl":"Wie viel kostet das?","ko":"이거 얼마예요?","tip":"가격 확인의 기본.","ex":[["Wie viel kostet das?","이거 얼마예요?"],["Wie viel kostet das zusammen?","이거 다 해서 얼마예요?"]],"catname":"식당·쇼핑"},{"id":"w01","cat":"weg","tpl":"Entschuldigung, wie komme ich zum/zur ~?","ko":"실례합니다, ~에 어떻게 가나요?","tip":"길을 물을 때 첫 문장.","ex":[["Entschuldigung, wie komme ich zum Hauptbahnhof?","실례합니다, 중앙역에 어떻게 가나요?"],["Entschuldigung, wie komme ich zur Apotheke?","실례합니다, 약국에 어떻게 가나요?"]],"catname":"길·교통"},{"id":"w02","cat":"weg","tpl":"Gehen Sie geradeaus und dann ~.","ko":"직진하시고 그다음 ~","tip":"길을 알려 줄 때.","ex":[["Gehen Sie geradeaus und dann links.","직진하시고 왼쪽으로 가세요."],["Gehen Sie geradeaus und dann rechts.","직진하시고 오른쪽으로 가세요."]],"catname":"길·교통"},{"id":"w03","cat":"weg","tpl":"Einmal nach ~, bitte.","ko":"~행 표 한 장 주세요","tip":"역·매표소에서.","ex":[["Einmal nach Frankfurt, bitte.","프랑크푸르트행 한 장 주세요."],["Einmal nach Darmstadt, hin und zurück, bitte.","다름슈타트 왕복 한 장 주세요."]],"catname":"길·교통"},{"id":"w04","cat":"weg","tpl":"Von welchem Gleis fährt ~ ab?","ko":"~은 몇 번 승강장에서 출발하나요?","tip":"승강장 확인.","ex":[["Von welchem Gleis fährt der Zug ab?","기차는 몇 번 승강장에서 출발해요?"],["Von welchem Gleis fährt der ICE ab?","ICE는 몇 번 승강장에서 출발해요?"]],"catname":"길·교통"},{"id":"w05","cat":"weg","tpl":"Muss ich umsteigen?","ko":"환승해야 하나요?","tip":"경로 확인.","ex":[["Muss ich umsteigen?","갈아타야 하나요?"],["Muss ich in Mainz umsteigen?","마인츠에서 갈아타야 하나요?"]],"catname":"길·교통"},{"id":"w06","cat":"weg","tpl":"Der Zug hat ~ Minuten Verspätung.","ko":"기차가 ~분 연착했어요","tip":"지연 안내를 알아듣기.","ex":[["Der Zug hat zehn Minuten Verspätung.","기차가 10분 늦어요."],["Der Bus hat zwanzig Minuten Verspätung.","버스가 20분 늦어요."]],"catname":"길·교통"},{"id":"w07","cat":"weg","tpl":"Ist dieser Platz noch frei?","ko":"이 자리 비었나요?","tip":"기차·버스·카페에서.","ex":[["Ist dieser Platz noch frei?","이 자리 비었나요?"],["Ist hier noch frei?","여기 자리 있나요?"]],"catname":"길·교통"},{"id":"w08","cat":"weg","tpl":"Ich muss hier aussteigen.","ko":"여기서 내려야 해요","tip":"사람을 지나갈 때.","ex":[["Entschuldigung, ich muss hier aussteigen.","실례합니다, 여기서 내려야 해요."],["Ich muss an der nächsten Haltestelle aussteigen.","다음 정류장에서 내려야 해요."]],"catname":"길·교통"},{"id":"w09","cat":"weg","tpl":"Wie lange dauert ~?","ko":"~에 얼마나 걸리나요?","tip":"시간을 묻는 만능 틀.","ex":[["Wie lange dauert die Fahrt?","이동하는 데 얼마나 걸려요?"],["Wie lange dauert der Fußweg?","걸어서 얼마나 걸려요?"]],"catname":"길·교통"},{"id":"w10","cat":"weg","tpl":"Wo finde ich ~?","ko":"~은 어디에서 찾을 수 있나요?","tip":"시설 위치를 물을 때.","ex":[["Wo finde ich den Bahnsteig?","승강장이 어디에 있나요?"],["Wo finde ich die Toilette?","화장실이 어디에 있나요?"]],"catname":"길·교통"},{"id":"h01","cat":"health","tpl":"Ich hätte gern einen Termin bei ~.","ko":"~ 진료 예약을 하고 싶어요","tip":"전화로 예약할 때.","ex":[["Ich hätte gern einen Termin beim Arzt.","의사 예약을 하고 싶어요."],["Ich hätte gern einen Termin beim Zahnarzt.","치과 예약을 하고 싶어요."]],"catname":"병원·몸"},{"id":"h02","cat":"health","tpl":"Ich habe ~ seit ~.","ko":"~부터 ~이 있어요","tip":"증상과 기간을 함께 말하기.","ex":[["Ich habe Fieber seit gestern.","어제부터 열이 있어요."],["Ich habe Husten seit drei Tagen.","3일 전부터 기침이 있어요."]],"catname":"병원·몸"},{"id":"h03","cat":"health","tpl":"Mir ist ~.","ko":"~이 어지럽/메스꺼워요","tip":"3격으로 몸 상태 표현.","ex":[["Mir ist schwindelig.","어지러워요."],["Mir ist übel.","속이 메스꺼워요."]],"catname":"병원·몸"},{"id":"h04","cat":"health","tpl":"Mein/Meine ~ tut weh.","ko":"~이 아파요","tip":"신체 부위 + tut weh.","ex":[["Mein Hals tut weh.","목이 아파요."],["Mein Rücken tut weh.","허리가 아파요."]],"catname":"병원·몸"},{"id":"h05","cat":"health","tpl":"Ich brauche etwas gegen ~.","ko":"~에 듣는 약이 필요해요","tip":"약국에서 증상별로.","ex":[["Ich brauche etwas gegen Husten.","기침에 듣는 약이 필요해요."],["Ich brauche etwas gegen Kopfschmerzen.","두통약이 필요해요."]],"catname":"병원·몸"},{"id":"h06","cat":"health","tpl":"Wie oft soll ich ~ nehmen?","ko":"~을 하루에 몇 번 먹어야 하나요?","tip":"복약 방법 확인.","ex":[["Wie oft soll ich die Tabletten nehmen?","이 약을 하루에 몇 번 먹어요?"],["Wie oft soll ich die Tropfen nehmen?","이 액체약을 하루에 몇 번 먹어요?"]],"catname":"병원·몸"},{"id":"h07","cat":"health","tpl":"Ist das auch für Kinder geeignet?","ko":"아이에게도 쓸 수 있나요?","tip":"아이 약을 살 때 꼭.","ex":[["Ist das auch für Kinder geeignet?","아이에게도 괜찮아요?"],["Ist das auch für Kleinkinder geeignet?","어린아이에게도 괜찮아요?"]],"catname":"병원·몸"},{"id":"h08","cat":"health","tpl":"Ich bräuchte eine Krankschreibung.","ko":"진단서(병가서)가 필요해요","tip":"직장 제출용.","ex":[["Ich bräuchte eine Krankschreibung.","병가서가 필요해요."],["Ich bräuchte eine Krankschreibung für drei Tage.","3일 병가서가 필요해요."]],"catname":"병원·몸"},{"id":"h09","cat":"health","tpl":"Rufen Sie bitte ~!","ko":"~을 불러 주세요!","tip":"긴급 상황. 112 / 110.","ex":[["Rufen Sie bitte einen Krankenwagen!","구급차를 불러 주세요!"],["Rufen Sie bitte die Polizei!","경찰을 불러 주세요!"]],"catname":"병원·몸"},{"id":"h10","cat":"health","tpl":"Gute Besserung!","ko":"빨리 나으세요!","tip":"아픈 사람에게 보내는 인사.","ex":[["Gute Besserung!","빨리 나으세요!"],["Gute Besserung, bis bald!","빨리 나아서 곧 봐요!"]],"catname":"병원·몸"},{"id":"a01","cat":"work","tpl":"Könnten Sie das bitte wiederholen?","ko":"다시 한 번 말씀해 주시겠어요?","tip":"못 들었을 때 가장 안전한 표현.","ex":[["Könnten Sie das bitte wiederholen?","다시 한 번 말씀해 주시겠어요?"],["Könnten Sie das bitte langsamer sagen?","조금 천천히 말씀해 주시겠어요?"]],"catname":"직장·수업"},{"id":"a02","cat":"work","tpl":"Wie sagt man das auf Deutsch?","ko":"이걸 독일어로 뭐라고 해요?","tip":"수업·현장에서 바로 쓰는 질문.","ex":[["Wie sagt man das auf Deutsch?","이걸 독일어로 뭐라고 해요?"],["Wie sagt man das auf Deutsch, bitte?","이걸 독일어로 뭐라고 해요, 선생님?"]],"catname":"직장·수업"},{"id":"a03","cat":"work","tpl":"Ich habe eine Frage zu ~.","ko":"~에 대해 질문이 있어요","tip":"질문을 여는 틀.","ex":[["Ich habe eine Frage zur Hausaufgabe.","숙제에 대해 질문이 있어요."],["Ich habe eine Frage zum Termin.","일정에 대해 질문이 있어요."]],"catname":"직장·수업"},{"id":"a04","cat":"work","tpl":"Ich arbeite als ~ bei ~.","ko":"저는 ~에서 ~로 일합니다","tip":"직업 소개 기본 틀.","ex":[["Ich arbeite als Ingenieur bei einer Firma.","저는 회사에서 엔지니어로 일해요."],["Ich arbeite als Lehrerin bei einer Schule.","저는 학교에서 교사로 일해요."]],"catname":"직장·수업"},{"id":"a05","cat":"work","tpl":"Ich muss mich krankmelden.","ko":"병가를 내야 해요","tip":"전화·메시지로 아플 때.","ex":[["Ich muss mich heute krankmelden.","오늘 병가를 내야 해요."],["Ich muss mich für zwei Tage krankmelden.","이틀 병가를 내야 해요."]],"catname":"직장·수업"},{"id":"a06","cat":"work","tpl":"Ich möchte Urlaub nehmen.","ko":"휴가를 내고 싶어요","tip":"휴가 신청 첫 문장.","ex":[["Ich möchte nächste Woche Urlaub nehmen.","다음 주에 휴가를 내고 싶어요."],["Ich möchte im Mai zwei Wochen Urlaub nehmen.","5월에 2주 휴가를 내고 싶어요."]],"catname":"직장·수업"},{"id":"a07","cat":"work","tpl":"Ich wäre bereit, ~ zu ~.","ko":"기꺼이 ~하겠습니다","tip":"협상·양보를 제안할 때.","ex":[["Ich wäre bereit, die Aufgabe zu übernehmen.","기꺼이 그 일을 맡겠습니다."],["Ich wäre bereit, später anzufangen.","기꺼이 늦게 시작하겠습니다."]],"catname":"직장·수업"},{"id":"a08","cat":"work","tpl":"Könnten wir einen Termin vereinbaren?","ko":"약속을 잡을 수 있을까요?","tip":"회의·면담 요청.","ex":[["Könnten wir einen Termin vereinbaren?","약속을 잡을 수 있을까요?"],["Könnten wir einen Termin für Montag vereinbaren?","월요일로 약속을 잡을 수 있을까요?"]],"catname":"직장·수업"},{"id":"a09","cat":"work","tpl":"Ich weiß nicht, wie ich ~ soll.","ko":"어떻게 ~해야 할지 모르겠어요","tip":"도움을 청하는 자연스러운 틀.","ex":[["Ich weiß nicht, wie ich das machen soll.","그걸 어떻게 해야 할지 모르겠어요."],["Ich weiß nicht, wie ich mich vorbereiten soll.","어떻게 준비해야 할지 모르겠어요."]],"catname":"직장·수업"},{"id":"a10","cat":"work","tpl":"Bis wann muss ich ~?","ko":"언제까지 ~해야 하나요?","tip":"마감 확인.","ex":[["Bis wann muss ich das abgeben?","언제까지 내야 하나요?"],["Bis wann muss ich bezahlen?","언제까지 내야 하나요?"]],"catname":"직장·수업"},{"id":"a11","cat":"work","tpl":"Ich habe schon ~ Jahre Berufserfahrung.","ko":"~년 경력이 있습니다","tip":"면접·자기소개.","ex":[["Ich habe schon drei Jahre Berufserfahrung.","이미 3년 경력이 있어요."],["Ich habe schon zehn Jahre Berufserfahrung.","이미 10년 경력이 있어요."]],"catname":"직장·수업"},{"id":"a12","cat":"work","tpl":"Könnten Sie mir dabei helfen?","ko":"이 일을 도와주시겠어요?","tip":"동료·선생님에게.","ex":[["Könnten Sie mir dabei helfen?","이거 좀 도와주시겠어요?"],["Könnten Sie mir beim Formular helfen?","서식 작성 좀 도와주시겠어요?"]],"catname":"직장·수업"},{"id":"g01","cat":"feeling","tpl":"Ich freue mich auf ~.","ko":"~이 기대돼요","tip":"앞으로의 기대.","ex":[["Ich freue mich auf das Wochenende.","주말이 기대돼요."],["Ich freue mich auf die Reise.","여행이 기대돼요."]],"catname":"감정·반응"},{"id":"g02","cat":"feeling","tpl":"Ich freue mich über ~.","ko":"~해서 기뻐요","tip":"이미 생긴 일에 대한 기쁨.","ex":[["Ich freue mich über deine Nachricht.","네 소식이 기뻐."],["Ich freue mich über das Geschenk.","선물이 기뻐요."]],"catname":"감정·반응"},{"id":"g03","cat":"feeling","tpl":"Das freut mich sehr.","ko":"정말 기뻐요","tip":"좋은 소식에 반응.","ex":[["Das freut mich sehr.","정말 기뻐요."],["Das freut mich sehr für dich.","정말 잘됐다."]],"catname":"감정·반응"},{"id":"g04","cat":"feeling","tpl":"Das tut mir leid.","ko":"유감이에요","tip":"안 좋은 소식에.","ex":[["Das tut mir leid.","유감이에요."],["Das tut mir wirklich leid.","정말 유감이에요."]],"catname":"감정·반응"},{"id":"g05","cat":"feeling","tpl":"Ich mache mir Sorgen um ~.","ko":"~이 걱정돼요","tip":"가족·건강 걱정.","ex":[["Ich mache mir Sorgen um meine Tochter.","딸이 걱정돼요."],["Ich mache mir Sorgen um die Prüfung.","시험이 걱정돼요."]],"catname":"감정·반응"},{"id":"g06","cat":"feeling","tpl":"Ich bin müde von ~.","ko":"~에 지쳤어요","tip":"피로 표현.","ex":[["Ich bin müde von der Arbeit.","일 때문에 지쳤어요."],["Ich bin müde vom Umzug.","이사 때문에 지쳤어요."]],"catname":"감정·반응"},{"id":"g07","cat":"feeling","tpl":"Das nervt mich.","ko":"짜증 나요","tip":"구어체 불만.","ex":[["Das nervt mich.","짜증 나."],["Der Lärm nervt mich.","소음이 짜증 나."]],"catname":"감정·반응"},{"id":"g08","cat":"feeling","tpl":"Kein Problem!","ko":"문제없어요","tip":"가장 흔한 괜찮아 표현.","ex":[["Kein Problem!","문제없어요!"],["Kein Problem, das mache ich.","문제없어요, 제가 할게요."]],"catname":"감정·반응"},{"id":"g09","cat":"feeling","tpl":"Das ist ja toll!","ko":"정말 멋지다!","tip":"놀라운 소식에.","ex":[["Das ist ja toll!","정말 멋지다!"],["Das ist ja toll, herzlichen Glückwunsch!","정말 멋지다, 축하해!"]],"catname":"감정·반응"},{"id":"g10","cat":"feeling","tpl":"Ich bin stolz auf ~.","ko":"~이 자랑스러워요","tip":"아이·자신을 칭찬.","ex":[["Ich bin stolz auf meine Kinder.","아이들이 자랑스러워요."],["Ich bin stolz auf dich.","네가 자랑스러워."]],"catname":"감정·반응"},{"id":"g11","cat":"feeling","tpl":"Alles gut!","ko":"다 괜찮아!","tip":"가벼운 위로·안심.","ex":[["Alles gut!","다 괜찮아!"],["Alles gut, mach dir keine Sorgen.","다 괜찮아, 걱정 마."]],"catname":"감정·반응"},{"id":"g12","cat":"feeling","tpl":"Echt? Das wusste ich nicht.","ko":"정말? 몰랐어","tip":"놀람과 정보 부족을 함께.","ex":[["Echt? Das wusste ich nicht.","정말? 몰랐어."],["Echt? Das wusste ich nicht, danke!","정말? 몰랐어, 고마워!"]],"catname":"감정·반응"},{"id":"t01","cat":"plan","tpl":"Wann passt es dir ~?","ko":"~ 언제가 좋아?","tip":"약속 시간을 정할 때.","ex":[["Wann passt es dir am besten?","언제가 제일 좋아?"],["Wann passt es dir am Samstag?","토요일 언제 좋아?"]],"catname":"시간·계획"},{"id":"t02","cat":"plan","tpl":"Hast du am ~ Zeit?","ko":"~에 시간 있어?","tip":"가장 짧은 약속 제안.","ex":[["Hast du am Freitag Zeit?","금요일에 시간 있어?"],["Hast du am Abend Zeit?","저녁에 시간 있어?"]],"catname":"시간·계획"},{"id":"t03","cat":"plan","tpl":"Wollen wir ~?","ko":"우리 ~할래?","tip":"가까운 사이 제안.","ex":[["Wollen wir zusammen essen gehen?","우리 같이 밥 먹으러 갈래?"],["Wollen wir morgen laufen gehen?","내일 같이 뛰러 갈래?"]],"catname":"시간·계획"},{"id":"t04","cat":"plan","tpl":"Ich muss leider absagen.","ko":"아쉽지만 취소해야 해요","tip":"약속을 취소할 때.","ex":[["Ich muss leider absagen.","아쉽지만 취소해야 해요."],["Ich muss leider absagen, ich bin krank.","아파서 취소해야 해요."]],"catname":"시간·계획"},{"id":"t05","cat":"plan","tpl":"Können wir das verschieben?","ko":"그것을 미룰 수 있을까요?","tip":"일정 변경 요청.","ex":[["Können wir das verschieben?","그거 미룰 수 있어요?"],["Können wir das auf Montag verschieben?","월요일로 미룰 수 있어요?"]],"catname":"시간·계획"},{"id":"t06","cat":"plan","tpl":"Ich habe vor, ~ zu ~.","ko":"~할 계획이에요","tip":"계획을 말하는 B1 틀.","ex":[["Ich habe vor, im Sommer zu reisen.","여름에 여행할 계획이에요."],["Ich habe vor, einen Kurs zu machen.","수업을 들을 계획이에요."]],"catname":"시간·계획"},{"id":"t07","cat":"plan","tpl":"In ~ Minuten bin ich da.","ko":"~분 뒤에 도착해요","tip":"늦을 때 알리기.","ex":[["In zehn Minuten bin ich da.","10분 뒤에 도착해요."],["In fünf Minuten bin ich da.","5분 뒤에 도착해요."]],"catname":"시간·계획"},{"id":"t08","cat":"plan","tpl":"Bis ~!","ko":"~까지 봐!","tip":"짧은 작별 인사.","ex":[["Bis morgen!","내일 봐!"],["Bis später!","이따 봐!"]],"catname":"시간·계획"},{"id":"t09","cat":"plan","tpl":"Es ist schon ~.","ko":"벌써 ~시예요","tip":"시간이 늦었음을 알리기.","ex":[["Es ist schon spät.","벌써 늦었어요."],["Es ist schon acht Uhr.","벌써 8시예요."]],"catname":"시간·계획"},{"id":"t10","cat":"plan","tpl":"Ich habe keine Zeit für ~.","ko":"~할 시간이 없어요","tip":"거절의 부드러운 이유.","ex":[["Ich habe keine Zeit für das Treffen.","모임에 갈 시간이 없어요."],["Ich habe heute keine Zeit.","오늘은 시간이 없어요."]],"catname":"시간·계획"},{"id":"p01","cat":"phone","tpl":"Guten Tag, hier spricht ~.","ko":"안녕하세요, ~입니다","tip":"전화 첫 문장.","ex":[["Guten Tag, hier spricht Jung.","안녕하세요, 정입니다."],["Guten Tag, hier spricht Frau Jeong.","안녕하세요, 정 씨입니다."]],"catname":"전화·메일"},{"id":"p02","cat":"phone","tpl":"Kann ich bitte mit ~ sprechen?","ko":"~와 통화할 수 있을까요?","tip":"담당자 연결 요청.","ex":[["Kann ich bitte mit Frau Müller sprechen?","뮐러 씨와 통화할 수 있을까요?"],["Kann ich bitte mit dem Arzt sprechen?","의사 선생님과 통화할 수 있을까요?"]],"catname":"전화·메일"},{"id":"p03","cat":"phone","tpl":"Einen Moment bitte, ich verbinde Sie.","ko":"잠시만요, 연결해 드릴게요","tip":"상대가 자주 하는 말.","ex":[["Einen Moment bitte, ich verbinde Sie.","잠시만요, 연결해 드릴게요."],["Einen Moment bitte, ich verbinde Sie weiter.","잠시만요, 연결해 드릴게요."]],"catname":"전화·메일"},{"id":"p04","cat":"phone","tpl":"Die Verbindung ist schlecht.","ko":"통화 상태가 안 좋아요","tip":"안 들릴 때 먼저 알리기.","ex":[["Die Verbindung ist schlecht.","통화 상태가 안 좋아요."],["Die Verbindung ist schlecht, hörst du mich?","잘 안 들려, 내 말 들려?"]],"catname":"전화·메일"},{"id":"p05","cat":"phone","tpl":"Kann ich eine Nachricht hinterlassen?","ko":"메시지를 남길 수 있을까요?","tip":"부재중일 때.","ex":[["Kann ich eine Nachricht hinterlassen?","메시지 남겨도 될까요?"],["Kann ich eine Nachricht für ihn hinterlassen?","그분께 메시지 남겨도 될까요?"]],"catname":"전화·메일"},{"id":"p06","cat":"phone","tpl":"Ich rufe später noch einmal an.","ko":"나중에 다시 전화할게요","tip":"통화를 정리할 때.","ex":[["Ich rufe später noch einmal an.","나중에 다시 걸게요."],["Ich rufe morgen noch einmal an.","내일 다시 걸게요."]],"catname":"전화·메일"},{"id":"p07","cat":"phone","tpl":"Sehr geehrte Damen und Herren,","ko":"관계자 여러분께","tip":"이메일 공식 인사.","ex":[["Sehr geehrte Damen und Herren,","관계자 여러분께,"],["Sehr geehrte Frau Müller,","뮐러 씨께,"]],"catname":"전화·메일"},{"id":"p08","cat":"phone","tpl":"Mit freundlichen Grüßen","ko":"정중한 인사를 드리며","tip":"공식 메일 마무리.","ex":[["Mit freundlichen Grüßen","정중한 인사를 드리며"],["Mit freundlichen Grüßen, Familie Jeong","정중한 인사를 드리며, 정 가족 드림"]],"catname":"전화·메일"},{"id":"o01","cat":"amt","tpl":"Ich möchte ~ anmelden.","ko":"~을 등록하고 싶습니다","tip":"거주 등록·신청.","ex":[["Ich möchte meinen Wohnsitz anmelden.","거주지 등록을 하고 싶습니다."],["Ich möchte mein Auto anmelden.","자동차 등록을 하고 싶습니다."]],"catname":"관공서·생활"},{"id":"o02","cat":"amt","tpl":"Welche Unterlagen brauche ich?","ko":"어떤 서류가 필요한가요?","tip":"관공서 필수 질문.","ex":[["Welche Unterlagen brauche ich?","어떤 서류가 필요해요?"],["Welche Unterlagen brauche ich für den Antrag?","신청에 어떤 서류가 필요해요?"]],"catname":"관공서·생활"},{"id":"o03","cat":"amt","tpl":"Ich habe alle Unterlagen dabei.","ko":"서류를 모두 가지고 왔습니다","tip":"창구에서 먼저 말하기.","ex":[["Ich habe alle Unterlagen dabei.","서류 다 가지고 왔어요."],["Ich habe alle Unterlagen schon eingereicht.","서류는 이미 다 냈어요."]],"catname":"관공서·생활"},{"id":"o04","cat":"amt","tpl":"Wie lange dauert die Bearbeitung?","ko":"처리에 얼마나 걸리나요?","tip":"처리 기간 확인.","ex":[["Wie lange dauert die Bearbeitung?","처리에 얼마나 걸려요?"],["Wie lange dauert die Bearbeitung in der Regel?","보통 얼마나 걸려요?"]],"catname":"관공서·생활"},{"id":"o05","cat":"amt","tpl":"Muss ich ~ bezahlen?","ko":"~을 내야 하나요?","tip":"수수료 확인.","ex":[["Muss ich die Gebühr jetzt bezahlen?","수수료를 지금 내야 해요?"],["Muss ich die Gebühr in bar bezahlen?","수수료를 현금으로 내야 해요?"]],"catname":"관공서·생활"},{"id":"o06","cat":"amt","tpl":"Ich möchte ein Paket nach ~ schicken.","ko":"~로 소포를 보내고 싶어요","tip":"우체국.","ex":[["Ich möchte ein Paket nach Korea schicken.","한국으로 소포를 보내고 싶어요."],["Ich möchte ein Paket nach Berlin schicken.","베를린으로 소포를 보내고 싶어요."]],"catname":"관공서·생활"},{"id":"o07","cat":"amt","tpl":"Ich möchte ein Konto eröffnen.","ko":"계좌를 만들고 싶어요","tip":"은행 첫 문장.","ex":[["Ich möchte ein Konto eröffnen.","계좌를 만들고 싶어요."],["Ich möchte ein Girokonto eröffnen.","입출금 계좌를 만들고 싶어요."]],"catname":"관공서·생활"},{"id":"o08","cat":"amt","tpl":"Könnten Sie das bitte sperren?","ko":"그것을 정지해 주시겠어요?","tip":"카드 분실 신고.","ex":[["Könnten Sie die Karte bitte sperren?","카드를 정지해 주시겠어요?"],["Könnten Sie mein Konto bitte sperren?","제 계좌를 정지해 주시겠어요?"]],"catname":"관공서·생활"},{"id":"i01","cat":"social","tpl":"Ich möchte dich zu ~ einladen.","ko":"~에 너를 초대하고 싶어","tip":"초대 첫 문장.","ex":[["Ich möchte dich zu meiner Party einladen.","내 파티에 너를 초대할게."],["Ich möchte dich zum Essen einladen.","저녁 식사에 초대할게."]],"catname":"초대·관계"},{"id":"i02","cat":"social","tpl":"Danke für die Einladung!","ko":"초대해 줘서 고마워!","tip":"초대에 대한 첫 반응.","ex":[["Danke für die Einladung!","초대 고마워!"],["Danke für die Einladung, ich komme gern.","초대 고마워, 꼭 갈게."]],"catname":"초대·관계"},{"id":"i03","cat":"social","tpl":"Soll ich etwas mitbringen?","ko":"뭐 좀 가져갈까?","tip":"초대받았을 때 매너.","ex":[["Soll ich etwas mitbringen?","뭐 가져갈까?"],["Soll ich etwas zu trinken mitbringen?","마실 것 좀 가져갈까?"]],"catname":"초대·관계"},{"id":"i04","cat":"social","tpl":"Fühl dich wie zu Hause!","ko":"네 집처럼 편하게 있어!","tip":"손님을 맞이할 때.","ex":[["Fühl dich wie zu Hause!","편하게 있어!"],["Fühl dich wie zu Hause, nimm dir etwas.","편하게 있어, 뭐 좀 먹어."]],"catname":"초대·관계"},{"id":"i05","cat":"social","tpl":"Herzlichen Glückwunsch zum ~!","ko":"~을 진심으로 축하해!","tip":"축하 인사.","ex":[["Herzlichen Glückwunsch zum Geburtstag!","생일 축하해!"],["Herzlichen Glückwunsch zum neuen Job!","새 직장 축하해!"]],"catname":"초대·관계"},{"id":"i06","cat":"social","tpl":"Vielen Dank für ~!","ko":"~해 줘서 정말 고마워!","tip":"감사의 기본 틀.","ex":[["Vielen Dank für deine Hilfe!","도와줘서 정말 고마워!"],["Vielen Dank für den Tipp!","조언 정말 고마워!"]],"catname":"초대·관계"},{"id":"i07","cat":"social","tpl":"Es war sehr schön mit ~.","ko":"~와 함께해서 정말 좋았어","tip":"만남을 마무리하며.","ex":[["Es war sehr schön mit dir.","너와 함께해서 정말 좋았어."],["Es war sehr schön bei euch.","너희 집에서 정말 좋았어."]],"catname":"초대·관계"},{"id":"i08","cat":"social","tpl":"Lass uns in Kontakt bleiben!","ko":"계속 연락하자!","tip":"헤어질 때.","ex":[["Lass uns in Kontakt bleiben!","계속 연락하자!"],["Lass uns in Kontakt bleiben, hier ist meine Nummer.","계속 연락하자, 내 번호야."]],"catname":"초대·관계"},{"id":"i09","cat":"social","tpl":"Komm gut nach Hause!","ko":"조심히 들어가!","tip":"헤어질 때 배웅 인사.","ex":[["Komm gut nach Hause!","조심히 들어가!"],["Komm gut nach Hause, bis morgen!","조심히 들어가, 내일 봐!"]],"catname":"초대·관계"},{"id":"i10","cat":"social","tpl":"Ich drücke dir die Daumen!","ko":"행운을 빌어!","tip":"시험·면접 응원.","ex":[["Ich drücke dir die Daumen!","행운을 빌어!"],["Ich drücke dir die Daumen für die Prüfung!","시험 잘 보길 빌어!"]],"catname":"초대·관계"}]</script>
+<script id="story-data" type="application/json">[{"id":"a1u1","title":"Im Hof: eine neue Nachbarin","sub":"인사와 자기소개","lines":[["A","Hallo! Ich heiße Jana. Und du?","안녕! 나는 야나야. 넌?"],["B","Hallo Jana! Ich bin Minsoo. Ich komme aus Korea.","안녕 야나! 나는 민수야. 한국에서 왔어."],["A","Freut mich! Wohnst du auch hier im Haus?","반가워! 너도 이 집에 살아?"],["B","Ja, seit zwei Wochen. Meine Familie wohnt auch hier.","응, 2주 됐어. 우리 가족도 여기 살아."]],"q":[{"q":"A의 이름은 무엇인가요?","o":["야나","민수","미나"],"a":0},{"q":"B는 어디에서 왔나요?","o":["한국","독일","일본"],"a":0},{"q":"B는 이 집에 얼마나 살았나요?","o":["2주","2년","2달"],"a":0}]},{"id":"a1u2","title":"Hilfe beim Umzug","sub":"동사 변화 · können/müssen","lines":[["A","Kannst du heute kommen? Wir brauchen Hilfe.","오늘 올 수 있어? 우리 도움이 필요해."],["B","Ja, ich kann um vier kommen. Aber ich muss vorher einkaufen.","응, 4시에 갈 수 있어. 그런데 그전에 장을 봐야 해."],["A","Super. Mein Sohn will auch helfen.","좋아. 우리 아들도 돕고 싶어 해."],["B","Dann schaffen wir das zusammen.","그럼 우리 함께 해내자."]],"q":[{"q":"B는 몇 시에 올 수 있나요?","o":["3시","4시","5시"],"a":1},{"q":"B는 오기 전에 무엇을 해야 하나요?","o":["청소","장보기","숙제"],"a":1},{"q":"누가 또 도와주나요?","o":["딸","아들","이웃"],"a":1}]},{"id":"a1u3","title":"In der Küche","sub":"명사와 관사","lines":[["A","Ich suche das Brot. Wo ist es?","빵을 찾는데, 어디 있어?"],["B","Das Brot ist dort. Und die Milch steht im Kühlschrank.","빵은 저기 있어. 우유는 냉장고에 있고."],["A","Danke! Hast du auch einen Apfel?","고마워! 사과도 있어?"],["B","Ja, im Korb liegen drei Äpfel.","응, 바구니에 사과 세 개가 있어."]],"q":[{"q":"우유는 어디에 있나요?","o":["식탁","냉장고","바구니"],"a":1},{"q":"사과는 몇 개 있나요?","o":["두 개","세 개","네 개"],"a":1},{"q":"A가 처음 찾은 것은 무엇인가요?","o":["빵","우유","사과"],"a":0}]},{"id":"a1u4","title":"Im Café bestellen","sub":"4격과 소유관사","lines":[["A","Möchtest du einen Kaffee?","커피 마실래?"],["B","Ja, gern. Ich nehme einen Latte.","응, 좋아. 나는 라테로 할게."],["A","Und ich möchte ein Wasser. Hast du meinen Becher gesehen?","나는 물로 할게. 내 컵 봤어?"],["B","Nein, aber ich habe deine Tasche gefunden.","아니, 그런데 네 가방은 찾았어."]],"q":[{"q":"B는 무엇을 주문했나요?","o":["라테","물","차"],"a":0},{"q":"A는 무엇을 찾고 있나요?","o":["컵","가방","책"],"a":0},{"q":"B가 찾은 것은 무엇인가요?","o":["컵","가방","열쇠"],"a":1}]},{"id":"a1u5","title":"Der Weg zum Markt","sub":"3격과 전치사","lines":[["A","Wie komme ich am besten zum Markt?","시장에 어떻게 가면 제일 좋아?"],["B","Geh an der Kirche vorbei und dann links.","교회를 지나서 왼쪽으로 가."],["A","Und wo ist die Apotheke?","약국은 어디야?"],["B","Die ist neben dem Supermarkt, direkt an der Ecke.","약국은 슈퍼 옆, 바로 모퉁이에 있어."]],"q":[{"q":"시장까지 어떻게 가나요?","o":["교회를 지나 왼쪽","직진만","오른쪽으로"],"a":0},{"q":"약국은 어디에 있나요?","o":["슈퍼 옆","교회 안","시장 앞"],"a":0},{"q":"B가 가르쳐 준 장소는 모두 몇 곳인가요?","o":["한 곳","두 곳","세 곳"],"a":1}]},{"id":"a1u6","title":"Ich rufe dich später an","sub":"분리동사 · 명령문","lines":[["A","Ich stehe morgen früh auf und gehe zur Arbeit.","나는 내일 일찍 일어나서 일하러 가."],["B","Ruf mich bitte an, wenn du Pause hast!","쉬는 시간에 꼭 전화해!"],["A","Mach ich. Kommst du auch mit dem Bus?","그럴게. 너도 버스 타고 와?"],["B","Nein, ich fahre mit dem Fahrrad. Bis morgen!","아니, 나는 자전거로 가. 내일 봐!"]],"q":[{"q":"A는 내일 일찍 무엇을 하나요?","o":["일어난다","운동한다","요리한다"],"a":0},{"q":"B는 무엇을 타고 오나요?","o":["버스","자전거","기차"],"a":1},{"q":"B가 A에게 부탁한 것은?","o":["전화하기","청소하기","장보기"],"a":0}]},{"id":"a1u7","title":"Wie war dein Wochenende?","sub":"Präteritum · Perfekt","lines":[["A","Wie war dein Wochenende?","주말 어땠어?"],["B","Ich war am Samstag in Frankfurt. Ich habe Freunde getroffen.","토요일에 프랑크푸르트에 있었어. 친구들을 만났어."],["A","Schön! Und am Sonntag?","좋네! 일요일은?"],["B","Da hatte ich keine Zeit. Ich habe zu Hause gearbeitet.","일요일은 시간이 없었어. 집에서 일했어."]],"q":[{"q":"B는 어디에 다녀왔나요?","o":["프랑크푸르트","베를린","다름슈타트"],"a":0},{"q":"B는 누구를 만났나요?","o":["친구","선생님","이웃"],"a":0},{"q":"B는 일요일에 무엇을 했나요?","o":["여행","집에서 일","수영"],"a":1}]},{"id":"a1u8","title":"Zahlen im Kindergarten","sub":"숫자와 색","lines":[["A","Wie viele Kinder sind heute da?","오늘 몇 명 왔어?"],["B","Zehn Kinder. Drei Jungen und sieben Mädchen.","열 명. 남자아이 셋, 여자아이 일곱."],["A","Welche Farbe hat der Ball?","공은 무슨 색이야?"],["B","Der Ball ist blau und rot. Er ist sehr schön.","공은 파랑과 빨강이야. 아주 예뻐."]],"q":[{"q":"오늘 아이는 모두 몇 명인가요?","o":["7명","10명","3명"],"a":1},{"q":"남자아이는 몇 명인가요?","o":["3명","7명","10명"],"a":0},{"q":"공의 색은?","o":["파랑과 빨강","노랑","초록"],"a":0}]},{"id":"a1u9","title":"Was ziehst du an?","sub":"가족 · 몸 · 옷","lines":[["A","Was ziehst du heute an?","오늘 뭐 입을 거야?"],["B","Ich ziehe die blaue Jacke an. Mir ist kalt.","파란 재킷을 입을 거야. 추워."],["A","Und deine Schwester?","네 여동생은?"],["B","Sie trägt eine rote Mütze und warme Schuhe.","여동생은 빨간 모자와 따뜻한 신발을 신어."]],"q":[{"q":"B는 무엇을 입나요?","o":["파란 재킷","빨간 모자","흰 셔츠"],"a":0},{"q":"B가 추운 이유로 옷을 입나요?","o":["맞다","아니다","모른다"],"a":0},{"q":"여동생이 쓰는 것은?","o":["모자","장갑","안경"],"a":0}]},{"id":"a1u10","title":"Im Tierpark","sub":"동물 · 학교 · 날씨","lines":[["A","Schau, dort ist ein Hund! Ist er groß?","봐, 저기 개가 있어! 크지?"],["B","Ja, aber die Katze da ist kleiner.","응, 그런데 저기 고양이가 더 작아."],["A","Was machen die Kinder dort?","저기 아이들은 뭐 하는 거야?"],["B","Sie spielen im Park. Heute ist das Wetter schön.","공원에서 놀고 있어. 오늘 날씨가 좋아."]],"q":[{"q":"저기 있는 동물은?","o":["개","고양이","새"],"a":0},{"q":"더 작은 동물은?","o":["개","고양이","토끼"],"a":1},{"q":"아이들은 어디에서 놀고 있나요?","o":["공원","학교","집"],"a":0}]},{"id":"a1u11","title":"Wo ist der Stuhl?","sub":"사물 어휘 · 4격 · 소유","lines":[["A","Wo ist mein Stuhl? Er steht nicht am Tisch.","내 의자 어디 있어? 식탁에 없어."],["B","Dein Stuhl steht im Zimmer, neben dem Bett.","네 의자는 방에, 침대 옆에 있어."],["A","Und meine Lampe?","내 램프는?"],["B","Die Lampe ist auf dem Regal. Sie ist sehr schön.","램프는 선반 위에 있어. 아주 예뻐."]],"q":[{"q":"의자는 어디에 있나요?","o":["침대 옆","식탁 위","부엌"],"a":0},{"q":"램프는 어디에 있나요?","o":["선반 위","바닥","책상"],"a":0},{"q":"A가 찾는 물건 두 가지는?","o":["의자와 램프","책과 컵","침대와 책상"],"a":0}]},{"id":"a1u12","title":"Der Termin am Dienstag","sub":"시각 · 요일 · 약속","lines":[["A","Wann hast du am Dienstag Zeit?","화요일 언제 시간 있어?"],["B","Um halb fünf. Ich arbeite bis vier.","4시 반. 4시까지 일해."],["A","Gut. Treffen wir uns vor dem Rathaus?","좋아. 시청 앞에서 만날까?"],["B","Ja, um halb fünf vor dem Rathaus. Bis Dienstag!","응, 4시 반에 시청 앞에서. 화요일에 봐!"]],"q":[{"q":"약속은 무슨 요일인가요?","o":["월요일","화요일","수요일"],"a":1},{"q":"몇 시에 만나나요?","o":["4시","4시 반","5시"],"a":1},{"q":"어디에서 만나나요?","o":["시청 앞","역 앞","학교"],"a":0}]},{"id":"a1u13","title":"Das Paket für dich","sub":"전화 · 부탁 · 이웃","lines":[["A","Guten Tag, hier spricht Frau Weber. Ist Herr Jung da?","안녕하세요, 베버입니다. 정 씨 계세요?"],["B","Nein, er ist nicht da. Kann ich etwas sagen?","아니요, 안 계세요. 뭐 전해 드릴까요?"],["A","Ein Paket ist für ihn gekommen. Kann er es abholen?","그분 앞으로 소포가 왔어요. 찾아가실 수 있나요?"],["B","Ja, ich sage ihm Bescheid. Vielen Dank!","네, 제가 알려 드릴게요. 감사합니다!"]],"q":[{"q":"전화한 사람은 누구인가요?","o":["베버 씨","정 씨","가족"],"a":0},{"q":"무엇이 도착했나요?","o":["편지","소포","음식"],"a":1},{"q":"B는 A의 부탁을 무엇으로 전달하나요?","o":["직접 찾아감","말로 전함","편지"],"a":1}]},{"id":"a2u1","title":"Samstag am See","sub":"Perfekt · 문장 괄호","lines":[["A","Was hast du am Samstag gemacht?","토요일에 뭐 했어?"],["B","Wir sind an den See gefahren und haben dort gegrillt.","우리는 호수에 가서 거기서 고기를 구웠어."],["A","Schön! Habt ihr auch geschwommen?","좋다! 수영도 했어?"],["B","Ja, aber das Wasser war sehr kalt.","응, 그런데 물이 아주 차가웠어."]],"q":[{"q":"B는 어디에 갔나요?","o":["호수","바다","산"],"a":0},{"q":"그곳에서 무엇을 했나요?","o":["고기 구이","영화","쇼핑"],"a":0},{"q":"물은 어땠나요?","o":["따뜻했다","차가웠다","더러웠다"],"a":1}]},{"id":"a2u2","title":"Ein Geschenk für die Lehrerin","sub":"3·4격 동사","lines":[["A","Was schenken wir der Lehrerin?","선생님께 뭘 선물할까?"],["B","Wir können ihr Blumen geben. Sie mag Blumen.","꽃을 드리면 돼. 선생님은 꽃을 좋아하셔."],["A","Gute Idee. Und ich zeige ihr das Foto von der Klasse.","좋은 생각이야. 나는 반 사진을 보여 드릴게."],["B","Dann danken wir ihr auch für das Jahr.","그럼 한 해 동안 감사하다는 말도 드리자."]],"q":[{"q":"무엇을 선물하기로 했나요?","o":["꽃","책","사진"],"a":0},{"q":"선생님은 무엇을 좋아하시나요?","o":["꽃","사진","초콜릿"],"a":0},{"q":"A가 보여 드릴 것은?","o":["반 사진","편지","꽃"],"a":0}]},{"id":"a2u3","title":"Ich fühle mich nicht gut","sub":"재귀동사 · 화법조동사","lines":[["A","Ich fühle mich heute nicht gut.","오늘 몸이 안 좋아."],["B","Was ist los? Du siehst müde aus.","왜 그래? 피곤해 보여."],["A","Ich habe schlecht geschlafen. Ich musste lange arbeiten.","잠을 잘 못 잤어. 오래 일해야 했어."],["B","Du solltest dich ausruhen. Ich kann heute kochen.","너는 쉬어야 해. 오늘 내가 요리할 수 있어."]],"q":[{"q":"A는 지금 몸이 어떤가요?","o":["좋지 않다","아주 좋다","배고프다"],"a":0},{"q":"A가 잠을 잘 못 잔 이유는?","o":["오래 일했다","아팠다","시끄러웠다"],"a":0},{"q":"B가 대신 하겠다고 한 일은?","o":["요리","청소","장보기"],"a":0}]},{"id":"a2u4","title":"Wo ist die Post?","sub":"장소 전치사","lines":[["A","Entschuldigung, wo ist die Post?","실례합니다, 우체국이 어디예요?"],["B","Gehen Sie zum Bahnhof und dann nach rechts.","역으로 가서 오른쪽으로 가세요."],["A","Ist die Post beim Bahnhof?","우체국이 역 근처에 있나요?"],["B","Ja, direkt am Bahnhof. Nebenan ist auch eine Bank.","네, 역 바로 옆이에요. 옆에는 은행도 있어요."]],"q":[{"q":"우체국은 어디에 있나요?","o":["역 옆","시청 앞","시장 안"],"a":0},{"q":"역에서 어느 쪽으로 가야 하나요?","o":["오른쪽","왼쪽","직진"],"a":0},{"q":"우체국 옆에 있는 것은?","o":["은행","약국","카페"],"a":0}]},{"id":"a2u5","title":"Die neue Jacke","sub":"형용사 어미 변화","lines":[["A","Wie findest du meine neue Jacke?","내 새 재킷 어때?"],["B","Sie ist schön, aber die alte war wärmer.","예쁘긴 한데, 예전 게 더 따뜻했어."],["A","Echt? Ich finde die neue besser. Sie ist leichter.","정말? 나는 새 게 더 좋아. 더 가벼워."],["B","Das stimmt. Der Preis ist aber auch höher.","그건 맞아. 그런데 가격도 더 높아."]],"q":[{"q":"새 재킷의 장점은?","o":["가볍다","더 따뜻하다","더 싸다"],"a":0},{"q":"예전 재킷이 더 나은 점은?","o":["따뜻하다","가볍다","예쁘다"],"a":0},{"q":"새 재킷의 단점은?","o":["가격","크기","색"],"a":0}]},{"id":"a2u6","title":"Ich komme später, weil ...","sub":"연결어 · 부문장","lines":[["A","Ich komme heute etwas später, weil der Zug Verspätung hat.","기차가 늦어서 오늘 조금 늦을 거야."],["B","Kein Problem. Soll ich schon anfangen?","괜찮아. 내가 먼저 시작할까?"],["A","Ja, bitte. Ich rufe dich an, sobald ich im Büro bin.","응, 부탁해. 사무실에 도착하면 전화할게."],["B","Alles klar, bis später.","알았어, 이따 봐."]],"q":[{"q":"A가 늦는 이유는?","o":["기차가 늦어서","아파서","약속이 있어서"],"a":0},{"q":"B는 무엇을 먼저 하기로 했나요?","o":["일 시작","청소","점심"],"a":0},{"q":"A는 언제 전화하나요?","o":["사무실 도착 후","집에서","내일"],"a":0}]},{"id":"a2u7","title":"Beim Kinderarzt","sub":"병원 · 증상 · 예약","lines":[["A","Guten Tag, wir haben einen Termin um zehn Uhr.","안녕하세요, 10시 예약입니다."],["B","Wie heißt das Kind? Und was fehlt ihm?","아이 이름이 뭐예요? 어디가 아프죠?"],["A","Sie heißt Mina. Sie hat seit gestern Fieber und Husten.","미나예요. 어제부터 열과 기침이 있어요."],["B","Bitte geben Sie ihr viel Wasser. Ich schreibe ein Rezept.","물을 많이 먹이세요. 처방전을 써 드릴게요."]],"q":[{"q":"예약 시간은?","o":["9시","10시","11시"],"a":1},{"q":"아이의 증상은?","o":["열과 기침","배탈","다친 다리"],"a":0},{"q":"의사가 써 준 것은?","o":["처방전","진단서","보험카드"],"a":0}]},{"id":"a2u8","title":"Ein Konto eröffnen","sub":"관공서 · 은행 · 서류","lines":[["A","Guten Tag, ich möchte ein Konto eröffnen.","안녕하세요, 계좌를 만들고 싶어요."],["B","Haben Sie Ihren Ausweis und die Anmeldung dabei?","신분증과 등록 확인서 가지고 오셨어요?"],["A","Ja, hier bitte. Wie lange dauert das?","네, 여기요. 얼마나 걸려요?"],["B","Etwa zwanzig Minuten. Danach bekommen Sie die Karte per Post.","20분 정도요. 그 후 카드는 우편으로 옵니다."]],"q":[{"q":"A가 하려는 일은?","o":["계좌 개설","카드 분실","송금"],"a":0},{"q":"필요한 서류는?","o":["신분증과 등록 확인서","여권만","처방전"],"a":0},{"q":"카드는 어떻게 받나요?","o":["우편","창구","이메일"],"a":0}]},{"id":"a2u9","title":"Der Wasserhahn tropft","sub":"집 수리 · 관리인","lines":[["A","Guten Tag, hier ist Familie Jeong aus der Wohnung 12.","안녕하세요, 12호 정입니다."],["B","Was ist das Problem?","무슨 문제죠?"],["A","In der Küche tropft der Wasserhahn. Die Heizung geht auch nicht.","부엌 수도꼭지가 새요. 난방도 안 돼요."],["B","Ich schicke morgen zwischen acht und zehn einen Handwerker.","내일 8시에서 10시 사이에 수리 기사를 보낼게요."]],"q":[{"q":"A의 집 호수는?","o":["12호","2호","10호"],"a":0},{"q":"두 가지 문제는?","o":["수도꼭지와 난방","문과 창문","전기와 세탁기"],"a":0},{"q":"수리 기사는 언제 오나요?","o":["내일 8~10시","오늘 오후","다음 주"],"a":0}]},{"id":"a2u10","title":"Der Zug hat Verspätung","sub":"기차 · 표 변경","lines":[["A","Entschuldigung, der Zug nach Berlin hat Verspätung.","실례합니다, 베를린행 기차가 늦어요."],["B","Ja, zwanzig Minuten. Möchten Sie umbuchen?","네, 20분이요. 표를 바꾸시겠어요?"],["A","Gern. Ich muss um 15 Uhr dort sein.","네. 15시까지 도착해야 해요."],["B","Dann nehmen Sie den Zug um 13 Uhr von Gleis 5.","그럼 5번 승강장 13시 기차를 타세요."]],"q":[{"q":"기차는 얼마나 늦나요?","o":["10분","20분","30분"],"a":1},{"q":"A가 도착해야 하는 시간은?","o":["13시","15시","20시"],"a":1},{"q":"새 기차의 승강장은?","o":["3번","5번","1번"],"a":1}]},{"id":"b1u1","title":"Beim Kaffee im Büro","sub":"최상급 · 부정어 · 부사","lines":[["A","Wie war die Besprechung?","회의 어땠어?"],["B","Ehrlich gesagt war sie die längste in diesem Monat.","솔직히 이번 달에서 제일 길었어."],["A","Hat niemand etwas gesagt?","아무도 말을 안 했어?"],["B","Doch, aber am Ende hat der Chef alles entschieden.","했긴 했는데, 결국 사장님이 다 정하셨어."]],"q":[{"q":"회의는 어땠나요?","o":["이번 달 가장 길었다","아주 짧았다","취소됐다"],"a":0},{"q":"회의 중 말을 한 사람은?","o":["아무도 없었다","여럿이 했다","사장만 했다(마지막에)"],"a":1},{"q":"마지막에 결정한 사람은?","o":["사장","A직원","B직원"],"a":0}]},{"id":"b1u2","title":"Eine Reise, die ich nie vergesse","sub":"Präteritum · Plusquamperfekt","lines":[["A","Erzähl mal, wie war die Reise nach Wien?","비엔나 여행은 어땠어?"],["B","Als wir ankamen, hatte es schon zwei Tage geregnet.","도착했을 때 이미 이틀째 비가 왔었어."],["A","Oh nein. Und dann?","저런. 그래서?"],["B","Am dritten Tag wurde das Wetter besser. Wir haben den Dom besucht.","사흘째 날 날씨가 좋아졌어. 성당을 둘러봤어."]],"q":[{"q":"도착했을 때 날씨는?","o":["이틀째 비","맑음","눈"],"a":0},{"q":"날씨가 좋아진 때는?","o":["첫째 날","둘째 날","셋째 날"],"a":2},{"q":"B가 방문한 곳은?","o":["성당","박물관","시장"],"a":0}]},{"id":"b1u3","title":"Wenn ich mehr Zeit hätte","sub":"Konjunktiv II · 의견","lines":[["A","Was würdest du machen, wenn du mehr Zeit hättest?","시간이 더 있으면 뭘 할래?"],["B","Ich würde jeden Tag schwimmen. Das fehlt mir.","매일 수영할 거야. 그게 없어서 아쉬워."],["A","Ich könnte mir das auch vorstellen.","나도 그 정도는 생각해 볼 수 있어."],["B","Dann sollten wir einfach am Samstag anfangen.","그럼 토요일에 그냥 시작하는 게 좋겠어."]],"q":[{"q":"B가 시간이 더 있다면 하고 싶은 것은?","o":["수영","독서","여행"],"a":0},{"q":"A의 반응은?","o":["고려해 볼 만하다","싫다","몰랐다"],"a":0},{"q":"B의 제안은?","o":["토요일에 시작하자","다음 달에 시작","그만두자"],"a":0}]},{"id":"b1u4","title":"Der Fehler wird geprüft","sub":"Passiv · 미래","lines":[["A","Wann wird das Gerät repariert?","기계는 언제 수리되나요?"],["B","Es wird gerade geprüft. Das dauert zwei Tage.","지금 점검 중입니다. 이틀 걸려요."],["A","Und wer wird mich informieren?","그리고 누가 저에게 알려 주나요?"],["B","Sie werden angerufen, sobald es fertig ist.","끝나면 전화드릴 겁니다."]],"q":[{"q":"기계는 지금 무엇을 하고 있나요?","o":["점검","수리","판매"],"a":0},{"q":"점검은 얼마나 걸리나요?","o":["한 시간","이틀","일주일"],"a":1},{"q":"A는 어떻게 안내받나요?","o":["전화","편지","이메일"],"a":0}]},{"id":"b1u5","title":"Das Fahrrad lassen","sub":"lassen · 위치동사","lines":[["A","Kannst du dein Fahrrad hier lassen?","자전거를 여기 둘 수 있어?"],["B","Nein, ich muss es in den Keller legen.","아니, 지하실에 두어야 해."],["A","Wo steht es jetzt?","지금 어디에 세워져 있어?"],["B","Es steht vor dem Haus. Ich lasse es heute reparieren.","집 앞에 있어. 오늘 수리 맡길 거야."]],"q":[{"q":"자전거를 어디에 두어야 하나요?","o":["지하실","집 앞","마당"],"a":0},{"q":"자전거의 현재 위치는?","o":["집 앞","지하실","학교"],"a":0},{"q":"B가 오늘 맡길 일은?","o":["수리","청소","판매"],"a":0}]},{"id":"b1u6","title":"Das Gespräch mit dem Chef","sub":"Genitiv · n-Deklination","lines":[["A","Wie war das Gespräch mit dem Chef?","사장님과의 면담 어땠어?"],["B","Gut. Das Gehalt des neuen Vertrags ist höher.","좋았어. 새 계약의 급여가 더 높아."],["A","Und die Arbeitszeit?","근무 시간은?"],["B","Ich kann sie selbst planen. Das ist der Vorteil des Homeoffice.","스스로 계획할 수 있어. 그게 재택근무의 장점이야."]],"q":[{"q":"급여는 어땠나요?","o":["더 높아졌다","같다","더 낮아졌다"],"a":0},{"q":"B가 스스로 정할 수 있는 것은?","o":["근무 시간","급여","휴가 일수"],"a":0},{"q":"재택근무의 장점으로 말한 것은?","o":["시간 계획","급여","식사"],"a":0}]},{"id":"b1u7","title":"Wissen Sie, ob ...?","sub":"ob 절 · zu 부정사","lines":[["A","Wissen Sie, ob der Kurs am Montag anfängt?","월요일에 수업이 시작되는지 아세요?"],["B","Ich bin nicht sicher. Ich versuche, es herauszufinden.","잘 모르겠어요. 알아보려고 해요."],["A","Danke. Ist es möglich, später einzusteigen?","감사합니다. 나중에 합류하는 게 가능한가요?"],["B","Ich glaube, das ist kein Problem. Ich frage nach.","문제없을 것 같아요. 물어볼게요."]],"q":[{"q":"A가 궁금한 것은?","o":["수업 시작일","수업료","선생님 이름"],"a":0},{"q":"B는 무엇을 하려고 하나요?","o":["알아보다","취소하다","결제하다"],"a":0},{"q":"나중 합류에 대한 B의 생각은?","o":["문제없을 것 같다","불가능하다","모른다"],"a":0}]},{"id":"b1u8","title":"Die Wohnung, die ich suche","sub":"관계문장 · 시간절","lines":[["A","Ich suche eine Wohnung, die einen Balkon hat.","발코니가 있는 집을 찾고 있어."],["B","In der Straße, wo wir wohnen, wird eine frei.","우리가 사는 거리에서 하나가 비어."],["A","Das klingt gut. Als ich letztes Jahr gesucht habe, war alles teuer.","좋다. 작년에 찾았을 때는 다 비쌌어."],["B","Jetzt ist es auch nicht billiger, aber die Wohnung ist groß.","지금도 싸진 않지만, 집은 넓어."]],"q":[{"q":"A가 원하는 조건은?","o":["발코니","정원","주차장"],"a":0},{"q":"빈 집이 있는 곳은?","o":["B가 사는 거리","시내","역 근처"],"a":0},{"q":"작년에 집을 찾았을 때 어땠나요?","o":["모두 비쌌다","쉬웠다","많았다"],"a":0}]},{"id":"b1u9","title":"Um fit zu bleiben","sub":"um zu · je desto","lines":[["A","Warum gehst du jeden Morgen laufen?","왜 매일 아침 달려?"],["B","Um fit zu bleiben. Je länger ich laufe, desto besser schlafe ich.","건강을 유지하려고. 더 오래 달릴수록 더 잘 자."],["A","Ich laufe lieber am Abend, um den Tag zu beenden.","나는 하루를 마무리하려고 저녁에 달리는 걸 좋아해."],["B","Dann probieren wir beide Varianten.","그럼 우리 둘 다 해 보자."]],"q":[{"q":"B가 아침에 달리는 이유는?","o":["건강 유지","체중 감량","대회 준비"],"a":0},{"q":"B가 오래 달리면?","o":["잘 잔다","피곤하다","아프다"],"a":0},{"q":"A는 언제 달리나요?","o":["아침","저녁","점심"],"a":1}]},{"id":"b1u10","title":"Wegen des Umzugs","sub":"2격 전치사 · 형용사","lines":[["A","Wegen des Umzugs habe ich diese Woche keine Zeit.","이사 때문에 이번 주에는 시간이 없어."],["B","Trotz der vielen Arbeit hast du alles geschafft.","일이 많은데도 다 해냈구나."],["A","Während des Umzugs hat meine Frau das Meiste organisiert.","이사 동안 아내가 대부분을 준비했어."],["B","Das war sicher eine gute Entscheidung.","분명 좋은 결정이었어."]],"q":[{"q":"A가 시간이 없는 이유는?","o":["이사","시험","수업"],"a":0},{"q":"B가 평가한 A의 태도는?","o":["바쁜데도 해냈다","포기했다","늦었다"],"a":0},{"q":"이사 준비를 한 사람은?","o":["아내","A","B"],"a":0}]},{"id":"b1u11","title":"Der Lärm von oben","sub":"이웃 갈등 · 정중한 요청","lines":[["A","Entschuldigung, könnte ich Sie kurz sprechen?","실례합니다, 잠깐 이야기할 수 있을까요?"],["B","Natürlich. Ist etwas passiert?","물론이죠. 무슨 일이세요?"],["A","Der Lärm von oben ist nach 22 Uhr ziemlich laut.","위층 소음이 22시 이후에 꽤 시끄러워요."],["B","Das tut mir leid. Wir versuchen, ruhiger zu sein.","죄송합니다. 조용히 하도록 노력할게요."]],"q":[{"q":"A가 이야기하는 문제는?","o":["위층 소음","주차","쓰레기"],"a":0},{"q":"소음은 언제 문제인가요?","o":["22시 이후","아침","일요일"],"a":0},{"q":"B의 반응은?","o":["사과하고 노력하겠다","화냈다","무시했다"],"a":0}]},{"id":"b1u12","title":"Urlaub im März","sub":"휴가 협의","lines":[["A","Ich würde gern im März zwei Wochen Urlaub nehmen.","3월에 2주 휴가를 내고 싶습니다."],["B","Das ist eine anstrengende Zeit. Wer übernimmt Ihre Aufgaben?","바쁜 시기예요. 업무는 누가 맡나요?"],["A","Mein Kollege ist bereit, das Projekt zu übernehmen.","동료가 프로젝트를 맡겠다고 했습니다."],["B","Dann genehmige ich den Urlaub unter dieser Bedingung.","그럼 그 조건으로 승인하겠습니다."]],"q":[{"q":"A가 원하는 휴가는?","o":["3월 2주","여름 2주","12월 1주"],"a":0},{"q":"A가 제안한 대안은?","o":["동료가 업무를 맡는다","일을 미룬다","취소한다"],"a":0},{"q":"B의 결정은?","o":["조건부 승인","거절","보류"],"a":0}]},{"id":"b1u13","title":"Müll trennen, aber richtig","sub":"수동 · 조언","lines":[["A","Bei uns wird der Müll nicht richtig getrennt.","우리 집은 쓰레기가 제대로 분리되지 않아."],["B","Das sollte man ändern. Der Biomüll wird oft falsch entsorgt.","그건 바꿔야 해. 음식물 쓰레기가 자주 잘못 버려져."],["A","Ich werde einen Plan an die Wand hängen.","벽에 안내문을 붙일 거야."],["B","Gute Idee. So wird es für alle klarer.","좋은 생각이야. 그래야 모두에게 더 분명해져."]],"q":[{"q":"무엇이 문제인가요?","o":["쓰레기 분리","소음","주차"],"a":0},{"q":"A가 하려는 일은?","o":["안내문 붙이기","이사","신고"],"a":0},{"q":"B가 보기에 해결책은?","o":["모두에게 분명하게 알리기","그냥 두기","벌금"],"a":0}]},{"id":"b1u14","title":"Ein Fest in der neuen Wohnung","sub":"계획 · 초대","lines":[["A","Wir möchten euch zu einem Fest in unserer neuen Wohnung einladen.","새 집에서 열리는 파티에 너희를 초대하고 싶어."],["B","Sehr gern! Wann findet es statt?","좋아! 언제 하는데?"],["A","Am Samstag ab sechs. Wir haben noch nicht genug Stühle.","토요일 6시부터. 의자가 아직 충분하지 않아."],["B","Dann bringe ich zwei Stühle mit.","그럼 내가 의자 두 개 가져갈게."]],"q":[{"q":"B를 어디로 초대했나요?","o":["새 집","식당","공원"],"a":0},{"q":"파티는 언제인가요?","o":["토요일 6시","금요일","일요일 아침"],"a":0},{"q":"B가 가져가기로 한 것은?","o":["의자","음식","꽃"],"a":0}]},{"id":"b1u15","title":"Das defekte Gerät","sub":"항의 · 대안 협의","lines":[["A","Ich habe das Gerät vor drei Wochen gekauft, aber es funktioniert nicht.","3주 전에 산 기계가 작동하지 않습니다."],["B","Das tut mir leid. Wir müssen es zuerst prüfen.","죄송합니다. 먼저 점검해야 합니다."],["A","Zwei Wochen sind mir zu lang. Ich möchte eine Lösung.","2주는 너무 깁니다. 해결책을 원합니다."],["B","Wir können Ihnen leihweise ein anderes Gerät geben.","대여용으로 다른 기계를 드릴 수 있습니다."]],"q":[{"q":"A가 산 지 얼마나 됐나요?","o":["3주","3일","3달"],"a":0},{"q":"매장의 첫 제안은?","o":["점검","환불","교환"],"a":0},{"q":"합의된 대안은?","o":["대여 기계","환불","수리비 할인"],"a":0}]}]</script>
+<script id="pron-data" type="application/json">[{"id":"ei","tag":"모음","head":"ei → [아이]","desc":"e와 i가 만나면 '아이'로 읽어요. 철자와 소리가 달라 처음엔 낯설어요.","ex":[["mein","마인 · 나의"],["die Zeit","차이트 · 시간"],["klein","클라인 · 작은"],["arbeiten","아르바이텐 · 일하다"],["eins","아인스 · 하나"]]},{"id":"ie","tag":"모음","head":"ie → [이-] 길게","desc":"i와 e의 순서가 바뀌면 '이에'가 아니라 길게 '이'예요. ei와 헷갈리지 마세요.","ex":[["sie","지- · 그녀"],["wie","비- · 어떻게"],["Liebe","리-베 · 사랑"],["viel","필 · 많은"],["hier","히어 · 여기"]]},{"id":"ch-hint","tag":"자음","head":"ch → 목에서 긁는 소리 / 부드러운 소리","desc":"a·o·u 뒤에서는 목을 긁는 [ㅎ]에 가깝고, i·e·ä·ö·ü 뒤에서는 '히'에 가까운 부드러운 소리예요.","ex":[["Buch","부흐 · 책"],["Nacht","나흐트 · 밤"],["machen","마헨 · 하다"],["ich","이히 · 나"],["nicht","니히트 · 아니다"],["Milch","밀히 · 우유"]]},{"id":"sch","tag":"자음","head":"sch → [슈]","desc":"세 글자가 한 소리 '슈'예요. 단어 안 어디에 있어도 같아요.","ex":[["Schule","슐레 · 학교"],["schön","쇤 · 아름다운"],["Tisch","티슈 · 탁자"],["Fisch","피슈 · 물고기"],["Entschuldigung","엔트슐디궁 · 실례합니다"]]},{"id":"sp-st","tag":"자음","head":"sp-, st- (단어 첫머리)","desc":"단어가 sp/st로 시작하면 '슈프/슈트'로 읽어요. 단어 중간의 sp/st는 그대로 '스프/스트'예요.","ex":[["Sport","슈포르트 · 운동"],["sprechen","슈프레헨 · 말하다"],["Sprache","슈프라헤 · 언어"],["Stadt","슈타트 · 도시"],["Straße","슈트라세 · 길"],["verstehen","페어슈테엔 · 이해하다"]]},{"id":"umlaut","tag":"움라우트","head":"ä · ö · ü","desc":"ä는 '에', ö는 입술을 오 모양으로 하고 '에', ü는 입술을 오 모양으로 하고 '이'라고 해요.","ex":[["spät","슈페트 · 늦은"],["Mädchen","메트헨 · 소녀"],["können","쾨넨 · 할 수 있다"],["zwölf","쯔뵐프 · 열둘"],["über","위버 · 위에"],["fünf","퓐프 · 다섯"]]},{"id":"s-ss","tag":"자음","head":"ß → [스]","desc":"ß는 '에스체트'. 항상 무성음 '스'이고, 앞 모음은 길게 끌어요. ss도 '스'지만 앞 모음을 짧게 해요.","ex":[["Straße","슈트라세 · 길"],["heißen","하이센 · 불리다"],["groß","그로스 · 큰"],["Fuß","푸스 · 발"],["weiß","바이스 · 흰"]]},{"id":"z","tag":"자음","head":"z → [츠]","desc":"독일어 z는 절대 '즈'가 아니에요. 항상 '츠'로 읽어요.","ex":[["Zeit","차이트 · 시간"],["Zug","추크 · 기차"],["Zahl","찰 · 숫자"],["Herz","헤르츠 · 심장"],["zwanzig","쯔반치히 · 스물"]]},{"id":"v-w","tag":"자음","head":"v → [ㅍ/프], w → [ㅂ/브]","desc":"독일어 단어의 v는 'f' 소리, w는 'v' 소리예요. 외래어(Vase, Video)만 'v'로 읽어요.","ex":[["Vater","파터 · 아버지"],["viel","필 · 많은"],["von","폰 · ~로부터"],["Wasser","바서 · 물"],["wohnen","보넨 · 살다"],["wie","비- · 어떻게"]]},{"id":"er","tag":"어미","head":"-er 어미 → 약한 [아]","desc":"단어 끝 -er은 또렷한 '에르'가 아니라 힘을 뺀 '아'에 가까워요.","ex":[["Vater","파타 · 아버지"],["Mutter","무타 · 어머니"],["Kinder","킨다 · 아이들"],["Lehrer","레라 · 선생님"],["Wasser","바사 · 물"]]},{"id":"ig","tag":"어미","head":"-ig 어미 → [이히]","desc":"표준 발음은 '이히'지만 남부·오스트리아에서는 '익'으로도 들려요. 둘 다 알아두세요.","ex":[["richtig","리히티히 · 맞는"],["wichtig","비히티히 · 중요한"],["zwanzig","쯔반치히 · 스물"],["ruhig","루-이히 · 조용한"],["billig","빌리히 · 싼"]]},{"id":"eu","tag":"모음","head":"eu · äu → [오이]","desc":"eu와 äu는 '오이'처럼 읽어요. '에우'가 아니에요.","ex":[["neu","노이 · 새로운"],["heute","호이테 · 오늘"],["Leute","로이테 · 사람들"],["Häuser","호이저 · 집들"],["Träume","트로이메 · 꿈"]]},{"id":"au","tag":"모음","head":"au → [아우]","desc":"a와 u가 만나면 '아우'로 한 번에 읽어요.","ex":[["Haus","하우스 · 집"],["Baum","바움 · 나무"],["kaufen","카우펜 · 사다"],["auch","아우흐 · 또한"],["Pause","파우제 · 휴식"]]},{"id":"h-mute","tag":"모음","head":"모음 뒤 h는 소리 없음","desc":"모음 뒤에 오는 h는 발음하지 않고, 앞 모음을 길게만 늘려요.","ex":[["sehen","제-엔 · 보다"],["gehen","게-엔 · 가다"],["Uhr","우-어 · 시계"],["ohne","오-네 · 없이"],["Fahrrad","파-라트 · 자전거"]]},{"id":"r-end","tag":"어미","head":"어미 -r → 약한 [아]","desc":"단어 끝 -r은 굴리지 않고 '아'처럼 흐려져요.","ex":[["aber","아바 · 그러나"],["oder","오다 · 또는"],["hier","히어 · 여기"],["sehr","제어 · 매우"],["wir","비어 · 우리"]]},{"id":"qu","tag":"자음","head":"qu → [크v]","desc":"qu는 '크'+'v' 소리예요. '쿠'가 아니에요.","ex":[["Quelle","크벨레 · 샘, 출처"],["Qualität","크발리테트 · 품질"],["bequem","베크벰 · 편한"],["Quiz","크비츠 · 퀴즈"]]},{"id":"ng-nk","tag":"자음","head":"ng → [응], nk → [응크]","desc":"ng는 '응' 하나의 소리예요. g를 따로 '그'로 읽지 않아요.","ex":[["Zeitung","차이퉁 · 신문"],["jung","중 · 젊은"],["bringen","브링엔 · 가져오다"],["trinken","트링켄 · 마시다"],["krank","크랑크 · 아픈"]]},{"id":"tz-ck","tag":"자음","head":"tz → [츠], ck → [크]","desc":"tz는 짧은 모음 뒤의 '츠', ck는 '크'예요.","ex":[["Platz","플라츠 · 자리"],["Katze","카체 · 고양이"],["jetzt","예츠트 · 지금"],["Brücke","브뤼케 · 다리"],["dick","디크 · 두꺼운"]]},{"id":"stress","tag":"강세","head":"강세는 첫 음절, 예외는 접두어","desc":"독일어는 보통 첫 음절을 세게 읽어요. be-, ge-, ver-, ent- 같은 접두어가 있으면 그 뒤 음절에 강세가 와요.","ex":[["ARBEIT","아르바이트 · 일"],["verSTEHen","페어슈테-엔 · 이해하다"],["beZAHLen","베찰렌 · 지불하다"],["geKOMMen","게코멘 · 왔다"]]},{"id":"long-short","tag":"모음","head":"모음 길이: 두 개면 길게, 자음이 겹치면 짧게","desc":"aa·ee·ie처럼 모음이 겹치거나 뒤에 h가 오면 길게, 자음이 두 개 겹치면 짧게 읽어요.","ex":[["Staat","슈타-트 · 국가"],["Sohn","조-ㄴ · 아들"],["Stadt","슈타트 · 도시"],["kommen","코멘 · 오다"],["Mutter","무타 · 어머니"]]}]</script>
 <script>
 "use strict";
 /* ============================================================
@@ -1571,6 +1928,18 @@ var DIKTAT = [];
 try { DIKTAT = JSON.parse(document.getElementById("dik-data").textContent) || []; } catch (e) { DIKTAT = []; }
 var SPECIAL = [];
 try { SPECIAL = JSON.parse(document.getElementById("sp-data").textContent) || []; } catch (e) { SPECIAL = []; }
+/* 회화 A1A2 ↔ B1 대응 표현 · 핵심 패턴 · 미니 스토리 · 발음 규칙 */
+var PAIRS = {};
+try { PAIRS = JSON.parse(document.getElementById("pair-data").textContent) || {}; } catch (e) { PAIRS = {}; }
+var PATTERNS = [];
+try { PATTERNS = JSON.parse(document.getElementById("pat-data").textContent) || []; } catch (e) { PATTERNS = []; }
+var STORY = [];
+try { STORY = JSON.parse(document.getElementById("story-data").textContent) || []; } catch (e) { STORY = []; }
+var PRON = [];
+try { PRON = JSON.parse(document.getElementById("pron-data").textContent) || []; } catch (e) { PRON = []; }
+var PAT_BY_ID = {}, STORY_BY_UNIT = {};
+for (var _pi = 0; _pi < PATTERNS.length; _pi++) PAT_BY_ID[PATTERNS[_pi].id] = PATTERNS[_pi];
+for (var _sti2 = 0; _sti2 < STORY.length; _sti2++) STORY_BY_UNIT[STORY[_sti2].id] = STORY[_sti2];
 var ART_BY_ID = {};
 for (var _ai = 0; _ai < ARTIKEL.length; _ai++) ART_BY_ID[ARTIKEL[_ai].id] = ARTIKEL[_ai];
 var SP_BY_ID = {};
@@ -1599,6 +1968,31 @@ function convItemsOf(tid) {
   var out = [];
   for (var i = 0; i < CONV_ITEMS.length; i++) if (CONV_ITEMS[i].tid === tid) out.push(CONV_ITEMS[i]);
   return out;
+}
+
+/* ---------------- 회화 2단계 표현 (A1A2 ↔ B1) ----------------
+   DB.ui.reg 가 비어 있으면 주제의 원래 버전, 값이 있으면 그 버전으로 보여 준다.
+   다른 버전은 PAIRS(주제별 같은 순서의 대응 표현)에서 가져온다. */
+function convReg(t) { return DB.ui.reg || t.part; }
+function convAltOf(tid, i) {
+  var arr = PAIRS[tid] || [];
+  var a = arr[i];
+  if (a == null) return null;
+  if (typeof a === "string") return { de: a, ko: "" };
+  return { de: a[0], ko: a[1] || "" };
+}
+function convDisplay(t, i, reg) {
+  var it = t.items[i] || {};
+  reg = reg || convReg(t);
+  if (reg === t.part) return { de: it.de, ko: it.ko, other: false };
+  var alt = convAltOf(t.id, i);
+  if (!alt || !alt.de) return { de: it.de, ko: it.ko, other: false };
+  return { de: alt.de, ko: alt.ko || it.ko, other: true };
+}
+function convPairsCount() {
+  var n = 0;
+  for (var k in PAIRS) n += (PAIRS[k] || []).length;
+  return n;
 }
 
 var ST_KEY = "germanDuoSpeak.v1";
@@ -1778,12 +2172,13 @@ function speechText(t) {
 }
 
 var _speakSeq = 0;
-function speak(text, rate) {
+function speak(text, rate, cb, pitch) {
   var s = speechText(text);
-  if (!s) return;
+  if (!s) { if (typeof cb === "function") setTimeout(cb, 60); return; }
   var mySeq = ++_speakSeq;              /* 뒤이은 speak가 있으면 앞의 50ms 예약은 버린다 */
   if (typeof speechSynthesis === "undefined" || typeof SpeechSynthesisUtterance === "undefined") {
     toast("이 브라우저는 소리를 지원하지 않아요");
+    if (typeof cb === "function") setTimeout(cb, 60);
     return;
   }
   var synth = speechSynthesis;
@@ -1792,20 +2187,30 @@ function speak(text, rate) {
   try { busy = !!(synth.speaking || synth.pending); } catch (e) {}
   try { synth.cancel(); } catch (e) {}
   var go = function (useLocal) {
+    var finished = false;
+    var finish = function () {
+      if (finished) return;
+      finished = true;
+      if (typeof cb === "function") { try { cb(); } catch (e) {} }
+    };
     if (mySeq !== _speakSeq) return;
     try {
       var u = new SpeechSynthesisUtterance(s);
       u.lang = "de-DE";
-      u.rate = r; u.pitch = 1; u.volume = 1;
+      u.rate = r; u.pitch = Number(pitch) || 1; u.volume = 1;
       var v = useLocal ? localVoice() : pickVoice();
       if (v) { u.voice = v; if (v.lang) u.lang = v.lang; }
-      u.onend = function () { if (window.__vokaUtt === u) clearSpeakWatch(); };
+      u.onend = function () {
+        if (window.__vokaUtt === u) clearSpeakWatch();
+        finish();
+      };
       u.onerror = function (e) {
         var err = e && e.error;
         if (err === "interrupted" || err === "canceled") return;
         if (window.__vokaUtt === u) clearSpeakWatch();
         /* 온라인 음성 실패(오프라인 등) → 로컬 음성으로 한 번만 다시 */
         if (v && v.localService === false && !useLocal) { go(true); return; }
+        finish();     /* 더 시도할 수 없으면 다음 줄로 넘어간다 */
       };
       window.__vokaUtt = u;                 /* Chrome이 문장 중간에 GC로 끊는 것 방지 */
       clearSpeakWatch();
@@ -1815,7 +2220,7 @@ function speak(text, rate) {
       }, SPEAK_WATCH_MS);
       synth.resume();
       synth.speak(u);
-    } catch (e) { toast("소리를 재생할 수 없어요"); }
+    } catch (e) { toast("소리를 재생할 수 없어요"); finish(); }
   };
   /* 앞 발화가 남아 있으면 50ms 뒤에, 아니면 지금 바로(모바일 제스처 컨텍스트 유지) */
   if (busy) setTimeout(function () { if (mySeq === _speakSeq) go(false); }, 50);
@@ -1861,7 +2266,8 @@ var HAS_STORE = (function () {
 function newProfile(id, name, emoji) {
   return { id: id, name: name, emoji: emoji, xp: 0, hearts: 5, streak: 0, lastDay: "",
     free: false, inf: false, w: {}, day: {}, les: {}, conv: {}, gq: {},
-    acc: {}, cp: {}, weak: {}, sp: {}, stk: {}, art: {}, cause: {}, causeEx: {}, dk: {} };
+    acc: {}, cp: {}, weak: {}, sp: {}, stk: {}, art: {}, cause: {}, causeEx: {}, dk: {},
+    pat: {}, story: {} };
 }
 /* 가족 5인: 아빠 · 엄마 · 첫째 · 둘째 · 셋째 (id는 예전 기록과 호환되게 유지) */
 var FAMILY = [
@@ -1876,7 +2282,8 @@ function defaultDB() {
     v: 1, gateV: 1, active: "p0",
     profiles: FAMILY.map(function (f) { return newProfile(f.id, f.name, f.emoji); }),
     ui: { tab: "learn", level: "A1", speak: "all", gram: "A1", rate: 0.9, rateV: 1, voice: "",
-      coach: true, subHide: true, drillSec: 3, dikRate: 1, trainTab: "art" }
+      coach: true, subHide: true, drillSec: 3, dikRate: 1, trainTab: "art",
+      reg: "", vocabSeg: "words", trainSeg: "gram", speakSeg: "conv", patCat: "all" }
   };
 }
 var DB = defaultDB();
@@ -1906,6 +2313,7 @@ function normalizeProfile(p) {
   p.acc = p.acc || {}; p.cp = p.cp || {}; p.weak = p.weak || {};
   p.sp = p.sp || {}; p.stk = p.stk || {}; p.art = p.art || {};
   p.cause = p.cause || {}; p.causeEx = p.causeEx || {}; p.dk = p.dk || {};
+  p.pat = p.pat || {}; p.story = p.story || {};
   if (p.rate != null && p.rate !== SPEED_SLOW && p.rate !== SPEED_NORMAL && p.rate !== SPEED_FAST) p.rate = null;
   p.xp = p.xp || 0; p.hearts = (p.hearts == null ? 5 : p.hearts);
   p.streak = p.streak || 0; p.lastDay = p.lastDay || "";
@@ -1940,6 +2348,13 @@ function normalizeDB() {
   if (u.voice == null) u.voice = "";
   if (!u.dikRate) u.dikRate = 1;
   if (!u.trainTab) u.trainTab = "art";
+  /* 예전 탭 이름(gram)은 훈련 탭의 문법 세그먼트로 옮긴다 */
+  if (u.tab === "gram") { u.tab = "train"; u.trainSeg = "gram"; }
+  if (u.reg == null) u.reg = "";
+  if (!u.vocabSeg) u.vocabSeg = "words";
+  if (!u.trainSeg) u.trainSeg = "gram";
+  if (!u.speakSeg) u.speakSeg = "conv";
+  if (!u.patCat) u.patCat = "all";
   if (u.coach == null) u.coach = true;
   if (u.subHide == null) u.subHide = true;
   if (!u.drillSec) u.drillSec = 3;
@@ -2470,14 +2885,40 @@ function voicePlay() {
     return true;
   } catch (e) { return false; }
 }
-function cleanupVoice() {
-  VOICE.gen = (VOICE.gen || 0) + 1;
+function cleanupVoice() {  VOICE.gen = (VOICE.gen || 0) + 1;
   if (VOICE.maxT) { clearTimeout(VOICE.maxT); VOICE.maxT = null; }
   if (VOICE.rec) { try { if (VOICE.rec.state !== "inactive") VOICE.rec.stop(); } catch (e) {} }
   if (VOICE.stream) { try { VOICE.stream.getTracks().forEach(function (t) { t.stop(); }); } catch (e) {} }
   VOICE.rec = null; VOICE.stream = null; VOICE.on = false; VOICE.chunks = [];
   if (VOICE.url) { try { URL.revokeObjectURL(VOICE.url); } catch (e) {} VOICE.url = ""; }
   VOICE.err = "";
+}
+
+/* ---------------- 여러 줄 연속 재생 (미니 스토리 극장) ----------------
+   화자마다 pitch를 살짝 달리해 한 음성으로도 두 사람처럼 들리게 한다. */
+var SPEAK_SEQ = { id: 0, timer: null };
+function speakStop() {
+  SPEAK_SEQ.id++;
+  if (SPEAK_SEQ.timer) { clearTimeout(SPEAK_SEQ.timer); SPEAK_SEQ.timer = null; }
+  try { if (typeof speechSynthesis !== "undefined" && speechSynthesis) speechSynthesis.cancel(); } catch (e) {}
+}
+function speakLines(list, opt) {
+  opt = opt || {};
+  var myId = ++SPEAK_SEQ.id;
+  var i = 0;
+  function step() {
+    if (myId !== SPEAK_SEQ.id) return;
+    if (i >= list.length) { if (opt.onDone) { try { opt.onDone(); } catch (e) {} } return; }
+    var cur = list[i];
+    if (opt.onStep) { try { opt.onStep(i); } catch (e) {} }
+    i++;
+    speak(cur.text, opt.rate || 0, function () {
+      if (myId !== SPEAK_SEQ.id) return;
+      SPEAK_SEQ.timer = setTimeout(step, opt.gap == null ? 340 : opt.gap);
+    }, cur.pitch);
+  }
+  step();
+  return myId;
 }
 
 
@@ -2620,13 +3061,55 @@ function qSpeak(item) {
   };
 }
 
+/* 대화 빈칸 채우기: 앞 대화 맥락을 보고 알맞은 말을 고른다 (회화 롤플레이 데이터 사용) */
+function dialogIndex(u) {
+  var out = [], own = [], same = [];
+  for (var i = 0; i < CONV.length; i++) {
+    var t = CONV[i];
+    var turns = (t.rp && t.rp.turns) || [];
+    for (var j = 0; j < turns.length; j++) {
+      var tr = turns[j];
+      if (tr.who !== "me" || !tr.ok || !tr.options || tr.options.length < 2) continue;
+      var row = { tid: t.id, ti: j };
+      if (t.id === u.conv) own.push(row);
+      else if (t.part === (u.lv === "B1" ? "B1" : "A1A2")) same.push(row);
+      else out.push(row);
+    }
+  }
+  return own.concat(same, out);
+}
+function qDialog(u, dlg, rnd) {
+  var t = CONV_BY_ID[dlg.tid];
+  var turns = t.rp.turns;
+  var tr = turns[dlg.ti];
+  var ctx = [], others = [];
+  for (var i = Math.max(0, dlg.ti - 2); i < dlg.ti; i++) {
+    var t0 = turns[i];
+    ctx.push({ who: t0.who, de: t0.who === "me" ? (t0.ok || t0.de || "") : t0.de, ko: t0.ko });
+  }
+  for (var k = 0; k < dlg.ti; k++) {
+    if (turns[k].who === "me" && turns[k].ok) others.push(turns[k].ok);
+  }
+  var opts = shuffled(tr.options.slice(), rnd);
+  var ko = tr.ko || "";
+  return {
+    kind: "dialog", key: "dg" + dlg.tid + "-" + dlg.ti, tid: dlg.tid, ti: dlg.ti,
+    scene: t.rp.scene || t.sub, prompt: tr.prompt || "상대의 말에 알맞게 답해요",
+    ctx: ctx, opts: opts, a: tr.ok, ko: ko, turn_ko: tr.ko || "",
+    say: ctx.length ? ctx[ctx.length - 1].de : "",
+    tip: tr.ok + (tr.ko ? " — " + tr.ko : "") + " · " + t.title,
+    wk: { t: "c", id: "ci-" + dlg.tid + "-" + 0, de: tr.ok, ko: tr.ko || "", tip: tr.prompt || "" }
+  };
+}
+
 var KIND_META = {
   meaning: { label: "① 뜻 고르기", ic: "🧠", cls: "t-meaning" },
-  block: { label: "② 단어 블록 조립", ic: "🧱", cls: "t-block" },
-  blind: { label: "③ 블라인드 리스닝", ic: "🎧", cls: "t-blind" },
-  fill: { label: "④ 문법 빈칸 채우기", ic: "✏️", cls: "t-fill" },
-  speak: { label: "⑤ 말하기 미션", ic: "🎤", cls: "t-speak" },
-  listen: { label: "⑥ 듣고 고르기", ic: "👂", cls: "t-listen" },
+  block: { label: "② 어순 배열", ic: "🧱", cls: "t-block" },
+  dialog: { label: "③ 대화 빈칸", ic: "💬", cls: "t-dialog" },
+  blind: { label: "④ 블라인드 리스닝", ic: "🎧", cls: "t-blind" },
+  fill: { label: "⑤ 문법 빈칸", ic: "✏️", cls: "t-fill" },
+  speak: { label: "⑥ 말하기 미션", ic: "🎤", cls: "t-speak" },
+  listen: { label: "⑦ 듣고 고르기", ic: "👂", cls: "t-listen" },
   artikel: { label: "⓪ 관사 고르기", ic: "🎯", cls: "t-meaning" }
 };
 
@@ -2649,9 +3132,10 @@ function buildLesson(u, li) {
   var itemPool = items.length >= 4 ? items : src.words;
   var review = li === u.lessons.length - 1;
   var plan = review
-    ? ["meaning", "block", "blind", "fill", "speak", "listen", "blind", "speak"]
-    : ["meaning", "block", "blind", "fill", "speak", "listen", "meaning"];
+    ? ["meaning", "block", "dialog", "blind", "fill", "speak", "listen", "blind", "speak"]
+    : ["meaning", "block", "dialog", "blind", "fill", "speak", "listen", "meaning"];
   var qs = [], used = {};
+  var dialogs = dialogIndex(u), di = li * 2 + 1;
   /* 단원 단어를 레슨마다 다른 구간에서 뽑아, 단원 안의 단어가 골고루 나오게 한다 */
   var wStep = Math.max(6, Math.floor((wsSrc.length || 1) / Math.max(1, u.lessons.length)));
   var wi = li * wStep, gi = li, ii = li * 3, si = li * 2;
@@ -2702,6 +3186,13 @@ function buildLesson(u, li) {
         ii++;
         q = qBlind(it1, itemPool, rnd, mode);
         if (used[q.key]) { kind = "meaning"; continue; }
+      } else if (kind === "dialog") {
+        if (!dialogs.length) { kind = "meaning"; continue; }
+        var dg = dialogs[di % dialogs.length];
+        di++;
+        var qd = qDialog(u, dg, rnd);
+        if (used[qd.key]) continue;
+        q = qd;
       } else if (kind === "fill") {
         if (!gs.length) { kind = "meaning"; continue; }
         var gu = gs[gi % gs.length];
@@ -2753,8 +3244,6 @@ function renderLearn() {
 
   html += coachCardHtml(lv);
 
-  html += specialSectionHtml();
-
   var units = unitsOfLevel(lv);
   var prog = levelProgress(lv);
   for (var ui = 0; ui < units.length; ui++) {
@@ -2797,9 +3286,18 @@ function renderLearn() {
       (cp ? "통과! 승급 완료" : (cpOpen ? "듣기+말하기 종합" :
         (g.done < g.total ? "레슨을 먼저 마쳐요" : "평균 80% 먼저"))) + "</div></div>";
     html += "</div>";
+    /* 단원 마무리: 미니 스토리 극장 + 이해도 퀴즈 */
+    if (STORY_BY_UNIT[u.id]) {
+      var stD = prof().story[u.id];
+      html += '<div class="unittools end"><button class="toolbtn" data-act="openStory" data-v="' + u.id + '">' +
+        '<span class="ti">🎬</span><span class="tb"><b>단원 마무리 · 미니 스토리</b><small>' +
+        (stD ? "이해도 " + stD.acc + "% · 다시 듣기" : "두 사람 대화 듣고 이해도 퀴즈") +
+        '</small></span><span class="tgo">›</span></button></div>';
+    }
   }
   html += '<div class="note" style="text-align:center;margin:10px 0 4px">' + L.emoji + " " + L.name + " · " +
     units.length + "개 단원 · " + prog.total + "개 레슨</div>";
+  html += specialSectionHtml();
   return html;
 }
 
@@ -2893,6 +3391,24 @@ function renderLesson() {
       '<div class="audiobar" style="justify-content:center"><button class="audio" ' + sayAttrs(q.de) +
       ' aria-label="발음 듣기">🔊</button><button class="turtle" ' + saySlowAttrs(q.de) + ">🐢 0.75x</button></div>" +
       '<div class="artbtns">' + q.opts.map(function (o, oi) { return artBtnHtml(o, oi, q); }).join("") + "</div>";
+  } else if (q.kind === "dialog") {
+    body += '<div class="qprompt">대화의 빈칸에 알맞은 말은?<small>' + esc(q.scene) + "</small></div>" +
+      '<div class="dialogbox">';
+    for (var dc = 0; dc < q.ctx.length; dc++) {
+      var cx = q.ctx[dc];
+      body += '<div class="bub ' + (cx.who === "me" ? "me" : "them") + '">' + esc(cx.de) +
+        '<span class="ko">' + esc(cx.ko) + "</span></div>";
+    }
+    body += '<div class="bub me blank' + (LS.answered ? " filled" : "") + '">' +
+      (LS.answered ? esc(q.a) : '<span class="blankhint">여기에 들어갈 말</span>') + "</div>";
+    if (q.prompt) body += '<div class="dlgcue">💭 ' + esc(q.prompt) + "</div>";
+    body += "</div>";
+    body += '<div class="opts">';
+    for (var d5 = 0; d5 < q.opts.length; d5++) body += optHtml(q.opts[d5], d5, q, true);
+    body += "</div>";
+    body += '<div class="audiobar" style="margin-top:10px"><button class="audio small" ' + sayAttrs(q.a) +
+      ' aria-label="정답 문장 듣기">🔊</button><span style="font-size:11px;font-weight:800;color:var(--muted)">정답 문장 듣기</span>' +
+      '<button class="weakbtn" data-act="weakMark">🤔 헷갈려요</button></div>';
   } else if (q.kind === "fill") {
     var sentence = q.q.split("___");
     body += '<div class="qprompt">빈칸에 알맞은 것을 고르세요<small>' + esc(q.unit.title) + " · " + esc(q.unit.sub) + "</small></div>" +
@@ -2950,8 +3466,7 @@ function renderLesson() {
   if (LS.answered) {
     var ok = LS.curOk;
     var ansText = q.kind === "speak" ? q.de : (q.kind === "artikel" ? q.a + " " + q.sg :
-      ((q.kind === "block" || (q.kind === "blind" && q.mode === "build")) ? q.display : q.a));
-    fb = '<div class="fb ' + (ok ? "ok" : "bad") + '"><b>' +
+      ((q.kind === "block" || (q.kind === "blind" && q.mode === "build")) ? q.display : q.a));    fb = '<div class="fb ' + (ok ? "ok" : "bad") + '"><b>' +
       (q.kind === "speak" ? (ok ? "말하기 통과! 🎉" : "아쉬워요 💧") : (ok ? "정답이에요! 🎉" : "아쉬워요 💧")) + "</b>" +
       (ok ? "" : '<span>정답: <span class="said">' + esc(ansText) + "</span></span>") +
       '<span>' + esc(q.tip || (q.ptip || "")) + "</span>" +
@@ -3329,6 +3844,7 @@ function coachMessage(st, g, lv) {
 }
 
 function gaugeRow(label, value, pct, tone, sub) {
+  if (sub && sub.indexOf("80") >= 0) tone = (tone ? tone + " " : "") + "avg";
   return '<div class="gate' + (tone ? " " + tone : "") + '">' +
     '<div class="gtop"><span>' + label + "</span><b>" + value + "</b></div>" +
     '<div class="gtrack"><i style="width:' + clamp(pct, 0, 100) + '%"></i></div>' +
@@ -3797,6 +4313,10 @@ var SPK = null;
 var DRILL_T = null;
 
 function renderSpeak() {
+  var seg = '<div class="seg sub">' +
+    '<button class="' + (DB.ui.speakSeg !== "story" ? "on" : "") + '" data-act="speakSeg" data-v="conv">실전 회화</button>' +
+    '<button class="' + (DB.ui.speakSeg === "story" ? "on" : "") + '" data-act="speakSeg" data-v="story">🎬 미니 스토리</button></div>';
+  if (DB.ui.speakSeg === "story") return seg + renderStoryList();
   var filt = DB.ui.speak || "all";
   var list = CONV.filter(function (t) {
     if (filt === "A1A2") return t.part === "A1A2";
@@ -3804,7 +4324,7 @@ function renderSpeak() {
     return true;
   });
   var p = prof();
-  var html = "";
+  var html = seg;
   var a = CONV.filter(function (t) { return t.part === "A1A2"; }).length;
   var b = CONV.filter(function (t) { return t.part === "B1"; }).length;
   html += '<div class="seg">' +
@@ -3820,6 +4340,7 @@ function renderSpeak() {
 
   html += '<div class="speakbanner"><div class="sbicon">🎧</div><div><b>귀 먼저, 입 바로</b>' +
     "<span>자막을 가리고 듣고 → 따라 말하고 → 3초 안에 반응하는 순서로 훈련해요</span></div></div>";
+  html += '<div class="regnote">같은 주제를 <b>기초 A1·A2</b>와 <b>현지인 B1</b> 두 버전으로 비교하며 배울 수 있어요 · 주제를 열어 상단 스위치를 바꿔요</div>';
 
   if (filt !== "B1") {
     html += '<div class="sec-title"><h2>☕ 실전 회화 A1·A2</h2><small>' + a + "개 주제</small></div>";
@@ -3836,10 +4357,11 @@ function renderSpeak() {
 }
 function topicCard(t) {
   var rp = prof().conv[t.id] || {};
+  var pairs = (PAIRS[t.id] || []).length;
   return '<button class="topic ' + (t.part === "B1" ? "b1" : "a1") + '" data-act="openTopic" data-v="' + t.id + '">' +
     (rp.rp ? '<span class="done">✅</span>' : "") +
     '<span class="em">' + t.emoji + "</span><b>" + esc(t.title) + "</b><small>" + esc(t.sub) + "</small>" +
-    '<span class="cnt">' + t.items.length + "표현</span></button>";
+    '<span class="cnt">' + t.items.length + "표현" + (pairs ? " · 2단계" : "") + "</span></button>";
 }
 
 function openTopic(id) {
@@ -3892,6 +4414,7 @@ function renderTopic() {
     esc(t.sub) + " · " + t.items.length + "표현</div></div>" +
     '<button class="subchip' + (DB.ui.subHide ? " on" : "") + '" data-act="spkSub" aria-label="자막 가리기">' +
     (DB.ui.subHide ? "🙈 자막" : "👁 자막") + "</button></div>";
+  head += convRegBarHtml(t);
   var seg = '<div class="seg modes">' +
     '<button class="' + (SPK.mode === "shadow" ? "on" : "") + '" data-act="spkMode" data-v="shadow">🎙️ 따라 말하기</button>' +
     '<button class="' + (SPK.mode === "role" ? "on" : "") + '" data-act="spkMode" data-v="role">💬 롤플레이</button>' +
@@ -3902,10 +4425,30 @@ function renderTopic() {
   if (SPK.mode === "role") autoSpeakRole(t);
 }
 
+/* 현재 스위치(단계)로 보여 줄 표현 + 반대 단계 표현 */
+function convView(t, i) {
+  var d = convDisplay(t, i);
+  var it = t.items[i] || {};
+  var alt = d.other ? { de: it.de, ko: it.ko } : (convAltOf(t.id, i) || { de: "", ko: "" });
+  return { de: d.de, ko: d.ko, tip: it.tip, other: d.other, alt: alt };
+}
+function convRegBarHtml(t) {
+  var reg = convReg(t);
+  var a1 = reg === "A1A2", b1 = reg === "B1";
+  return '<div class="regbar"><span class="rglbl">표현 단계</span>' +
+    '<div class="seg reg">' +
+    '<button class="' + (a1 ? "on" : "") + '" data-act="spkReg" data-v="A1A2">기초 A1·A2</button>' +
+    '<button class="' + (b1 ? "on" : "") + '" data-act="spkReg" data-v="B1">현지인 B1</button>' +
+    "</div></div>" +
+    '<div class="regnote small">' + (reg === t.part
+      ? "이 주제의 원래 버전이에요 · 아래에 반대 단계 표현을 함께 보여 줘요"
+      : "같은 뜻을 " + (reg === "B1" ? "더 자연스러운 B1 표현" : "더 쉬운 A1·A2 표현") + "으로 바꿔 보여 줘요") + "</div>";
+}
+
 /* ---------- 따라 말하기 (리스닝 먼저) ---------- */
 function shadowHtml(t) {
   var idx = clamp(SPK.idx, 0, t.items.length - 1);
-  var it = t.items[idx];
+  var it = convView(t, idx);
   var c = prof().conv[t.id] || {};
   var sh = c.sh || {};
   var hide = DB.ui.subHide && !SPK.subShown;
@@ -3958,16 +4501,20 @@ function shadowHtml(t) {
     '<button class="btn soft" style="flex:1" data-act="shadowPrev"' + (idx === 0 ? " disabled" : "") + ">← 이전</button>" +
     '<button class="btn" style="flex:1" data-act="shadowNext">다음 →</button></div>';
 
-  html += '<div class="sec-title"><h2>전체 표현</h2><small>' + t.items.length + "개</small></div>";
+  html += '<div class="sec-title"><h2>전체 표현</h2><small>' + t.items.length + "개 · " +
+    (convReg(t) === "B1" ? "현지인 B1" : "기초 A1·A2") + " 단계</small></div>";
   for (var i = 0; i < t.items.length; i++) {
     var x = t.items[i];
-    var nat = nativeTipFor(x.de);
+    var v = convView(t, i);
+    var nat = nativeTipFor(v.de);
     html += '<div class="itemrow" style="' + (i === idx ? "border-color:var(--mint)" : "") + '">' +
-      '<div class="de">' + esc(x.de) + "</div><div class=\"ko\">" + esc(x.ko) + "</div>" +
+      '<div class="de">' + esc(v.de) + "</div><div class=\"ko\">" + esc(v.ko) + "</div>" +
       '<span class="tip">' + esc(x.tip) + "</span>" +
       (nat && nat.fast ? '<span class="tip nat">🗣️ ' + esc(nat.fast) + "</span>" : "") +
-      '<div class="acts"><button class="audio small" ' + sayAttrs(spokenForm(x.de)) + ' aria-label="듣기">🔊</button>' +
-      '<button class="audio small" ' + saySlowAttrs(spokenForm(x.de)) + ' aria-label="천천히">🐢</button>' +
+      (v.alt && v.alt.de ? '<div class="altline"><span class="altag">' + (v.other ? "원래 " + (t.part === "B1" ? "B1" : "A1·A2") : "↔ " + (t.part === "B1" ? "A1·A2" : "B1")) +
+        '</span>' + esc(v.alt.de) + '</div>' : "") +
+      '<div class="acts"><button class="audio small" ' + sayAttrs(spokenForm(v.de)) + ' aria-label="듣기">🔊</button>' +
+      '<button class="audio small" ' + saySlowAttrs(spokenForm(v.de)) + ' aria-label="천천히">🐢</button>' +
       '<button class="btn soft" style="padding:6px 10px;font-size:11.5px;border-radius:11px" data-act="gotoItem" data-v="' + i + '">' +
       (sh[i] ? "✓ 연습함" : "연습") + "</button></div></div>";
   }
@@ -3976,7 +4523,7 @@ function shadowHtml(t) {
 
 /* 문장 조립 연습 (폴백) */
 function startPractice() {
-  var t = CONV_BY_ID[SPK.tid], it = t.items[SPK.idx];
+  var t = CONV_BY_ID[SPK.tid], it = convView(t, SPK.idx);
   var toks = wordsOf(spokenForm(it.de));
   var rnd = rng(hash(it.de));
   SPK.practice = { tokens: toks, pool: shuffled(toks, rnd), built: [], ok: null };
@@ -4024,7 +4571,7 @@ function micStart() {
       try { heard = ev.results[0][0].transcript || ""; } catch (e) {}
       if (!SPK) return;
       SPK.heard = heard;
-      var t = CONV_BY_ID[SPK.tid], it = t.items[SPK.idx];
+      var t = CONV_BY_ID[SPK.tid], it = convView(t, SPK.idx);
       SPK.score = similarity(spokenForm(it.de), heard);
       SPK.rec = null;
       topicMarkShadow(SPK.tid, SPK.idx, SPK.score >= 55);
@@ -4075,13 +4622,13 @@ function similarity(target, heard) {
 function drillList(t) {
   var out = [], seen = {};
   for (var i = 0; i < t.items.length; i++) {
-    var it = t.items[i];
+    var it = convView(t, i);
     if (String(it.de).indexOf(" / ") >= 0 || String(it.ko).indexOf(" / ") >= 0) continue;
     if (wordsOf(spokenForm(it.de)).length < 2) continue;
     var k = norm(it.ko);
     if (seen[k]) continue;
     seen[k] = 1;
-    out.push({ ko: it.ko, de: it.de, tip: it.tip });
+    out.push({ ko: it.ko, de: it.de, tip: t.items[i].tip });
   }
   var turns = t.rp.turns || [];
   for (var j = 0; j < turns.length; j++) {
@@ -4094,7 +4641,10 @@ function drillList(t) {
   }
   if (out.length < 3) {
     out = [];
-    for (var n = 0; n < t.items.length; n++) out.push({ ko: t.items[n].ko, de: spokenForm(t.items[n].de), tip: t.items[n].tip });
+    for (var n = 0; n < t.items.length; n++) {
+      var v = convView(t, n);
+      out.push({ ko: v.ko, de: spokenForm(v.de), tip: t.items[n].tip });
+    }
   }
   /* 짧은 문장부터: 3초 안에 반응하는 감각을 먼저 익힌다 */
   out.sort(function (a, b) { return a.ko.length - b.ko.length; });
@@ -4364,6 +4914,254 @@ function roleRestart() {
 
 "use strict";
 /* ============================================================
+   🎬 미니 스토리 극장 · 두 화자의 짧은 오디오 이야기 + 이해도 퀴즈
+   ============================================================ */
+
+var STORY_S = null;
+var STORY_PITCH = { A: 1.06, B: 0.94 };
+
+function storyOf(id) { return STORY_BY_UNIT[id] || null; }
+function storyResult(id) { return (prof().story || {})[id] || null; }
+function unitTitleOf(id) { var u = UNIT_BY_ID[id]; return u ? u.title : ""; }
+function unitLevelOf(id) { var u = UNIT_BY_ID[id]; return u ? u.lv : ""; }
+
+function renderStoryList() {
+  var html = "";
+  var done = 0;
+  for (var i = 0; i < STORY.length; i++) if (storyResult(STORY[i].id)) done++;
+  html += '<div class="card storyhero"><div class="shl"><span class="shic">🎬</span><div>' +
+    '<b>미니 스토리 극장</b><small>단원에서 배운 표현이 두 사람의 대화로 이어져요 · 듣고 나서 이해도 퀴즈</small></div></div>' +
+    '<div class="phstats"><div><b>' + STORY.length + '</b><small>스토리</small></div>' +
+    '<div><b>' + STORY.reduce(function (n, s) { return n + s.lines.length; }, 0) + '</b><small>대사</small></div>' +
+    '<div><b>' + done + '</b><small>들은 스토리</small></div></div></div>';
+
+  var lvs = ["A1", "A2", "B1"];
+  for (var l = 0; l < lvs.length; l++) {
+    var lv = lvs[l];
+    var list = STORY.filter(function (s) { return unitLevelOf(s.id) === lv; });
+    if (!list.length) continue;
+    html += '<div class="sec-title"><h2>' + LEVELS[lv].emoji + " " + LEVELS[lv].name + " 스토리</h2><small>" + list.length + "편</small></div>";
+    html += '<div class="storylist">';
+    for (var j = 0; j < list.length; j++) {
+      var s = list[j], r = storyResult(s.id);
+      html += '<button class="storycard" data-act="openStory" data-v="' + s.id + '">' +
+        '<span class="sci">🎬</span><span class="scb"><b>' + esc(s.title) + "</b><small>" +
+        esc(unitTitleOf(s.id)) + " · " + esc(s.sub) + "</small><span class=\"scm\">" + s.lines.length + "대사 · 이해도 " +
+        (r ? r.acc + "%" : "퀴즈 3문항") + "</span></span>" + (r ? '<span class="scok">✓</span>' : '<span class="scgo">▶</span>') +
+        "</button>";
+    }
+    html += "</div>";
+  }
+  html += '<div class="note" style="text-align:center;margin:14px 0 0">스토리는 단원 마무리에 들어 있어요 · 코스 탭 단원 배너에서도 바로 열 수 있어요</div>';
+  return html;
+}
+
+function openStory(id) {
+  var s = storyOf(id);
+  if (!s) return;
+  speakStop();
+  STORY_S = { id: id, mode: "listen", idx: -1, playing: false, qi: 0, answered: false, sel: -1, correct: 0, done: false };
+  renderStory();
+}
+
+function closeStory() {
+  speakStop();
+  STORY_S = null;
+  $("overlay").innerHTML = "";
+  renderAll();
+}
+
+function storyHead() {
+  var s = storyOf(STORY_S.id);
+  var r = storyResult(s.id);
+  return '<div class="shead"><button class="close" data-act="closeStory" aria-label="닫기">←</button>' +
+    '<div style="flex:1;min-width:0"><div class="sht">🎬 ' + esc(s.title) + "</div>" +
+    '<div class="shs">' + esc(unitTitleOf(s.id)) + " · " + esc(s.sub) +
+    (r ? " · 이해도 " + r.acc + "%" : "") + "</div></div></div>";
+}
+
+function renderStory() {
+  if (!STORY_S) { $("overlay").innerHTML = ""; return; }
+  var s = storyOf(STORY_S.id);
+  if (STORY_S.mode === "quiz") { renderStoryQuiz(); return; }
+  var html = '<div class="sheet">' + storyHead() + '<div class="sbody">';
+  html += '<div class="storyctl"><button class="btn ' + (STORY_S.playing ? "soft" : "") + '" data-act="storyPlay">' +
+    (STORY_S.playing ? "■ 멈추기" : "▶ 전체 듣기") + '</button>' +
+    '<button class="btn soft" data-act="storyQuiz">📝 이해도 퀴즈</button></div>';
+  html += '<div class="storymeta">A · B 두 사람의 대화예요 · 화자마다 목소리 높낮이가 조금 달라요</div>';
+  html += '<div class="storylines">';
+  for (var i = 0; i < s.lines.length; i++) {
+    var ln = s.lines[i];
+    var on = STORY_S.idx === i ? " on" : "";
+    html += '<div class="sline ' + (ln[0] === "A" ? "a" : "b") + on + '" id="sline-' + i + '">' +
+      '<span class="who">' + ln[0] + "</span>" +
+      '<div class="stx"><b>' + esc(ln[1]) + "</b><small>" + esc(ln[2]) + "</small></div>" +
+      '<button class="audio small" data-act="storyLine" data-v="' + i + '" aria-label="이 줄 듣기">🔊</button></div>';
+  }
+  html += "</div>";
+  html += '<div class="note" style="text-align:center;margin-top:12px">다 들은 뒤 <b>이해도 퀴즈</b>로 내용을 확인해요 (3문항 · 즉시 채점)</div>';
+  html += "</div></div>";
+  $("overlay").innerHTML = html;
+}
+
+function storyMark(i) {
+  var box = $("overlay");
+  if (!box) return;
+  var els = box.querySelectorAll(".sline");
+  for (var k = 0; k < els.length; k++) {
+    if (k === i) { els[k].classList.add("on"); try { els[k].scrollIntoView({ block: "nearest" }); } catch (e) {} }
+    else els[k].classList.remove("on");
+  }
+}
+
+function storyPlay() {
+  if (!STORY_S) return;
+  if (STORY_S.playing) { storyStop(); return; }
+  var s = storyOf(STORY_S.id);
+  var lines = s.lines.map(function (l) { return { text: l[1], pitch: STORY_PITCH[l[0]] || 1 }; });
+  STORY_S.playing = true;
+  renderStory();
+  speakLines(lines, {
+    rate: DB.ui.rate || SPEED_NORMAL, gap: 320,
+    onStep: function (i) { if (STORY_S) storyMark(i); },
+    onDone: function () { if (STORY_S) { STORY_S.playing = false; STORY_S.idx = -1; renderStory(); } }
+  });
+}
+
+function storyStop() {
+  if (!STORY_S) return;
+  speakStop();
+  STORY_S.playing = false;
+  STORY_S.idx = -1;
+  renderStory();
+}
+
+function storyLine(i) {
+  if (!STORY_S) return;
+  var s = storyOf(STORY_S.id);
+  var ln = s.lines[Number(i)];
+  if (!ln) return;
+  speakStop();
+  if (STORY_S.playing) { STORY_S.playing = false; renderStory(); }
+  storyMark(Number(i));
+  speak(ln[1], DB.ui.rate || SPEED_NORMAL, null, STORY_PITCH[ln[0]] || 1);
+}
+
+function storyQuiz() {
+  if (!STORY_S) return;
+  speakStop();
+  STORY_S.mode = "quiz";
+  STORY_S.qi = 0; STORY_S.answered = false; STORY_S.sel = -1; STORY_S.correct = 0; STORY_S.done = false;
+  renderStoryQuiz();
+}
+
+function renderStoryQuiz() {
+  var s = storyOf(STORY_S.id);
+  var total = s.q.length;
+  if (STORY_S.done) {
+    var acc = Math.round(STORY_S.correct / total * 100);
+    var prev = storyResult(s.id);
+    $("overlay").innerHTML = '<div class="sheet">' + storyHead() + '<div class="sbody"><div class="done-card">' +
+      '<div class="big">' + (acc === 100 ? "🎧" : "🎬") + "</div><h2>스토리 완주!</h2>" +
+      "<p>" + esc(s.title) + "</p>" +
+      '<div class="rewardrow"><div class="reward">' + STORY_S.correct + "/" + total + "<small>이해 문항</small></div>" +
+      '<div class="reward">' + acc + "%<small>이해도</small></div>" +
+      '<div class="reward">+' + (10 + STORY_S.correct * 3) + "XP<small>획득</small></div></div>" +
+      '<div class="note" style="text-align:left;margin-bottom:12px">' + esc(s.lines[0][2]) + " … " + esc(s.lines[s.lines.length - 1][2]) + "</div>" +
+      '<button class="btn block" data-act="storyAgain" style="margin-bottom:8px">다시 듣기</button>' +
+      '<button class="btn soft block" data-act="closeStory">닫기</button></div></div></div>';
+    return;
+  }
+  var q = s.q[STORY_S.qi];
+  var pct = Math.round(STORY_S.qi / total * 100);
+  var html = '<div class="shead"><button class="close" data-act="closeStory" aria-label="닫기">←</button>' +
+    '<div class="pbar"><i style="width:' + pct + '%"></i></div>' +
+    '<div class="shearts" style="color:var(--muted);min-width:40px">' + (STORY_S.qi + 1) + "/" + total + "</div></div>";
+  html += '<div class="sbody"><div class="qcard"><span class="qkind t-dialog">📝 이해도 확인</span>' +
+    '<div class="qprompt" style="font-size:16.5px">' + esc(q.q) + "</div>" +
+    '<div class="opts">';
+  for (var i = 0; i < q.o.length; i++) {
+    var cls = "opt";
+    if (STORY_S.answered) {
+      if (i === q.a) cls += " ok";
+      else if (i === STORY_S.sel) cls += " bad";
+    }
+    html += '<button class="' + cls + '" data-act="storyAns" data-v="' + i + '"' + (STORY_S.answered ? " disabled" : "") + ">" +
+      '<span class="k">' + "ABCD".charAt(i) + "</span><span>" + esc(q.o[i]) + "</span></button>";
+  }
+  html += "</div>";
+  if (STORY_S.answered) {
+    var ok = STORY_S.sel === q.a;
+    html += '<div class="fb ' + (ok ? "ok" : "bad") + '" style="margin-top:12px"><b>' + (ok ? "맞았어요! ✨" : "아쉬워요") + "</b>" +
+      (ok ? "" : "<span>정답: " + esc(q.o[q.a]) + "</span>") + "</div>";
+    html += '<button class="btn soft block" style="margin-top:6px" data-act="storyReplay">🔊 대화 다시 듣기</button>';
+  }
+  html += '<button class="btn soft block" style="margin-top:12px" data-act="storyBack">← 스토리로 돌아가기</button>';
+  html += "</div></div>";
+  $("overlay").innerHTML = '<div class="sheet">' + html + '<div class="lessonfoot">' +
+    (STORY_S.answered ? '<button class="btn block" data-act="storyNext">' + (STORY_S.qi === total - 1 ? "결과 보기 →" : "다음 →") + "</button>" : "") +
+    "</div></div>";
+}
+
+function storyAns(i) {
+  if (!STORY_S || STORY_S.answered) return;
+  var s = storyOf(STORY_S.id), q = s.q[STORY_S.qi];
+  STORY_S.sel = Number(i);
+  STORY_S.answered = true;
+  if (Number(i) === q.a) { STORY_S.correct++; confetti(8); }
+  renderStoryQuiz();
+}
+
+function storyNext() {
+  if (!STORY_S) return;
+  var s = storyOf(STORY_S.id);
+  STORY_S.qi++;
+  STORY_S.answered = false;
+  STORY_S.sel = -1;
+  if (STORY_S.qi >= s.q.length) {
+    STORY_S.done = true;
+    var acc = Math.round(STORY_S.correct / s.q.length * 100);
+    var p = prof();
+    p.story = p.story || {};
+    var old = p.story[s.id] || {};
+    p.story[s.id] = { done: 1, acc: Math.max(old.acc || 0, acc), ts: Date.now() };
+    p.xp = (p.xp || 0) + 10 + STORY_S.correct * 3;
+    saveDB(); renderHeader(); touchDay();
+    confetti(acc === 100 ? 34 : 18);
+  }
+  renderStoryQuiz();
+}
+
+function storyBack() {
+  if (!STORY_S) return;
+  STORY_S.mode = "listen";
+  STORY_S.answered = false;
+  renderStory();
+}
+
+function storyAgain() {
+  if (!STORY_S) return;
+  STORY_S.mode = "listen";
+  STORY_S.idx = -1;
+  STORY_S.playing = false;
+  STORY_S.qi = 0;
+  STORY_S.correct = 0;
+  STORY_S.answered = false;
+  STORY_S.done = false;
+  renderStory();
+  setTimeout(function () { if (STORY_S && STORY_S.mode === "listen") storyPlay(); }, 260);
+}
+
+function storyReplay() {
+  if (!STORY_S) return;
+  var s = storyOf(STORY_S.id);
+  var lines = s.lines.map(function (l) { return { text: l[1], pitch: STORY_PITCH[l[0]] || 1 }; });
+  speakLines(lines, { rate: DB.ui.rate || SPEED_NORMAL, gap: 300 });
+}
+
+
+"use strict";
+/* ============================================================
    단어장 탭 · 3,375 단어 (SODA 보카랩 A1·A2·B1 + SODA Kinder)
    ============================================================ */
 
@@ -4592,6 +5390,326 @@ function cardMark(st) {
   FC.i++;
   FC.flip = false;
   if (FC.i >= FC.queue.length) renderCardsDone(); else renderCards();
+}
+
+
+"use strict";
+/* ============================================================
+   💬 핵심 패턴 덩어리 (Phrasentrainer)
+   Ich hätte gern ~, Könnten Sie ~? 같은 통문장 덩어리를
+   뜻 고르기 · 패턴 고르기 · 어순 배열로 굳힌다.
+   ============================================================ */
+
+var PAT_CATS = (function () {
+  var seen = {}, out = [];
+  for (var i = 0; i < PATTERNS.length; i++) {
+    var c = PATTERNS[i].cat;
+    if (!seen[c]) { seen[c] = 1; out.push({ k: c, name: PATTERNS[i].catname || c, n: 0 }); }
+  }
+  for (var j = 0; j < out.length; j++) {
+    for (var k = 0; k < PATTERNS.length; k++) if (PATTERNS[k].cat === out[j].k) out[j].n++;
+  }
+  return out;
+})();
+
+function patLevel(id) { return PAT_BY_ID[id] || null; }
+function patDoneCount() {
+  var p = prof().pat || {}, n = 0;
+  for (var k in p) if (PAT_BY_ID[k] && p[k] > 0) n++;
+  return n;
+}
+function patMark(mastered) {
+  var p = prof(), id = mastered;
+  p.pat = p.pat || {};
+  p.pat[id] = Math.max(p.pat[id] || 0, 1);
+  saveDB();
+}
+function patListOf(cat) {
+  if (!cat || cat === "all") return PATTERNS;
+  return PATTERNS.filter(function (p) { return p.cat === cat; });
+}
+
+function renderPatterns() {
+  var cat = DB.ui.patCat || "all";
+  var done = patDoneCount();
+  var total = PATTERNS.length;
+  var exTotal = PATTERNS.reduce(function (n, p) { return n + p.ex.length; }, 0);
+  var html = "";
+  html += '<div class="card pathero"><div class="phl"><span class="phic">💬</span><div>' +
+    '<b>핵심 패턴 덩어리</b><small>단어가 아니라 통문장으로 외우면 입에서 바로 나와요</small></div></div>' +
+    '<div class="phstats"><div><b>' + total + '</b><small>패턴</small></div>' +
+    '<div><b>' + exTotal + '</b><small>예문</small></div>' +
+    '<div><b>' + done + '</b><small>익힌 패턴</small></div></div>' +
+    '<div class="phbar"><i style="width:' + Math.round(done / total * 100) + '%"></i></div>' +
+    '<button class="btn block" data-act="patDrill" data-v="today">▶ 오늘의 패턴 6개 훈련</button></div>';
+
+  html += '<div class="chiprow wrap">' +
+    '<button class="chip ' + (cat === "all" ? "on" : "") + '" data-act="patCat" data-v="all">전체 ' + total + "</button>" +
+    PAT_CATS.map(function (c) {
+      return '<button class="chip ' + (cat === c.k ? "on" : "") + '" data-act="patCat" data-v="' + c.k + '">' +
+        esc(c.name) + " " + c.n + "</button>";
+    }).join("") + "</div>";
+
+  var list = patListOf(cat);
+  html += '<div class="patlist">';
+  for (var i = 0; i < list.length; i++) {
+    var p = list[i];
+    var got = (prof().pat || {})[p.id];
+    html += '<div class="patcard' + (got ? " got" : "") + '">' +
+      '<div class="ptop"><span class="ptag">' + esc(p.catname || p.cat) + "</span>" +
+      (got ? '<span class="pgot">✓ 익힘</span>' : "") + "</div>" +
+      '<div class="ptpl">' + esc(p.tpl) + "</div>" +
+      '<div class="pko">' + esc(p.ko) + "</div>" +
+      (p.tip ? '<div class="ptip">' + esc(p.tip) + "</div>" : "") +
+      '<div class="pex">';
+    for (var e = 0; e < p.ex.length; e++) {
+      html += '<div class="exrow"><button class="audio small" ' + sayAttrs(p.ex[e][0]) + ' aria-label="예문 듣기">🔊</button>' +
+        '<span><b>' + esc(p.ex[e][0]) + "</b><small>" + esc(p.ex[e][1]) + "</small></span></div>";
+    }
+    html += "</div>" +
+      '<button class="btn soft block pdrill" data-act="patDrill" data-v="' + p.id + '">이 패턴 훈련 (3문제)</button>' +
+      "</div>";
+  }
+  html += "</div>";
+  html += '<div class="note" style="text-align:center;margin:14px 0 0">패턴은 회화·레슨에서 만난 표현과 이어져요. 하루 6개씩 3주면 130개가 내 것이 돼요.</div>';
+  return html;
+}
+
+/* ---------------- 패턴 훈련 엔진 ---------------- */
+var PAT = null;
+
+function patOthers(p, n, rnd) {
+  var same = [], other = [];
+  for (var i = 0; i < PATTERNS.length; i++) {
+    if (PATTERNS[i].id === p.id) continue;
+    if (PATTERNS[i].cat === p.cat) same.push(PATTERNS[i]); else other.push(PATTERNS[i]);
+  }
+  var pickS = sample(same, Math.min(same.length, n), rnd);
+  var out = pickS.slice();
+  if (out.length < n) out = out.concat(sample(other, n - out.length, rnd));
+  return out;
+}
+
+function patQuestions(p, rnd) {
+  var qs = [];
+  var others = patOthers(p, 3, rnd);
+  qs.push({
+    kind: "mean", pid: p.id, tpl: p.tpl, opts: shuffled([p.ko].concat(others.map(function (o) { return o.ko; })), rnd),
+    a: p.ko, tip: p.tip, ex: p.ex[0][0]
+  });
+  qs.push({
+    kind: "pick", pid: p.id, ko: p.ko, opts: shuffled([p.tpl].concat(others.map(function (o) { return o.tpl; })), rnd),
+    a: p.tpl, tip: p.tip, ex: p.ex[0][0]
+  });
+  var ex = p.ex[1] || p.ex[0];
+  var toks = wordsOf(ex[0]);
+  var extra = [], seen = {};
+  for (var t = 0; t < toks.length; t++) seen[norm(toks[t])] = 1;
+  for (var o = 0; o < others.length && extra.length < 2; o++) {
+    var w = wordsOf(others[o].ex[0][0]);
+    for (var k = 0; k < w.length && extra.length < 2; k++) {
+      if (!seen[norm(w[k])] && w[k].length > 2) { seen[norm(w[k])] = 1; extra.push(w[k]); }
+    }
+  }
+  qs.push({
+    kind: "build", pid: p.id, display: ex[0], target: toks.join(" "), ko: ex[1],
+    pool: shuffled(toks.concat(extra), rnd), tip: p.tip
+  });
+  return qs;
+}
+
+function startPatDrill(v) {
+  var rnd = rng(hash(dayKey() + "|pat|" + v + "|" + (prof().xp || 0)));
+  var picks = [];
+  if (v === "today" || v === "all") {
+    var list = shuffled(PATTERNS, rnd);
+    var weak = [];
+    for (var i = 0; i < list.length; i++) if (!(prof().pat || {})[list[i].id]) weak.push(list[i]);
+    picks = (weak.length >= 6 ? weak : list).slice(0, 6);
+  } else {
+    var p0 = PAT_BY_ID[v];
+    if (!p0) return;
+    picks = [p0];
+  }
+  var qs = [];
+  for (var j = 0; j < picks.length; j++) qs = qs.concat(patQuestions(picks[j], rnd));
+  PAT = { qs: qs, i: 0, answered: false, sel: -1, built: [], correct: 0, wrong: 0, done: false, id: v, picks: picks };
+  renderPat();
+}
+
+function patClose() {
+  PAT = null;
+  $("overlay").innerHTML = "";
+  renderAll();
+}
+
+function patHeader() {
+  var total = PAT.qs.length;
+  var pct = PAT.done ? 100 : Math.round(PAT.i / total * 100);
+  return '<div class="shead"><button class="close" data-act="patClose" aria-label="닫기">✕</button>' +
+    '<div class="pbar"><i style="width:' + pct + '%"></i></div>' +
+    '<div class="shearts" style="color:var(--muted);min-width:44px">' + (PAT.done ? total : PAT.i + 1) + "/" + total + "</div></div>";
+}
+
+function patStrip(q) {
+  var h = '<div class="answerstrip' + (PAT.built.length ? " filled" : "") + '">';
+  for (var i = 0; i < PAT.built.length; i++) {
+    h += '<button class="wchip instrip" data-act="patDel" data-v="' + i + '">' + esc(PAT.built[i]) + "</button>";
+  }
+  if (!PAT.built.length) h += '<span class="stripempty">단어를 눌러 문장을 완성해요</span>';
+  return h + "</div>";
+}
+function patPool(q) {
+  var h = '<div class="pool">';
+  for (var t = 0; t < q.pool.length; t++) {
+    var used = 0, avail = 0;
+    for (var z = 0; z < PAT.built.length; z++) if (PAT.built[z] === q.pool[t]) used++;
+    for (var z2 = 0; z2 < q.pool.length; z2++) if (q.pool[z2] === q.pool[t]) avail++;
+    h += '<button class="wchip' + (used >= avail && used ? " used" : "") + '" data-act="patWord" data-v="' + t + '">' +
+      esc(q.pool[t]) + "</button>";
+  }
+  return h + "</div>";
+}
+
+function renderPat() {
+  if (!PAT) { $("overlay").innerHTML = ""; return; }
+  var total = PAT.qs.length;
+  if (PAT.done) {
+    var pct = total ? Math.round(PAT.correct / total * 100) : 0;
+    var names = PAT.picks.map(function (p) { return esc(p.tpl); }).join("<br>");
+    $("overlay").innerHTML = '<div class="sheet">' + patHeader() + '<div class="sbody"><div class="done-card">' +
+      '<div class="big">' + (pct >= 80 ? "💬" : "🌱") + "</div><h2>패턴 훈련 완료</h2>" +
+      "<p>" + PAT.picks.length + "개 패턴 · " + total + "문제</p>" +
+      '<div class="rewardrow"><div class="reward">' + PAT.correct + "/" + total + "<small>정답</small></div>" +
+      '<div class="reward">' + pct + "%<small>정확도</small></div>" +
+      '<div class="reward">' + patDoneCount() + "/" + PATTERNS.length + "<small>익힌 패턴</small></div></div>" +
+      '<div class="patsummary">' + names + "</div>" +
+      '<button class="btn block" data-act="patAgain" style="margin:8px 0">한 번 더</button>' +
+      '<button class="btn soft block" data-act="patClose">패턴 목록으로</button></div></div></div>';
+    return;
+  }
+  var q = PAT.qs[PAT.i];
+  var meta = q.kind === "mean" ? { label: "① 패턴 뜻", ic: "🧠" } :
+    (q.kind === "pick" ? { label: "② 상황에 맞는 패턴", ic: "🎯" } : { label: "③ 어순 배열", ic: "🧱" });
+  var body = '<div class="qcard"><span class="qkind t-dialog">' + meta.ic + " " + meta.label + "</span>";
+  if (q.kind === "mean") {
+    body += '<div class="qprompt">이 패턴의 뜻은?<small>통째로 익혀 두면 바로 말이 나와요</small></div>' +
+      '<div class="patbig">' + esc(q.tpl) + "</div>" +
+      '<div class="audiobar"><button class="audio" ' + sayAttrs(q.ex) + ' aria-label="예문 듣기">🔊</button></div>' +
+      '<div class="opts">';
+    for (var i = 0; i < q.opts.length; i++) body += patOptHtml(q.opts[i], i, q.a);
+    body += "</div>";
+  } else if (q.kind === "pick") {
+    body += '<div class="qprompt">이 상황에 알맞은 패턴은?<small>' + esc(q.ko) + "</small></div>" +
+      '<div class="opts">';
+    for (var j = 0; j < q.opts.length; j++) body += patOptHtml(q.opts[j], j, q.a, true);
+    body += "</div>";
+  } else {
+    body += '<div class="qprompt">단어를 순서대로 눌러 문장을 만들어요<small>' + esc(q.ko) + "</small></div>" +
+      '<div class="audiobar"><button class="audio" ' + sayAttrs(q.display) + ' aria-label="문장 듣기">🔊</button>' +
+      '<button class="turtle" ' + saySlowAttrs(q.display) + '>🐢 0.75x</button></div>';
+    body += patStrip(q);
+    body += patPool(q);
+  }
+  body += "</div>";
+  var fb = "";
+  if (PAT.answered) {
+    var ok = PAT.ok;
+    var right = q.kind === "build" ? q.display : q.a;
+    fb = '<div class="fb ' + (ok ? "ok" : "bad") + '"><b>' + (ok ? "정답이에요! 🎉" : "아쉬워요") + "</b>" +
+      (ok ? "" : '<span>정답: <span class="said">' + esc(right) + "</span></span>") +
+      (q.tip ? "<span>" + esc(q.tip) + "</span>" : "") + "</div>";
+  }
+  var foot;
+  if (PAT.answered) {
+    foot = '<button class="btn block" data-act="patNext">' + (PAT.i === total - 1 ? "결과 보기 →" : "계속 →") + "</button>";
+  } else if (q.kind === "build") {
+    foot = '<div style="display:flex;gap:8px"><button class="btn soft" data-act="patReset">초기화</button>' +
+      '<button class="btn block" style="flex:2" data-act="patCheck">확인</button></div>';
+  } else {
+    foot = '<div class="note" style="text-align:center;margin:0">알맞은 것을 고르면 바로 채점돼요</div>';
+  }
+  $("overlay").innerHTML = '<div class="sheet">' + patHeader() + '<div class="sbody lesson">' + body +
+    "</div><div class=\"lessonfoot\">" + fb + foot + "</div></div>";
+}
+
+function patOptHtml(text, idx, ans, german) {
+  var cls = "opt";
+  if (PAT.answered) {
+    if (text === ans) cls += " ok";
+    else if (idx === PAT.sel) cls += " bad";
+  }
+  return '<button class="' + cls + '" data-act="patAns" data-v="' + idx + '"' + (PAT.answered ? " disabled" : "") + ">" +
+    '<span class="k">' + "ABCD".charAt(idx) + "</span>" +
+    '<span class="' + (german ? "de" : "") + '">' + esc(text) + "</span></button>";
+}
+
+function patAnswer(idx) {
+  if (!PAT || PAT.answered) return;
+  var q = PAT.qs[PAT.i], val = q.opts[Number(idx)];
+  PAT.sel = Number(idx);
+  PAT.ok = val === q.a;
+  PAT.answered = true;
+  if (PAT.ok) {
+    PAT.correct++;
+    var p = prof();
+    p.xp = (p.xp || 0) + 8;
+    patMark(q.pid);
+    saveDB(); renderHeader();
+  } else {
+    PAT.wrong++;
+    weakAdd("pat", q.pid, q.kind === "build" ? q.display : q.tpl, q.a, q.tip || "");
+  }
+  renderPat();
+}
+function patWord(i) {
+  if (!PAT || PAT.answered) return;
+  var q = PAT.qs[PAT.i];
+  PAT.built.push(q.pool[Number(i)]);
+  renderPat();
+}
+function patDel(i) {
+  if (!PAT || PAT.answered) return;
+  PAT.built.splice(Number(i), 1);
+  renderPat();
+}
+function patReset() {
+  if (!PAT || PAT.answered) return;
+  PAT.built = [];
+  renderPat();
+}
+function patCheck() {
+  if (!PAT || PAT.answered) return;
+  var q = PAT.qs[PAT.i];
+  if (!PAT.built.length) { toast("단어를 먼저 골라 주세요"); return; }
+  PAT.ok = norm(PAT.built.join(" ")) === norm(q.target);
+  PAT.answered = true;
+  PAT.sel = -1;
+  if (PAT.ok) {
+    PAT.correct++;
+    var p = prof();
+    p.xp = (p.xp || 0) + 8;
+    patMark(q.pid);
+    saveDB(); renderHeader();
+  } else {
+    PAT.wrong++;
+  }
+  renderPat();
+}
+function patNext() {
+  if (!PAT) return;
+  PAT.i++;
+  PAT.answered = false; PAT.sel = -1; PAT.built = []; PAT.ok = null;
+  if (PAT.i >= PAT.qs.length) {
+    PAT.done = true;
+    touchDay();
+    confetti(PAT.wrong === 0 ? 30 : 16);
+  }
+  renderPat();
+}
+function patAgain() {
+  if (!PAT) return;
+  startPatDrill(PAT.id);
 }
 
 
@@ -5854,6 +6972,66 @@ function showSpDialog(id) {
 
 "use strict";
 /* ============================================================
+   🔊 독일어 발음·철자 기초 규칙 1페이지 가이드
+   규칙을 표로 보고, 예시 단어를 눌러 바로 소리로 확인한다.
+   ============================================================ */
+
+var PRON_TAGS = (function () {
+  var seen = {}, out = [];
+  for (var i = 0; i < PRON.length; i++) {
+    if (!seen[PRON[i].tag]) { seen[PRON[i].tag] = 1; out.push(PRON[i].tag); }
+  }
+  return out;
+})();
+
+function renderPron() {
+  var tag = DB.ui.pronTag || "all";
+  var list = PRON.filter(function (r) { return tag === "all" || r.tag === tag; });
+  var html = "";
+  html += '<div class="card pronhero"><div class="shl"><span class="phic">🔊</span><div>' +
+    '<b>발음·철자 기초 규칙</b><small>철자와 소리가 다른 곳만 모았어요 · 예시 단어를 누르면 바로 들려요</small></div></div>' +
+    '<div class="phstats"><div><b>' + PRON.length + '</b><small>규칙</small></div>' +
+    '<div><b>' + PRON.reduce(function (n, r) { return n + r.ex.length; }, 0) + '</b><small>예시 단어</small></div></div></div>';
+
+  html += '<div class="chiprow wrap">' +
+    '<button class="chip ' + (tag === "all" ? "on" : "") + '" data-act="pronTag" data-v="all">전체</button>' +
+    PRON_TAGS.map(function (t) {
+      return '<button class="chip ' + (tag === t ? "on" : "") + '" data-act="pronTag" data-v="' + esc(t) + '">' + esc(t) + "</button>";
+    }).join("") + "</div>";
+
+  /* 한 페이지 요약표: 규칙 · 소리 · 바로 듣는 예시 */
+  html += '<div class="card prontable"><div class="pthead"><span>규칙</span><span>예시 (눌러서 듣기)</span></div>';
+  for (var r0 = 0; r0 < PRON.length; r0++) {
+    var rr = PRON[r0];
+    html += '<div class="ptrow"><div class="ptr-rule"><b>' + esc(rr.head) + '</b><small>' + esc(rr.tag) + "</small></div>" +
+      '<div class="ptr-ex">' + rr.ex.slice(0, 3).map(function (e) {
+        return '<button class="ptchip" ' + sayAttrs(e[0]) + ' aria-label="' + esc(e[0]) + ' 듣기">' + esc(e[0]) + "</button>";
+      }).join("") + "</div></div>";
+  }
+  html += "</div>";
+
+  html += '<div class="sec-title"><h2>규칙별 자세히</h2><small>' + list.length + "개</small></div>";
+  html += '<div class="pronlist">';
+  for (var i = 0; i < list.length; i++) {
+    var r = list[i];
+    html += '<div class="proncard">' +
+      '<div class="prtop"><span class="prtag">' + esc(r.tag) + "</span><b>" + esc(r.head) + "</b></div>" +
+      '<div class="prdesc">' + esc(r.desc) + "</div>" +
+      '<div class="prex">';
+    for (var e = 0; e < r.ex.length; e++) {
+      html += '<button class="pchip" ' + sayAttrs(r.ex[e][0]) + ' aria-label="' + esc(r.ex[e][0]) + ' 듣기">' +
+        '<b>' + esc(r.ex[e][0]) + "</b><small>" + esc(r.ex[e][1]) + "</small></button>";
+    }
+    html += "</div></div>";
+  }
+  html += "</div>";
+  html += '<div class="note" style="text-align:center;margin:14px 0 0">표기와 실제 소리가 가장 많이 갈리는 순서로 정리했어요 · 하루 3개씩 소리 내어 읽어 보세요</div>';
+  return html;
+}
+
+
+"use strict";
+/* ============================================================
    공용 UI · 헤더 · 탭 · 모달 · 라우팅 · 이벤트
    ============================================================ */
 
@@ -5877,15 +7055,13 @@ function renderHeader() {
 
 function renderNav() {
   var tabs = [
-    { k: "learn", ic: "🗺️", t: "학습" },
-    { k: "speak", ic: "🎙️", t: "회화" },
-    { k: "vocab", ic: "📚", t: "단어장" },
-    { k: "gram", ic: "📖", t: "문법" },
-    { k: "train", ic: "🎯", t: "특훈" }
+    { k: "learn", ic: "🎯", t: "코스" },
+    { k: "speak", ic: "💬", t: "회화" },
+    { k: "vocab", ic: "📚", t: "어휘" },
+    { k: "train", ic: "🛠", t: "훈련" },
+    { k: "my", ic: "👤", t: "MY" }
   ];
   var cur = DB.ui.tab || "learn";
-  var wk = 0;
-  try { wk = weakCount(); } catch (e) { wk = 0; }
   $("nav").innerHTML = tabs.map(function (x) {
     return '<button class="tab' + (cur === x.k ? " on" : "") + '" data-act="tab" data-v="' + x.k + '">' +
       '<span class="ic">' + x.ic + "</span>" + x.t + "</button>";
@@ -5897,10 +7073,32 @@ function renderView() {
   var html = "";
   if (tab === "learn") html = renderLearn();
   else if (tab === "speak") html = renderSpeak();
-  else if (tab === "vocab") html = renderVocab();
-  else if (tab === "train") html = renderTrain();
-  else html = renderGrammar();
+  else if (tab === "vocab") html = renderVocabTab();
+  else if (tab === "train") html = renderTrainTab();
+  else if (tab === "my") html = renderMy();
+  else html = renderLearn();
   $("view").innerHTML = html;
+}
+
+/* ---------------- 어휘 · 패턴 탭 ---------------- */
+function renderVocabTab() {
+  var seg = DB.ui.vocabSeg || "words";
+  var html = '<div class="seg sub">' +
+    '<button class="' + (seg === "words" ? "on" : "") + '" data-act="vseg" data-v="words">📚 단어장</button>' +
+    '<button class="' + (seg === "patterns" ? "on" : "") + '" data-act="vseg" data-v="patterns">💬 패턴 트레이너</button></div>';
+  return html + (seg === "patterns" ? renderPatterns() : renderVocab());
+}
+
+/* ---------------- 훈련 · 문법 탭 ---------------- */
+function renderTrainTab() {
+  var seg = DB.ui.trainSeg || "gram";
+  var html = '<div class="seg sub">' +
+    '<button class="' + (seg === "gram" ? "on" : "") + '" data-act="tseg" data-v="gram">📖 문법</button>' +
+    '<button class="' + (seg === "drill" ? "on" : "") + '" data-act="tseg" data-v="drill">🎯 특훈</button>' +
+    '<button class="' + (seg === "pron" ? "on" : "") + '" data-act="tseg" data-v="pron">🔊 발음</button></div>';
+  if (seg === "drill") return html + renderTrain();
+  if (seg === "pron") return html + renderPron();
+  return html + renderGrammar();
 }
 function renderAll() {
   renderHeader();
@@ -5912,6 +7110,86 @@ function goTab(k) {
   saveDB();
   window.scrollTo(0, 0);
   renderAll();
+}
+
+/* ---------------- MY 탭 ---------------- */
+function renderMy() {
+  var p = prof();
+  var st = wordStats(p);
+  var lv = DB.ui.level || "A1";
+  var prog = levelProgress(lv);
+  var html = "";
+  html += '<div class="card mycard"><div class="myhead"><span class="myav">' + esc(p.emoji || "🙂") + "</span>" +
+    '<div class="mynm"><b>' + esc(p.name) + '</b><small>' + LEVELS[lv].name + " · " + nf(p.xp || 0) + " XP</small></div>" +
+    '<button class="btn soft myedit" data-act="profiles">프로필</button></div>' +
+    '<div class="mygrid"><div><b>' + nf(p.xp || 0) + "</b><small>XP</small></div>" +
+    '<div><b>' + (p.streak || 0) + "</b><small>연속일</small></div>" +
+    "<div><b>" + nf(st.ok) + "</b><small>외운 단어</small></div>" +
+    "<div><b>" + masteredUnits() + "/" + PATH.length + "</b><small>승급 단원</small></div></div>" +
+    '<div class="segbar"><i class="s1" style="width:' + prog.pct + '%"></i></div>' +
+    '<div class="mylevel">' + LEVELS[lv].emoji + " " + LEVELS[lv].name + " · 레슨 " + prog.done + "/" + prog.total + " 완료</div></div>";
+
+  html += '<div class="sec-title"><h2>가족 프로필</h2><small>진도·XP·하트가 따로 저장돼요</small></div>';
+  html += '<div class="famrow">' + DB.profiles.map(function (x) {
+    return '<button class="famav' + (x.id === DB.active ? " on" : "") + '" data-act="switchProfile2" data-v="' + x.id + '">' +
+      '<span>' + x.emoji + "</span><small>" + esc(x.name) + "</small></button>";
+  }).join("") + "</div>";
+
+  var wk = weakCount();
+  html += '<div class="sec-title"><h2>나의 학습</h2><small>기록은 이 기기에만</small></div>';
+  html += '<div class="myrows">' +
+    myRow("💊", "약점 노트", wk ? wk + "개 정리 대기" : "지금은 깨끗해요", "openWeakList") +
+    myRow("🏅", "스티커북", stkCount() + "/" + STICKERS.length + " · " + rankOf().name, "openStickers") +
+    myRow("🏆", "수료증", "인쇄 · PDF 저장", "openUrkunde") +
+    myRow("🎬", "미니 스토리", STORY.filter(function (s) { return storyResult(s.id); }).length + "/" + STORY.length + "편 이해", "goStory") +
+    myRow("💬", "패턴 트레이너", patDoneCount() + "/" + PATTERNS.length + "개 익힘", "goPatterns") +
+    myRow("🔊", "발음 규칙 가이드", PRON.length + "개 규칙 · 예시 " + PRON.reduce(function (n, r) { return n + r.ex.length; }, 0) + "개", "goPron") +
+    myRow("⚙️", "설정 · 백업", "음성 · 속도 · 내보내기", "settings") +
+    "</div>";
+
+  html += '<div class="card myswitches"><div class="swrow"><div><b>♾️ 무한 하트</b><small>하트 없이 마음껏 연습</small></div>' +
+    '<button class="switch' + (p.inf ? " on" : "") + '" data-act="toggleInf" aria-label="무한 하트"><i></i></button></div>' +
+    '<div class="swrow"><div><b>👩‍🏫 선생님 승급 모드</b><small>평균 80% + 체크포인트로 해금</small></div>' +
+    '<button class="switch' + (DB.ui.coach !== false ? " on" : "") + '" data-act="toggleCoach" aria-label="승급 모드"><i></i></button></div>' +
+    '<div class="swrow"><div><b>🔓 자유 열기</b><small>순서를 건너뛰고 바로 체험</small></div>' +
+    '<button class="switch' + (p.free ? " on" : "") + '" data-act="toggleFree" aria-label="자유 열기"><i></i></button></div></div>';
+
+  html += '<div class="statgrid mygrid6" style="margin-top:14px">' +
+    '<div class="statbox"><b>' + nf(WORDS.length) + "</b><small>단어</small></div>" +
+    '<div class="statbox"><b>' + CONV.length + "</b><small>회화 주제</small></div>" +
+    '<div class="statbox"><b>' + PATTERNS.length + "</b><small>패턴</small></div>" +
+    '<div class="statbox"><b>' + STORY.length + "</b><small>스토리</small></div>" +
+    '<div class="statbox"><b>' + GRAM.length + "</b><small>문법 단원</small></div>" +
+    '<div class="statbox"><b>' + convPairsCount() + "</b><small>2단계 표현</small></div></div>";
+
+  html += '<div class="mynote">🔒 학습 기록은 이 기기 브라우저에만 저장돼요.<br>설정에서 JSON으로 내보내 다른 기기에서 이어서 배울 수 있어요.</div>';
+  return html;
+}
+
+function myRow(ic, title, sub, act) {
+  return '<button class="myrow" data-act="' + act + '"><span class="mric">' + ic + "</span>" +
+    '<span class="mrb"><b>' + esc(title) + "</b><small>" + esc(sub) + "</small></span>" +
+    '<span class="mrgo">›</span></button>';
+}
+
+/* ---------------- 약점 노트 목록 ---------------- */
+var WEAK_NAMES = { w: "단어", c: "회화", g: "문법", a: "관사", pat: "패턴" };
+function showWeakList() {
+  var list = weakList();
+  var rows = "";
+  for (var i = 0; i < list.length; i++) {
+    var w = list[i];
+    rows += '<div class="weakrow"><span class="wtag">' + (WEAK_NAMES[w.t] || w.t) + "</span>" +
+      '<div class="wb"><b>' + esc(w.de || "") + "</b><small>" + esc(w.ko || "") + (w.tip ? " · " + esc(w.tip) : "") + "</small></div>" +
+      (w.de ? '<button class="audio small" ' + sayAttrs(w.de) + ' aria-label="듣기">🔊</button>' : "") +
+      '<button class="wdel" data-act="weakDrop" data-v="' + esc(w.t + "|" + w.id) + '" aria-label="정리됨">✓</button></div>';
+  }
+  showModal('<div class="mhead"><h3>💊 약점 노트</h3><button class="close" data-act="closeModal">✕</button></div>' +
+    '<div class="note" style="margin:0 0 10px">틀리거나 헷갈린 것만 모았어요. 정리된 것은 <b>✓</b>로 지워요. ' +
+    (list.length ? list.length + "개" : "지금은 비어 있어요") + "</div>" +
+    (list.length ? '<div class="weaklist">' + rows + "</div>" : '<div class="empty">약점이 없어요 🎉<br>레슨·회화에서 틀린 것이 여기에 모여요</div>') +
+    '<div style="display:flex;gap:8px;margin-top:12px"><button class="btn soft" style="flex:1" data-act="closeModal">닫기</button>' +
+    '<button class="btn" style="flex:1.3" data-act="weakReview">💊 약점 5문제 복습</button></div>');
 }
 
 /* ---------------- 모달 ---------------- */
@@ -6166,6 +7444,51 @@ function resetAll() {
 /* ---------------- 이벤트 ---------------- */
 var ACTIONS = {
   tab: function (v) { goTab(v); },
+  /* ---- 탭 안 세그먼트 ---- */
+  vseg: function (v) { DB.ui.vocabSeg = v; saveDB(); renderView(); },
+  tseg: function (v) { DB.ui.trainSeg = v; saveDB(); renderView(); },
+  speakSeg: function (v) { DB.ui.speakSeg = v; saveDB(); window.scrollTo(0, 0); renderView(); },
+  pronTag: function (v) { DB.ui.pronTag = v; saveDB(); renderView(); },
+  patCat: function (v) { DB.ui.patCat = v; saveDB(); renderView(); },
+  goStory: function () { DB.ui.tab = "speak"; DB.ui.speakSeg = "story"; saveDB(); window.scrollTo(0, 0); renderAll(); },
+  goPatterns: function () { DB.ui.tab = "vocab"; DB.ui.vocabSeg = "patterns"; saveDB(); window.scrollTo(0, 0); renderAll(); },
+  goPron: function () { DB.ui.tab = "train"; DB.ui.trainSeg = "pron"; saveDB(); window.scrollTo(0, 0); renderAll(); },
+  switchProfile2: function (v) { setProfile(v); toast("프로필을 바꿨어요"); },
+  openWeakList: showWeakList,
+  weakDrop: function (v) {
+    var a = String(v || "").split("|");
+    if (a.length === 2) weakGood(a[0], a[1]);
+    showWeakList();
+  },
+
+  /* ---- 회화 단계 스위치 · 미니 스토리 ---- */
+  spkReg: function (v) {
+    DB.ui.reg = v === "B1" ? "B1" : "A1A2";
+    saveDB();
+    if (SPK) { SPK.score = null; SPK.heard = ""; SPK.practice = null; SPK.subShown = false; renderTopic(); }
+  },
+  openStory: openStory,
+  closeStory: closeStory,
+  storyPlay: storyPlay,
+  storyStop: storyStop,
+  storyLine: function (v) { storyLine(v); },
+  storyQuiz: storyQuiz,
+  storyAns: function (v) { storyAns(v); },
+  storyNext: storyNext,
+  storyBack: storyBack,
+  storyAgain: storyAgain,
+  storyReplay: storyReplay,
+
+  /* ---- 패턴 트레이너 ---- */
+  patDrill: function (v) { startPatDrill(v); },
+  patAns: function (v) { patAnswer(v); },
+  patWord: function (v) { patWord(v); },
+  patDel: function (v) { patDel(v); },
+  patReset: patReset,
+  patCheck: patCheck,
+  patNext: patNext,
+  patClose: patClose,
+  patAgain: patAgain,
   say: function (v, el) {
     var r = el.getAttribute("data-r");
     speak(v, r ? Number(r) : (DB.ui.rate || SPEED_NORMAL));
