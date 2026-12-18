@@ -1,0 +1,26 @@
+{
+  "name": "독일어 패밀리 · 가족 독일어 학습",
+  "short_name": "독일어패밀리",
+  "description": "가족 5인이 함께 쓰는 독일어 A1~B2 학습 앱 · 관사 3색 · 우리 집 단어장 · 말하기 훈련 랩 · 문법 85단원",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#F5F6F8",
+  "theme_color": "#3A57D6",
+  "lang": "ko",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
